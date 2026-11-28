@@ -43,7 +43,16 @@ def test_required_skill_match_uses_job_level():
     job = SimpleNamespace(level="senior", job_skills=[skill("Python")])
     result = calculate_match_score(cv, job, DB([cv_skill]))
     assert result["weak_skills"][0]["needed_level"] == "advanced"
-    assert result["match_score"] == 0.0
+    # Weak = đã biết nhưng chưa đạt level: tính nửa công thay vì 0.
+    assert result["match_score"] == 50.0
+
+
+def test_job_without_skills_returns_none_instead_of_zero():
+    cv = SimpleNamespace(id=1)
+    job = SimpleNamespace(level="junior", job_skills=[])
+    result = calculate_match_score(cv, job, DB([]))
+    assert result["match_score"] is None
+    assert result["matched_skills"] == []
 
 
 def test_missing_required_skill_is_high_priority():

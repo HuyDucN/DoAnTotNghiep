@@ -55,7 +55,7 @@
 ## Luồng so khớp
 1. API xác nhận CV thuộc người gọi, đã phân tích và job còn hoạt động.
 2. `skill_matcher` chuẩn hóa từ tên thật của kỹ năng theo quy tắc dùng chung; required skill cần đạt mức tối thiểu theo job level, preferred skill chỉ cần tồn tại.
-3. Trọng số required theo importance high/medium/low là 1.0/0.8/0.6; preferred là 0.5/0.3/0.2. Match Score = tổng trọng số skill đạt / tổng trọng số yêu cầu × 100, làm tròn một chữ số thập phân; skill yếu hoặc thiếu chưa được cộng điểm. Job không có skill nhận điểm 0.
+3. Trọng số required theo importance high/medium/low là 1.0/0.8/0.6; preferred là 0.5/0.3/0.2. Skill đạt tính đủ công, weak skill (có nhưng chưa đạt ngưỡng level) tính nửa công (0.5×), skill thiếu tính 0. Match Score = tổng trọng số quy đổi / tổng trọng số yêu cầu × 100, làm tròn một chữ số thập phân; job không có skill trả 422 thiếu dữ liệu thay vì 0%.
 4. Kết quả được upsert theo bộ `(user_id, cv_id, job_id)`; unique constraint ở model bảo vệ dữ liệu khỏi ghi trùng đồng thời.
 5. Response thêm `skill_group_scores` tính từ các danh sách skill đã lưu, dùng chung trọng số và hàm tỷ lệ với điểm tổng. Frontend hiển thị tỷ lệ từng nhóm từ API, không tự cộng nửa điểm cho skill yếu. Nhóm high/medium/low là ba tỷ lệ riêng, không lấy trung bình cộng để ra Match Score.
 6. Kết quả cũ thiếu metadata trọng số trả `skill_group_scores=null`; điểm lịch sử vẫn là giá trị đã lưu. Job chưa có skill không hiển thị biểu đồ và có thông báo chưa đủ yêu cầu kỹ năng.
@@ -130,6 +130,7 @@
 - `jobs` nối với `skills` qua `job_skills`, gồm cờ required và importance.
 - `skill_gaps` nối user, CV và job, lưu điểm, nhóm kỹ năng và gợi ý.
 - `skills.normalized_name` và `skills.name` là duy nhất. `skill_gaps` có unique constraint cho một bộ user-CV-job.
+- Single source of truth cho schema là Alembic (`backend/alembic`, `alembic upgrade head` mọi môi trường). Không dùng `Base.metadata.create_all` để tránh lệch schema dev/prod. Thư mục `backend/migrations/*.sql` chỉ là script kiểm tra/dọn dữ liệu thủ công, không thay thế revision Alembic.
 
 ## Xác thực và cấu hình
 - Frontend tăng `sessionVersion` khi đăng xuất hoặc thay đổi tài khoản, token hay vai trò. `SessionQueryProvider` tạo QueryClient riêng theo người dùng/phiên; phần giao diện riêng tư được dựng lại theo cùng định danh, cache cũ được xóa khi kết thúc phiên.

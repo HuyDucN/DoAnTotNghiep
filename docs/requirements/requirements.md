@@ -32,7 +32,7 @@
 - Ngưỡng năng lực tối thiểu theo cấp bậc: intern/fresher = beginner; junior/mid = intermediate; senior/lead = advanced.
 - Kỹ năng bắt buộc chỉ được tính là phù hợp khi có trong CV và đạt ngưỡng cấp bậc; kỹ năng yếu được ghi thành weak skill.
 - Kỹ năng ưu tiên được tính phù hợp khi có trong CV.
-- Điểm là tổng trọng số kỹ năng đạt chia tổng trọng số yêu cầu × 100, làm tròn một chữ số thập phân. Bắt buộc high/medium/low có trọng số 1.0/0.8/0.6; ưu tiên high/medium/low có trọng số 0.5/0.3/0.2. Kỹ năng yếu hoặc thiếu chưa được cộng điểm. Không có kỹ năng yêu cầu thì điểm bằng 0. Số năm kinh nghiệm được lưu trong kết quả nhưng chưa tham gia công thức điểm.
+- Điểm là tổng trọng số kỹ năng đạt chia tổng trọng số yêu cầu × 100, làm tròn một chữ số thập phân. Bắt buộc high/medium/low có trọng số 1.0/0.8/0.6; ưu tiên high/medium/low có trọng số 0.5/0.3/0.2. Kỹ năng yếu (có nhưng chưa đạt ngưỡng cấp bậc) được nửa công (0.5× trọng số). Kỹ năng thiếu được 0. Không có kỹ năng yêu cầu thì API trả 422 "không đủ dữ liệu" thay vì 0%. Số năm kinh nghiệm được lưu trong kết quả nhưng chưa tham gia công thức điểm — đây là giới hạn đã ghi nhận.
 - Biểu đồ dùng tỷ lệ trọng số từng nhóm do backend trả về; không tính kỹ năng yếu là nửa điểm. Dữ liệu cũ thiếu metadata không được dựng biểu đồ bằng giá trị suy đoán.
 
 ## API chính

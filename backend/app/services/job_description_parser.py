@@ -3,6 +3,7 @@ import re
 
 
 SKILL_CATALOG = {
+    # core — giữ nguyên trọng số cũ để tương thích lịch sử điểm
     "python": "high", "java": "high", "c": "medium", "c++": "medium",
     "c#": "medium", "javascript": "high", "typescript": "medium",
     "react": "high", "vue": "medium", "angular": "medium", "node.js": "medium",
@@ -10,6 +11,13 @@ SKILL_CATALOG = {
     "postgresql": "medium", "mongodb": "medium", "redis": "low", "docker": "medium",
     "kubernetes": "low", "aws": "medium", "azure": "low", "git": "medium",
     "machine learning": "high", "tensorflow": "medium", "pytorch": "medium",
+    # mở rộng 2026 — stack hiện đại, giữ mức conservative medium/low
+    "next.js": "medium", "nestjs": "medium", "spring": "medium", "spring boot": "medium",
+    "kafka": "medium", "rabbitmq": "low", "airflow": "medium", "dbt": "low",
+    "terraform": "medium", "jenkins": "medium", "github actions": "medium",
+    "figma": "low", "postman": "low", "jira": "low",
+    "scikit-learn": "medium", "nlp": "medium", "deep learning": "medium",
+    "gcp": "low", "azure devops": "low", "linux": "medium", "ci/cd": "medium",
 }
 
 # Nhận diện cụm dài trước để "không bắt buộc" không bị đọc thành "bắt buộc".

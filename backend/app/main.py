@@ -3,12 +3,11 @@ from datetime import datetime, timedelta, timezone
 from fastapi import FastAPI
 from app.core.http_errors import configure_http_errors
 from app.core.config import settings
-from app.core.database import engine, Base, SessionLocal
+from app.core.database import SessionLocal
 from app.api import admin, auth, cv, jobs, users, skills
 
-# Keep development convenience without silently mutating production schemas.
-if settings.ENVIRONMENT.lower() in {"development", "dev"}:
-    Base.metadata.create_all(bind=engine)
+# Schema là trách nhiệm duy nhất của Alembic — mọi môi trường đều chạy
+# `alembic upgrade head`. Không dùng create_all để tránh lệch schema dev/prod.
 
 app = FastAPI(
     title=settings.APP_NAME,

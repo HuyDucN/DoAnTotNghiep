@@ -50,6 +50,8 @@ def main() -> int:
     n = len(truth)
     report = {
         "samples": n,
+        "method": "rule-vs-llm comparison; see docs/skill_extraction_eval.md",
+        "warning": "Do NOT cite a lone 1.0 as proof — this set is short phrases inside the catalog.",
         "micro": {"precision": round(micro_p, 4), "recall": round(micro_r, 4), "f1": round(micro_f1, 4)},
         "macro": {
             "precision": round(sum(precisions) / n, 4) if n else 0.0,
