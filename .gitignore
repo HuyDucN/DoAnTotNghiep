@@ -1,7 +1,18 @@
 
-# Environment
+# Environment — KHONG commit secret that
 .env
+backend/.env
 *.env
+!.env.example
+!.env.deploy.example
+!backend/.env.example
+
+# DB dumps / data that — KHONG commit DB that
+*.sql
+!backend/migrations/*.sql
+
+# Predictions sinh tu dong — chay lai duoc, khong commit
+data/ground_truth/*_predictions.json
 
 # Python
 __pycache__/
