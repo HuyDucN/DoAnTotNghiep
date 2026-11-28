@@ -15,7 +15,14 @@ jobs:
       - name: Install backend deps
         run: pip install -r backend/requirements.txt -r backend/requirements-dev.txt
       - name: Check Alembic single head
-        run: alembic -c backend/alembic.ini heads | grep -qi "1 head" || (echo "Multiple Alembic heads!" && alembic -c backend/alembic.ini heads && exit 1)
+        run: |
+          heads=$(alembic -c backend/alembic.ini heads)
+          count=$(printf '%s\n' "$heads" | grep -c '(head)' || true)
+          if [ "$count" -ne 1 ]; then
+            echo "Expected 1 Alembic head, got $count"
+            echo "$heads"
+            exit 1
+          fi
       - name: Run backend tests
         run: python -m pytest tests -q
 
