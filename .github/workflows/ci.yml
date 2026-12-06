@@ -116,6 +116,13 @@ jobs:
         run: |
           docker compose ps -a
           docker compose logs --no-color --tail=100
+          for service in db redis backend frontend; do
+            container_id=$(docker compose ps -aq "$service")
+            if [ -n "$container_id" ]; then
+              echo "Healthcheck: $service"
+              docker inspect --format '{{json .State.Health}}' "$container_id"
+            fi
+          done
       - name: Clean up smoke test
         if: always()
         run: docker compose down --volumes --remove-orphans
