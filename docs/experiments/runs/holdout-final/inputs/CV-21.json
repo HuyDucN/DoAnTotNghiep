@@ -1,0 +1,9 @@
+{
+  "id": "CV-21",
+  "text": "Mai Thanh Bình\n[EMAIL]\nKỹ năng\nLuồng dữ liệu · Kafka, Spark Structured Streaming\nLưu trữ · Delta Lake, phân vùng theo ngày\nChất lượng dữ liệu · loại trùng, đối soát, xử lý sự kiện đến muộn\nKinh nghiệm và dự án\nNền tảng dữ liệu bảo trì • IoT\n04/2022 - 11/2026\n• Xử lý dữ liệu cảm biến máy lạnh cho báo cáo bảo trì. Bổ sung bước loại bản ghi trùng theo\nmã thiết bị và thời điểm gửi.\n• Đọc dữ liệu từ Kafka bằng Spark Structured Streaming. Ghi bảng theo ngày vào Delta Lake\nvà đặt ngưỡng cho sự kiện đến muộn.\n• Tạo bảng kiểm tra độ trễ theo từng nguồn. Chạy lại dữ liệu một ngày để kiểm tra cập nhật có\ntạo bản sao hay không.\nKhôi phục dữ liệu theo phân vùng\n• Thêm bước đối chiếu số bản ghi theo mã thiết bị giữa tầng tiếp nhận và bảng tổng hợp. Chạy\nlại phân vùng bị gián đoạn bằng dữ liệu đã lưu, sau đó xác nhận không tăng số bản ghi\ntrùng.\nHọc vấn\nKỹ thuật máy tính, tốt nghiệp 2022\nĐồ án thu thập dữ liệu môi trường từ thiết bị thử nghiệm. Phụ trách lưu và xuất dữ liệu phục vụ\nphân tích.\nCV-21  /  CV giả lập dùng để đánh giá",
+  "input_sha256": "003c71b960cfda2374b6ba9601831f3dc05d16cdad6d01d34fa9b0b1525bbf72",
+  "source_pdf": "Data/CV-21.pdf",
+  "source_pdf_sha256": "94f263c9509d380fe92f00231049a32b6747167823df8d75c3d2d188bafd4725",
+  "characters_before_limit": 1030,
+  "truncated": false
+}

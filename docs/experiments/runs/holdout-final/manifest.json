@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-12-05T15:06:04.054238+00:00",
+  "split": "holdout",
+  "dataset_path": "D:\\DoAnTotNghiep\\data\\ground_truth\\cv_skill_holdout_labels_draft.json",
+  "dataset_sha256": "cb8286b3c1b4c6c64b7e84e0e6ca78b377288c3193e209f3b021a56a41b53fee",
+  "policy_sha256": "c9f01e8b41f46839ab61be0bf253625ca6f8547b97c665a24beff9dca71179bd",
+  "python_version": "3.12.16",
+  "samples": [
+    {
+      "id": "CV-01",
+      "input_sha256": "ed84311cbe6024a1a5f0ffdd53862aa934c6f8e1664596622fb038fceaba70c5",
+      "source_pdf_sha256": "2172c636381181618b992bcbeb1ae3c3f5af0bfd4af00daecec7fb38bde683f7",
+      "truncated": false
+    },
+    {
+      "id": "CV-04",
+      "input_sha256": "7b06c85f7667b1ddcceaf0051f6d3b6d9a87baa2f72c3f9a7eddd939b6c7ae0f",
+      "source_pdf_sha256": "5bf8bfcacf0557ffc45af2c06af55a2a19925c0fc99af721524f3023cab7e47d",
+      "truncated": false
+    },
+    {
+      "id": "CV-05",
+      "input_sha256": "762c345bb3799a244ed703c076d432429ba6dbe2de165a9f7d6e5b66d610c60f",
+      "source_pdf_sha256": "7d3b2aa5be309e140cd58fc552b417e7ee5a6f948178f5c39fb916a1eeeb3b3c",
+      "truncated": false
+    },
+    {
+      "id": "CV-06",
+      "input_sha256": "7943588c758f4007fe73ba2040db584704492a4b6c1b367e36d220ced18b138d",
+      "source_pdf_sha256": "10d7acae86706cb5eccc34bf33d735a432670843accff6262103c0c7a13cdfb8",
+      "truncated": false
+    },
+    {
+      "id": "CV-07",
+      "input_sha256": "bc007152a733fb485281ec533dd0cd916603de481ceeab1b6900fee2fbda3edd",
+      "source_pdf_sha256": "fef0ec0baa7c1874e0163c6f1e3d1319c50f78e73b05021575632d1cf2239076",
+      "truncated": false
+    },
+    {
+      "id": "CV-08",
+      "input_sha256": "e505b20a4be901cd667562278771aeaa8d1cf3bd29b7596c8d56a781b5aaf957",
+      "source_pdf_sha256": "8c623802b3051c6393dcc3cfa21a03d7183a1ad18577abc17c4eac6d5c66516a",
+      "truncated": false
+    },
+    {
+      "id": "CV-09",
+      "input_sha256": "8b67ca3c2f9a79125050df4caf0669c7c7b533a7c6c319314fa5c2c4c0293462",
+      "source_pdf_sha256": "9ac39067ab4bdd3e5e0b338a11674912bf536bfbb2d2d4b14565ff4180386a2e",
+      "truncated": false
+    },
+    {
+      "id": "CV-10",
+      "input_sha256": "92a2f2594d41c25f6d50f08e3edab391e4c122101dea409af76bddc956addb8c",
+      "source_pdf_sha256": "11ce9f36d87a794585dfe1d8fd2437b214709f7734d03cda36dd76fd3e0029ae",
+      "truncated": false
+    },
+    {
+      "id": "CV-11",
+      "input_sha256": "2ff0977efd623a3dcf3ff6fa47a7bdde61fb29016c922c8e8b43ddaa0348d026",
+      "source_pdf_sha256": "99021f9c0ce05a9e0a4e40d818de9448f8123e02c3eed1dd776d4d35e819aa49",
+      "truncated": false
+    },
+    {
+      "id": "CV-12",
+      "input_sha256": "8cf67224bfd93794c877b4b62f04b62ed7ffc47eb52dd3e0366491e405185dae",
+      "source_pdf_sha256": "7cc90f33473bc807882bf37b50450018bcec9a7c4f614f8547c8bf8760b32d83",
+      "truncated": false
+    },
+    {
+      "id": "CV-13",
+      "input_sha256": "7726290030615ae095213b1835818d8c4e8ef12c73fd4be8237b1ace30e861a3",
+      "source_pdf_sha256": "ca42de99aa4da748aa8f0e920d737e464d6dae3edd9d522a0e894e028a80accf",
+      "truncated": false
+    },
+    {
+      "id": "CV-15",
+      "input_sha256": "02c8e841d92c71841e40917971ccd198499e6427ded84984d8d3183ba5c7e8b0",
+      "source_pdf_sha256": "8095a35f68a2e60088ef390d04c506d056b69148597531eb96fd2c4a32400e4d",
+      "truncated": false
+    },
+    {
+      "id": "CV-16",
+      "input_sha256": "b398a47c465467b6e24423f77a2f96a71b9a19655ba48b1f119b3a498b509959",
+      "source_pdf_sha256": "182ce358ca098944c40879a048be0fae050268b097c4439bcc95f08f1abbab27",
+      "truncated": false
+    },
+    {
+      "id": "CV-18",
+      "input_sha256": "88366139da3eb6137527045f68fef6d0b5bc5a40d046e7ac27ba968ccbbb806f",
+      "source_pdf_sha256": "97a636c523ce31b09b657673d1a4e1b31db7801b172f6680fa476a5e1bcce87c",
+      "truncated": false
+    },
+    {
+      "id": "CV-19",
+      "input_sha256": "1637232ea44c2666696132deecc443edf6dc9af84c25457296484cdaf566c7c7",
+      "source_pdf_sha256": "69dbe394638df3ff2a6016166e58441d5f69492150892b25ca840f4de103e62c",
+      "truncated": false
+    },
+    {
+      "id": "CV-20",
+      "input_sha256": "89aa7273156e0fc6be38c33e01de4017bddbf1ecabdac4fa4031710a93c1b309",
+      "source_pdf_sha256": "a456d1cbf60f2f1513119ec9b88bfd6e12829104f41752f1ae14ca8e387b3118",
+      "truncated": false
+    },
+    {
+      "id": "CV-21",
+      "input_sha256": "003c71b960cfda2374b6ba9601831f3dc05d16cdad6d01d34fa9b0b1525bbf72",
+      "source_pdf_sha256": "94f263c9509d380fe92f00231049a32b6747167823df8d75c3d2d188bafd4725",
+      "truncated": false
+    },
+    {
+      "id": "CV-22",
+      "input_sha256": "fd0c3dfaf4e67c6713fd5b1d9650436a48a82d6e47a50abc90a3c3ab96d8f4f6",
+      "source_pdf_sha256": "5842ad8940890ca50e76998e01b4d7a9c0df467b9c6c2547ba6c99118c7b3b21",
+      "truncated": false
+    },
+    {
+      "id": "CV-23",
+      "input_sha256": "a15884d9131e8cf67fdffb022763f1af270e5b95e7c7aa922414c082ed5c06d8",
+      "source_pdf_sha256": "8dffde2aea147400b472ef3d3dc3aa41b7bb5b0088abc03d5be0276a4a705b4f",
+      "truncated": false
+    },
+    {
+      "id": "CV-24",
+      "input_sha256": "4b615a9687cb67711fa415b8dcde0d6b9dcb484cbdfcf98bb80e703bf73e9454",
+      "source_pdf_sha256": "d11d97833afb646718d316c3b08415758a020ce211784a5e90ee46dfe83995f9",
+      "truncated": false
+    },
+    {
+      "id": "CV-26",
+      "input_sha256": "0e49115dd7b64d2e5b4a72da34a578e9ebb21676cf0255d93938e3f32394e848",
+      "source_pdf_sha256": "1714028a8b778c207a622ef9c653d0f9f28e7b86ed8809d38388637c294eef45",
+      "truncated": false
+    },
+    {
+      "id": "CV-27",
+      "input_sha256": "b76d10333ec9ea68513d7dd046eb12b6d76824038065a2e45816767c92c4b018",
+      "source_pdf_sha256": "ade2a38fa30389f0e62f330c9a60791434748d1e62e141260ab4e6d8f841b889",
+      "truncated": false
+    },
+    {
+      "id": "CV-28",
+      "input_sha256": "742011c7b875aa9d2292163fe4fe403271b192c35dd2be06bae0e5ced22419d2",
+      "source_pdf_sha256": "989c8b232c3c742d0bbac7235a2d77434dd4a9411c30899b84e379b2a67af30a",
+      "truncated": false
+    },
+    {
+      "id": "CV-29",
+      "input_sha256": "abdd08b968157d4eaee21a93357f9a64e7c9b4165f716c7fe9fc1bf6034e11e7",
+      "source_pdf_sha256": "bfb84e7fc6a2700ef5535698fa48f211c827d4d5a7e91e7eb414c489a6176303",
+      "truncated": false
+    },
+    {
+      "id": "CV-30",
+      "input_sha256": "b726583baebc5c959a96ac7d691b72d7f000ab52d58d468edfdabfa5946db45b",
+      "source_pdf_sha256": "bbfd5e733aa7ea52589307cce4bc461b1722998cdce55ecb35cbec4e6c3aebb2",
+      "truncated": false
+    }
+  ],
+  "preprocessing": "app.cv_parser / PyMuPDF; app.redact_cv_contacts; giới hạn cùng văn bản cho cả hai phương pháp",
+  "source_text_hash_note": "Hash nhãn cũ dùng pypdf; input_sha256 dùng parser PyMuPDF thực tế. Không coi hai chuỗi parser là giống từng byte.",
+  "purpose": "final_evaluation"
+}

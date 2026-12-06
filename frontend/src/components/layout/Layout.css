@@ -49,6 +49,13 @@
 .user-info strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; font-weight: 600; color: var(--text-primary); }
 .user-info > span { font-size: 12px; color: var(--text-muted); }
 .user-chevron { margin-left: 6px; color: var(--text-muted); }
+.cv-analysis-live { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 12px; flex-shrink: 0; padding: 12px 32px; border-bottom: 1px solid var(--bg-border); background: var(--brand-primary-glow); }
+.cv-analysis-live-icon { display: grid; place-items: center; width: 32px; height: 32px; flex: none; border-radius: 8px; background: var(--bg-surface); color: var(--brand-primary); }
+.cv-analysis-live-copy { display: flex; flex: 1; min-width: 0; flex-direction: column; gap: 2px; }
+.cv-analysis-live-copy > strong { color: var(--brand-primary-hover); font-size: 13px; font-weight: 600; }
+.cv-analysis-live-copy > small { color: var(--text-secondary); font-size: 12px; }
+.cv-analysis-live-link { display: inline-flex; align-items: center; gap: 6px; flex: none; padding: 6px 10px; border: 1px solid var(--brand-primary); border-radius: 8px; color: var(--brand-primary-hover); font-size: 12px; font-weight: 600; }
+.cv-analysis-live-link:hover { background: var(--bg-surface); }
 .page-content { flex: 1; min-height: 0; padding: 28px 32px 40px; overflow-y: auto; overflow-x: hidden; scrollbar-gutter: stable; }
 .page-content > * { max-width: 1280px; margin-left: auto; margin-right: auto; }
 .eyebrow, .section-kicker { font-size: 11px; font-weight: 600; letter-spacing: 0.6px; color: var(--brand-primary-hover); text-transform: uppercase; }
@@ -56,6 +63,7 @@
 @media (max-width: 1200px) {
   .sidebar { width: 224px; flex-basis: 224px; }
   .topbar { padding-left: 24px; padding-right: 24px; }
+  .cv-analysis-live { padding-left: 24px; padding-right: 24px; }
   .page-content { padding: 24px; }
   .topbar-date { display: none; }
 }
@@ -73,6 +81,7 @@
   .topbar-actions { gap: 12px; }
   .user-profile { padding-left: 12px; }
   .user-info, .user-chevron { display: none; }
+  .cv-analysis-live { padding: 10px 16px; }
   .page-content { padding: 20px 16px; overflow: visible; }
 }
 @media (max-width: 380px) {

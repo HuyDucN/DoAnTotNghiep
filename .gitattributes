@@ -1,0 +1,17 @@
+# Binary documents must retain their exact bytes.
+*.pdf binary
+*.doc binary
+*.docx binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# Deployment scripts must also run on Linux.
+*.sh text eol=lf
+
+# Preserve SHA-256 evidence across Windows and Linux checkouts.
+docs/experiments/runs/** -text whitespace=cr-at-eol
+data/ground_truth/** -text whitespace=cr-at-eol
+scripts/run_cv_experiment.py -text whitespace=cr-at-eol
+scripts/cv_experiment_core.py -text whitespace=cr-at-eol

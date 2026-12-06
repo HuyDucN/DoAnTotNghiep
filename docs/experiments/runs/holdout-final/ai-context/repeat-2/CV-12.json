@@ -1,0 +1,65 @@
+{
+  "id": "CV-12",
+  "method": "ai-context",
+  "repeat": 2,
+  "input_sha256": "8cf67224bfd93794c877b4b62f04b62ed7ffc47eb52dd3e0366491e405185dae",
+  "completed_at_utc": "2026-12-05T15:08:33.017794+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Next.js",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Built pages with Next.js and MDX."
+      ]
+    },
+    {
+      "name": "MDX",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Built pages with Next.js and MDX."
+      ]
+    },
+    {
+      "name": "Tailwind CSS",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Used Tailwind CSS for layout and Lighthouse to check performance on a slow mobile profile."
+      ]
+    },
+    {
+      "name": "Lighthouse",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Used Tailwind CSS for layout and Lighthouse to check performance on a slow mobile profile."
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "usage": {
+        "completion_tokens": 133,
+        "prompt_tokens": 877,
+        "total_tokens": 1010,
+        "completion_tokens_details": {
+          "audio_tokens": null,
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 768
+        }
+      },
+      "response_model": "grok-4.20-0309-non-reasoning",
+      "raw_response": "{\"technologies\": [{\"name\": \"Next.js\", \"evidence_status\": \"applied\", \"evidence\": [\"Built pages with Next.js and MDX.\"]}, {\"name\": \"MDX\", \"evidence_status\": \"applied\", \"evidence\": [\"Built pages with Next.js and MDX.\"]}, {\"name\": \"Tailwind CSS\", \"evidence_status\": \"applied\", \"evidence\": [\"Used Tailwind CSS for layout and Lighthouse to check performance on a slow mobile profile.\"]}, {\"name\": \"Lighthouse\", \"evidence_status\": \"applied\", \"evidence\": [\"Used Tailwind CSS for layout and Lighthouse to check performance on a slow mobile profile.\"]}]}",
+      "status": "ok",
+      "elapsed_seconds": 2.866767
+    }
+  ],
+  "elapsed_seconds": 2.866777
+}

@@ -1,0 +1,1668 @@
+{
+  "method": "ai-context",
+  "purpose": "final_evaluation",
+  "dataset_sha256": "cb8286b3c1b4c6c64b7e84e0e6ca78b377288c3193e209f3b021a56a41b53fee",
+  "policy_sha256": "c9f01e8b41f46839ab61be0bf253625ca6f8547b97c665a24beff9dca71179bd",
+  "scored_at_utc": "2026-12-05T15:10:56.905952+00:00",
+  "repetitions": [
+    {
+      "repeat": 1,
+      "publication_status": "scored_with_declared_limits",
+      "sample_count": 25,
+      "success_count": 25,
+      "failure_count": 0,
+      "name_micro": {
+        "tp": 100,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.980392,
+        "f1": 0.990099
+      },
+      "name_macro_per_cv": {
+        "precision": 1.0,
+        "recall": 0.976667,
+        "f1": 0.986286
+      },
+      "name_recall_by_reference_state": {
+        "applied": {
+          "support": 87,
+          "found": 86,
+          "recall": 0.988506
+        },
+        "applied_in_study": {
+          "support": 11,
+          "found": 10,
+          "recall": 0.909091
+        },
+        "listed_only": {
+          "support": 0,
+          "found": 0,
+          "recall": null
+        },
+        "familiar_only": {
+          "support": 4,
+          "found": 4,
+          "recall": 1.0
+        }
+      },
+      "evidence_status_score": {
+        "pair_micro": {
+          "tp": 93,
+          "fp": 7,
+          "fn": 9,
+          "precision": 0.93,
+          "recall": 0.911765,
+          "f1": 0.920792
+        },
+        "per_class": {
+          "applied": {
+            "tp": 86,
+            "fp": 7,
+            "fn": 1,
+            "precision": 0.924731,
+            "recall": 0.988506,
+            "f1": 0.955556,
+            "reference_support": 87
+          },
+          "applied_in_study": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 8,
+            "precision": 1.0,
+            "recall": 0.272727,
+            "f1": 0.428571,
+            "reference_support": 11
+          },
+          "listed_only": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "reference_support": 0
+          },
+          "familiar_only": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "reference_support": 4
+          }
+        },
+        "macro_f1_supported_classes": 0.794709,
+        "confusion": [
+          {
+            "reference": "applied",
+            "prediction": "__missing__",
+            "count": 1
+          },
+          {
+            "reference": "applied",
+            "prediction": "applied",
+            "count": 86
+          },
+          {
+            "reference": "applied_in_study",
+            "prediction": "__missing__",
+            "count": 1
+          },
+          {
+            "reference": "applied_in_study",
+            "prediction": "applied",
+            "count": 7
+          },
+          {
+            "reference": "applied_in_study",
+            "prediction": "applied_in_study",
+            "count": 3
+          },
+          {
+            "reference": "familiar_only",
+            "prediction": "familiar_only",
+            "count": 4
+          }
+        ],
+        "confusion_note": "Có hàng tên dự thừa và cột tên thiếu; dự đoán trùng tên nhưng khác trạng thái được giữ, gắn cờ phân xử."
+      },
+      "mean_elapsed_seconds_all_samples": 3.610733,
+      "token_usage_all_attempts": {
+        "completion_tokens": 4109,
+        "prompt_tokens": 23268,
+        "total_tokens": 27377
+      },
+      "version_conflicts": [],
+      "adjudication_required": [],
+      "per_sample": [
+        {
+          "id": "CV-01",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [
+            {
+              "name": "REST API",
+              "reason": "out_of_technology_scope"
+            }
+          ],
+          "elapsed_seconds": 5.527512
+        },
+        {
+          "id": "CV-04",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.264136
+        },
+        {
+          "id": "CV-05",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 4.192203
+        },
+        {
+          "id": "CV-06",
+          "status": "ok",
+          "name_score": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 5.022089
+        },
+        {
+          "id": "CV-07",
+          "status": "ok",
+          "name_score": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.258685
+        },
+        {
+          "id": "CV-08",
+          "status": "ok",
+          "name_score": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 4.339881
+        },
+        {
+          "id": "CV-09",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 4.706942
+        },
+        {
+          "id": "CV-10",
+          "status": "ok",
+          "name_score": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.484716
+        },
+        {
+          "id": "CV-11",
+          "status": "ok",
+          "name_score": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 4.90872
+        },
+        {
+          "id": "CV-12",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.8963
+        },
+        {
+          "id": "CV-13",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.578282
+        },
+        {
+          "id": "CV-15",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.740777
+        },
+        {
+          "id": "CV-16",
+          "status": "ok",
+          "name_score": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 5.260836
+        },
+        {
+          "id": "CV-18",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.913888
+        },
+        {
+          "id": "CV-19",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 4.380581
+        },
+        {
+          "id": "CV-20",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.644925
+        },
+        {
+          "id": "CV-21",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.805235
+        },
+        {
+          "id": "CV-22",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.330225
+        },
+        {
+          "id": "CV-23",
+          "status": "ok",
+          "name_score": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.666667,
+            "f1": 0.8
+          },
+          "missing": [
+            "excel"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.594795
+        },
+        {
+          "id": "CV-24",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.072704
+        },
+        {
+          "id": "CV-26",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.86157
+        },
+        {
+          "id": "CV-27",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.857143
+          },
+          "missing": [
+            "linux"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.98151
+        },
+        {
+          "id": "CV-28",
+          "status": "ok",
+          "name_score": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.87426
+        },
+        {
+          "id": "CV-29",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [
+            {
+              "name": "GitOps",
+              "reason": "out_of_technology_scope"
+            }
+          ],
+          "elapsed_seconds": 3.611189
+        },
+        {
+          "id": "CV-30",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 4.016371
+        }
+      ],
+      "notes": [
+        "Điểm gồm cả CV lỗi xử lý với dự đoán rỗng; không chỉ chấm mẫu thành công.",
+        "Nhóm kỹ thuật không có F1; kiểu tên công nghệ không chứng minh năng lực đã xác minh.",
+        "Cặp tên-trạng thái không được tính cho phương pháp chỉ trả tên."
+      ]
+    },
+    {
+      "repeat": 2,
+      "publication_status": "scored_with_declared_limits",
+      "sample_count": 25,
+      "success_count": 25,
+      "failure_count": 0,
+      "name_micro": {
+        "tp": 101,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.990196,
+        "f1": 0.995074
+      },
+      "name_macro_per_cv": {
+        "precision": 1.0,
+        "recall": 0.99,
+        "f1": 0.994286
+      },
+      "name_recall_by_reference_state": {
+        "applied": {
+          "support": 87,
+          "found": 87,
+          "recall": 1.0
+        },
+        "applied_in_study": {
+          "support": 11,
+          "found": 10,
+          "recall": 0.909091
+        },
+        "listed_only": {
+          "support": 0,
+          "found": 0,
+          "recall": null
+        },
+        "familiar_only": {
+          "support": 4,
+          "found": 4,
+          "recall": 1.0
+        }
+      },
+      "evidence_status_score": {
+        "pair_micro": {
+          "tp": 94,
+          "fp": 7,
+          "fn": 8,
+          "precision": 0.930693,
+          "recall": 0.921569,
+          "f1": 0.926108
+        },
+        "per_class": {
+          "applied": {
+            "tp": 87,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.925532,
+            "recall": 1.0,
+            "f1": 0.961326,
+            "reference_support": 87
+          },
+          "applied_in_study": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 8,
+            "precision": 1.0,
+            "recall": 0.272727,
+            "f1": 0.428571,
+            "reference_support": 11
+          },
+          "listed_only": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "reference_support": 0
+          },
+          "familiar_only": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "reference_support": 4
+          }
+        },
+        "macro_f1_supported_classes": 0.796632,
+        "confusion": [
+          {
+            "reference": "applied",
+            "prediction": "applied",
+            "count": 87
+          },
+          {
+            "reference": "applied_in_study",
+            "prediction": "__missing__",
+            "count": 1
+          },
+          {
+            "reference": "applied_in_study",
+            "prediction": "applied",
+            "count": 7
+          },
+          {
+            "reference": "applied_in_study",
+            "prediction": "applied_in_study",
+            "count": 3
+          },
+          {
+            "reference": "familiar_only",
+            "prediction": "familiar_only",
+            "count": 4
+          }
+        ],
+        "confusion_note": "Có hàng tên dự thừa và cột tên thiếu; dự đoán trùng tên nhưng khác trạng thái được giữ, gắn cờ phân xử."
+      },
+      "mean_elapsed_seconds_all_samples": 3.00147,
+      "token_usage_all_attempts": {
+        "completion_tokens": 4163,
+        "prompt_tokens": 23268,
+        "total_tokens": 27431
+      },
+      "version_conflicts": [],
+      "adjudication_required": [],
+      "per_sample": [
+        {
+          "id": "CV-01",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [
+            {
+              "name": "REST API",
+              "reason": "out_of_technology_scope"
+            }
+          ],
+          "elapsed_seconds": 3.04111
+        },
+        {
+          "id": "CV-04",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.2573
+        },
+        {
+          "id": "CV-05",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.416696
+        },
+        {
+          "id": "CV-06",
+          "status": "ok",
+          "name_score": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.348927
+        },
+        {
+          "id": "CV-07",
+          "status": "ok",
+          "name_score": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.975402
+        },
+        {
+          "id": "CV-08",
+          "status": "ok",
+          "name_score": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.197817
+        },
+        {
+          "id": "CV-09",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.099887
+        },
+        {
+          "id": "CV-10",
+          "status": "ok",
+          "name_score": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.934462
+        },
+        {
+          "id": "CV-11",
+          "status": "ok",
+          "name_score": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.432721
+        },
+        {
+          "id": "CV-12",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.866777
+        },
+        {
+          "id": "CV-13",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.180129
+        },
+        {
+          "id": "CV-15",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.660436
+        },
+        {
+          "id": "CV-16",
+          "status": "ok",
+          "name_score": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.633053
+        },
+        {
+          "id": "CV-18",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.642587
+        },
+        {
+          "id": "CV-19",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.891898
+        },
+        {
+          "id": "CV-20",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.01789
+        },
+        {
+          "id": "CV-21",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.642783
+        },
+        {
+          "id": "CV-22",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.508951
+        },
+        {
+          "id": "CV-23",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.852989
+        },
+        {
+          "id": "CV-24",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.137048
+        },
+        {
+          "id": "CV-26",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.639741
+        },
+        {
+          "id": "CV-27",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.857143
+          },
+          "missing": [
+            "linux"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.951075
+        },
+        {
+          "id": "CV-28",
+          "status": "ok",
+          "name_score": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.925515
+        },
+        {
+          "id": "CV-29",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [
+            {
+              "name": "GitOps",
+              "reason": "out_of_technology_scope"
+            }
+          ],
+          "elapsed_seconds": 3.466004
+        },
+        {
+          "id": "CV-30",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.315544
+        }
+      ],
+      "notes": [
+        "Điểm gồm cả CV lỗi xử lý với dự đoán rỗng; không chỉ chấm mẫu thành công.",
+        "Nhóm kỹ thuật không có F1; kiểu tên công nghệ không chứng minh năng lực đã xác minh.",
+        "Cặp tên-trạng thái không được tính cho phương pháp chỉ trả tên."
+      ]
+    },
+    {
+      "repeat": 3,
+      "publication_status": "scored_with_declared_limits",
+      "sample_count": 25,
+      "success_count": 25,
+      "failure_count": 0,
+      "name_micro": {
+        "tp": 101,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.990196,
+        "f1": 0.995074
+      },
+      "name_macro_per_cv": {
+        "precision": 1.0,
+        "recall": 0.99,
+        "f1": 0.994286
+      },
+      "name_recall_by_reference_state": {
+        "applied": {
+          "support": 87,
+          "found": 87,
+          "recall": 1.0
+        },
+        "applied_in_study": {
+          "support": 11,
+          "found": 10,
+          "recall": 0.909091
+        },
+        "listed_only": {
+          "support": 0,
+          "found": 0,
+          "recall": null
+        },
+        "familiar_only": {
+          "support": 4,
+          "found": 4,
+          "recall": 1.0
+        }
+      },
+      "evidence_status_score": {
+        "pair_micro": {
+          "tp": 94,
+          "fp": 7,
+          "fn": 8,
+          "precision": 0.930693,
+          "recall": 0.921569,
+          "f1": 0.926108
+        },
+        "per_class": {
+          "applied": {
+            "tp": 87,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.925532,
+            "recall": 1.0,
+            "f1": 0.961326,
+            "reference_support": 87
+          },
+          "applied_in_study": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 8,
+            "precision": 1.0,
+            "recall": 0.272727,
+            "f1": 0.428571,
+            "reference_support": 11
+          },
+          "listed_only": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "reference_support": 0
+          },
+          "familiar_only": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "reference_support": 4
+          }
+        },
+        "macro_f1_supported_classes": 0.796632,
+        "confusion": [
+          {
+            "reference": "applied",
+            "prediction": "applied",
+            "count": 87
+          },
+          {
+            "reference": "applied_in_study",
+            "prediction": "__missing__",
+            "count": 1
+          },
+          {
+            "reference": "applied_in_study",
+            "prediction": "applied",
+            "count": 7
+          },
+          {
+            "reference": "applied_in_study",
+            "prediction": "applied_in_study",
+            "count": 3
+          },
+          {
+            "reference": "familiar_only",
+            "prediction": "familiar_only",
+            "count": 4
+          }
+        ],
+        "confusion_note": "Có hàng tên dự thừa và cột tên thiếu; dự đoán trùng tên nhưng khác trạng thái được giữ, gắn cờ phân xử."
+      },
+      "mean_elapsed_seconds_all_samples": 2.969978,
+      "token_usage_all_attempts": {
+        "completion_tokens": 4238,
+        "prompt_tokens": 23268,
+        "total_tokens": 27506
+      },
+      "version_conflicts": [],
+      "adjudication_required": [],
+      "per_sample": [
+        {
+          "id": "CV-01",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [
+            {
+              "name": "REST API",
+              "reason": "out_of_technology_scope"
+            }
+          ],
+          "elapsed_seconds": 4.02128
+        },
+        {
+          "id": "CV-04",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.509664
+        },
+        {
+          "id": "CV-05",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.531775
+        },
+        {
+          "id": "CV-06",
+          "status": "ok",
+          "name_score": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.479611
+        },
+        {
+          "id": "CV-07",
+          "status": "ok",
+          "name_score": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.519553
+        },
+        {
+          "id": "CV-08",
+          "status": "ok",
+          "name_score": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.12118
+        },
+        {
+          "id": "CV-09",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.675582
+        },
+        {
+          "id": "CV-10",
+          "status": "ok",
+          "name_score": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.475321
+        },
+        {
+          "id": "CV-11",
+          "status": "ok",
+          "name_score": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.240986
+        },
+        {
+          "id": "CV-12",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.066005
+        },
+        {
+          "id": "CV-13",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.039157
+        },
+        {
+          "id": "CV-15",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.315389
+        },
+        {
+          "id": "CV-16",
+          "status": "ok",
+          "name_score": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 4.207563
+        },
+        {
+          "id": "CV-18",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.623362
+        },
+        {
+          "id": "CV-19",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.986149
+        },
+        {
+          "id": "CV-20",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.713354
+        },
+        {
+          "id": "CV-21",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.461521
+        },
+        {
+          "id": "CV-22",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.872267
+        },
+        {
+          "id": "CV-23",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.597296
+        },
+        {
+          "id": "CV-24",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.056206
+        },
+        {
+          "id": "CV-26",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.660122
+        },
+        {
+          "id": "CV-27",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.857143
+          },
+          "missing": [
+            "linux"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.912501
+        },
+        {
+          "id": "CV-28",
+          "status": "ok",
+          "name_score": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.000297
+        },
+        {
+          "id": "CV-29",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [
+            {
+              "name": "GitOps",
+              "reason": "out_of_technology_scope"
+            }
+          ],
+          "elapsed_seconds": 3.381541
+        },
+        {
+          "id": "CV-30",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.781772
+        }
+      ],
+      "notes": [
+        "Điểm gồm cả CV lỗi xử lý với dự đoán rỗng; không chỉ chấm mẫu thành công.",
+        "Nhóm kỹ thuật không có F1; kiểu tên công nghệ không chứng minh năng lực đã xác minh.",
+        "Cặp tên-trạng thái không được tính cho phương pháp chỉ trả tên."
+      ]
+    }
+  ],
+  "aggregate": {
+    "mean_name_micro_f1": 0.993416,
+    "min_name_micro_f1": 0.990099,
+    "max_name_micro_f1": 0.995074
+  },
+  "limits": [
+    "25 CV đều giả lập, một cột, có lớp chữ; chưa đo OCR, CV thật hoặc nhiều cột.",
+    "102 nhãn công nghệ gồm 87 applied, 11 applied_in_study, 4 familiar_only và 0 listed_only. Chưa thể kết luận chất lượng nhận diện listed_only trên tập cuối.",
+    "Trạng thái làm quen chỉ có 4 mẫu nhãn nên sai số rất nhạy với một trường hợp; cần trình bày số đếm và từng lỗi.",
+    "5 CV hiệu chỉnh cùng nguồn giả lập với tập cuối; không tuyên bố độc lập nguồn hoặc đại diện thị trường tuyển dụng.",
+    "Duyệt nội dung của chủ dự án không phải thẩm định độc lập của chuyên gia tuyển dụng.",
+    "Đầu ra AI hiện hành chưa có evidence_status. Phép đo trạng thái chỉ chạy nếu có đầu ra thật tương ứng và công bố rõ cách tạo; không tự quy đổi proficiency_level thành bằng chứng."
+  ],
+  "claim": "Kết quả trên 25 CV giả lập; không suy rộng ra mọi CV hoặc chất lượng tuyển dụng."
+}

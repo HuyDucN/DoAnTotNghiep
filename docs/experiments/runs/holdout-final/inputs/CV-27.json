@@ -1,0 +1,9 @@
+{
+  "id": "CV-27",
+  "text": "Lý Quốc Nam\n[EMAIL]\nKỹ năng\nĐóng gói · Docker, Docker Compose, thẻ image theo commit\nCI/CD · GitLab CI, chạy kiểm thử và tạo bản dựng\nVận hành cơ bản · đọc log, kiểm tra cấu hình, khôi phục bản dựng\nKinh nghiệm và dự án\nĐồ án quản lý thiết bị • Nhóm 4 sinh viên\n06/2026 - 09/2026\n• Dựng môi trường chạy thử cho đồ án quản lý thiết bị. Mỗi lần có thay đổi, nhóm có một bản\ndựng để thử trên máy ảo trước buổi demo.\n• Viết pipeline GitLab CI để chạy kiểm thử và đóng gói image Docker. Dùng Docker Compose\nchạy ứng dụng cùng cơ sở dữ liệu.\n• Ghi lại lệnh xem log và khôi phục bản dựng trước đó. Việc triển khai chỉ diễn ra trong phòng\nlab.\nBản dựng phục vụ nghiệm thu\n• Đặt thẻ image theo mã commit để nhóm dễ quay về bản demo đã kiểm thử. Bổ sung kiểm\ntra biến cấu hình cần có và ghi log ngay khi dịch vụ khởi động lỗi.\nHọc vấn\nMạng và an ninh hệ thống, năm 4\nHọc phần Linux thực hành cấu hình quyền tệp, nhật ký dịch vụ và sao lưu máy ảo.\nCV-27  /  CV giả lập dùng để đánh giá",
+  "input_sha256": "b76d10333ec9ea68513d7dd046eb12b6d76824038065a2e45816767c92c4b018",
+  "source_pdf": "DevOps/CV-27.pdf",
+  "source_pdf_sha256": "ade2a38fa30389f0e62f330c9a60791434748d1e62e141260ab4e6d8f841b889",
+  "characters_before_limit": 974,
+  "truncated": false
+}

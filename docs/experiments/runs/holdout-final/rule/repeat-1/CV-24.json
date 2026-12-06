@@ -1,0 +1,24 @@
+{
+  "id": "CV-24",
+  "method": "rule",
+  "repeat": 1,
+  "input_sha256": "4b615a9687cb67711fa415b8dcde0d6b9dcb484cbdfcf98bb80e703bf73e9454",
+  "completed_at_utc": "2026-12-05T15:06:12.255683+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Kubernetes",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    },
+    {
+      "name": "Github Actions",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    }
+  ],
+  "attempts": [],
+  "elapsed_seconds": 0.003257
+}

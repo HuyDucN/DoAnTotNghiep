@@ -1,0 +1,57 @@
+{
+  "id": "CV-21",
+  "method": "ai-context",
+  "repeat": 2,
+  "input_sha256": "003c71b960cfda2374b6ba9601831f3dc05d16cdad6d01d34fa9b0b1525bbf72",
+  "completed_at_utc": "2026-12-05T15:08:54.693936+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Kafka",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Đọc dữ liệu từ Kafka bằng Spark Structured Streaming."
+      ]
+    },
+    {
+      "name": "Spark Structured Streaming",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Đọc dữ liệu từ Kafka bằng Spark Structured Streaming. Ghi bảng theo ngày vào Delta Lake"
+      ]
+    },
+    {
+      "name": "Delta Lake",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Ghi bảng theo ngày vào Delta Lake và đặt ngưỡng cho sự kiện đến muộn."
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "usage": {
+        "completion_tokens": 111,
+        "prompt_tokens": 976,
+        "total_tokens": 1087,
+        "completion_tokens_details": {
+          "audio_tokens": null,
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 896
+        }
+      },
+      "response_model": "grok-4.20-0309-non-reasoning",
+      "raw_response": "{\"technologies\": [{\"name\": \"Kafka\", \"evidence_status\": \"applied\", \"evidence\": [\"Đọc dữ liệu từ Kafka bằng Spark Structured Streaming.\"]}, {\"name\": \"Spark Structured Streaming\", \"evidence_status\": \"applied\", \"evidence\": [\"Đọc dữ liệu từ Kafka bằng Spark Structured Streaming. Ghi bảng theo ngày vào Delta Lake\"]}, {\"name\": \"Delta Lake\", \"evidence_status\": \"applied\", \"evidence\": [\"Ghi bảng theo ngày vào Delta Lake và đặt ngưỡng cho sự kiện đến muộn.\"]}]}",
+      "status": "ok",
+      "elapsed_seconds": 2.642765
+    }
+  ],
+  "elapsed_seconds": 2.642783
+}

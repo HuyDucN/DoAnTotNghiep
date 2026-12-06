@@ -20,6 +20,7 @@ __pycache__/
 .pytest_cache/
 venv/
 backend/venv/
+.venv-cv-experiment/
 
 # Uploaded files
 backend/uploads/
@@ -29,3 +30,25 @@ node_modules/
 
 # Frontend build
 frontend/dist/
+
+# Local environments and generated files
+.venv/
+.venv-*/
+.coverage
+htmlcov/
+*.log
+*.tsbuildinfo
+
+# Word temporary files and report drafts
+~$*
+*.doc
+*.docx
+!docs/Bao-cao-tot-nghiep-Nguyen-Huy-Duc-dung-ten-dang-ky-2026.docx
+
+# Local evidence package contains original screenshots with personal names
+*.zip
+docs/experiments/evidence/
+docs/experiments/kiem-tra-*.json
+
+# Accidental terminal output; keep the local file without publishing it
+/tatus --short

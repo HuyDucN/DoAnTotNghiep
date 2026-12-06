@@ -1,0 +1,24 @@
+{
+  "id": "CV-07",
+  "method": "rule",
+  "repeat": 1,
+  "input_sha256": "bc007152a733fb485281ec533dd0cd916603de481ceeab1b6900fee2fbda3edd",
+  "completed_at_utc": "2026-12-05T15:06:12.170605+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Redis",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    },
+    {
+      "name": "Aws",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    }
+  ],
+  "attempts": [],
+  "elapsed_seconds": 0.002613
+}

@@ -1,0 +1,9 @@
+{
+  "id": "CV-01",
+  "text": "Trần Minh Khoa\n[EMAIL]\nKỹ năng\nLập trình và API · Java, Spring Boot, REST API\nCơ sở dữ liệu · PostgreSQL, chỉ mục, giao dịch và khóa\nKiểm thử · JUnit, kiểm thử đặt lịch đồng thời\nKinh nghiệm và dự án\nDịch vụ đặt lịch phòng khám • Nhóm 5 người\n09/2025 - 11/2026\n• Bảo trì dịch vụ đặt lịch cho ba chi nhánh. Thêm kiểm tra xung đột giờ đặt và mã lỗi riêng để\nứng dụng di động hiển thị đúng nguyên nhân.\n• Dùng Java và Spring Boot viết REST API. Lưu lịch hẹn trong PostgreSQL, đánh chỉ mục theo\nmã chi nhánh và ngày.\n• Viết test JUnit cho trường hợp đặt trùng. Trao đổi với nhóm mobile để chốt định dạng ngày\ngiờ trước khi phát hành.\nGiữ chỗ khi đặt lịch\n• Thêm giao dịch khóa theo khung giờ và dùng 24 ca kiểm thử đồng thời để kiểm tra hai người\nđặt cùng một suất. Khi suất vừa hết, API trả về danh sách giờ thay thế trong cùng ngày.\nHọc vấn\nKỹ thuật phần mềm, tốt nghiệp 2025\nDự án học kỳ quản lý lịch phòng thực hành. Tự viết migration và dữ liệu mẫu để nhóm có thể\nchạy thử trên máy riêng.\nCV-01  /  CV giả lập dùng để đánh giá",
+  "input_sha256": "ed84311cbe6024a1a5f0ffdd53862aa934c6f8e1664596622fb038fceaba70c5",
+  "source_pdf": "Backend/CV-01.pdf",
+  "source_pdf_sha256": "2172c636381181618b992bcbeb1ae3c3f5af0bfd4af00daecec7fb38bde683f7",
+  "characters_before_limit": 1027,
+  "truncated": false
+}

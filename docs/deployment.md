@@ -19,11 +19,17 @@
 
 - **CI** (`.github/workflows/ci.yml`): chạy trên mọi push/PR —
   backend (`pytest`, kiểm tra Alembic single head), frontend (`tsc`, `lint`, `test`),
-  PR còn build thử 2 image Docker.
-- **CD** (`.github/workflows/cd.yml`): khi push lên `main` hoặc `develop` —
-  build + push 2 image lên GHCR với tag `<nhánh>` và `<sha>` (riêng `main`
+  PR/main/develop còn build thử 2 image Docker + smoke test
+  `docker compose up --wait`, gọi `/health`, chạy lại `alembic upgrade head`
+  và `backend/healthcheck.py`.
+- **CD** (`.github/workflows/cd.yml`): chỉ chạy sau khi workflow **CI**
+  hoàn tất (`workflow_run`, yêu cầu CI `success`) trên `main` hoặc `develop` —
+  job `guard` resolve đúng branch/SHA của CI run rồi fail-fast nếu main thiếu
+  `VPS_HOST`, `VPS_USER`, `VPS_SSH_KEY`, `VITE_API_URL`; sau đó build + push 2 image
+  lên GHCR với tag `<nhánh>` và `<sha>` (riêng `main`
   có thêm tag `latest`). Job `deploy` về VPS chỉ chạy từ `main`
-  (develop chỉ build image để test, không deploy production).
+  (develop chỉ build image để test, không deploy production). Chạy tay bằng
+  `workflow_dispatch` vẫn được (dùng `VITE_API_URL` từ Actions variables hoặc input).
 
 ## 3. Bật deploy tự động về VPS (tùy chọn)
 

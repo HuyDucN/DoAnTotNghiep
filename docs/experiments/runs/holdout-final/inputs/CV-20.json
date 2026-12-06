@@ -1,0 +1,9 @@
+{
+  "id": "CV-20",
+  "text": "Keira Bram\n[EMAIL]\nTechnical skills\nWarehouse modeling · dbt, Snowflake, event grain\nAnalytics · SQL window functions, cohort reporting\nData quality · freshness checks, late-event handling\nExperience and projects\nProduct analytics • Warehouse modeling\n04/2022 - 11/2026\n• Rebuilt product activity tables around a consistent event grain. Worked with product\nmanagers to define an active workspace and distinguish trial from paid activity.\n• Modeled events in dbt on Snowflake. Used SQL window functions to identify the first\nqualifying action in a session.\n• Added source freshness checks and wrote a short guide on how to interpret late events in\nthe weekly numbers.\nActivation cohort model\n• Built a daily model of signup cohorts with a fixed reporting cut-off. Diffed two weeks of old\nand new reports to explain changes from reopened accounts and test workspace activity.\nEducation\nBSc, Statistics, 2021\nStudied experimental design and time-series reporting. Built a coursework dashboard on\nmonthly library usage.\nCV-20  /  Synthetic CV for evaluation",
+  "input_sha256": "89aa7273156e0fc6be38c33e01de4017bddbf1ecabdac4fa4031710a93c1b309",
+  "source_pdf": "Data/CV-20.pdf",
+  "source_pdf_sha256": "a456d1cbf60f2f1513119ec9b88bfd6e12829104f41752f1ae14ca8e387b3118",
+  "characters_before_limit": 1053,
+  "truncated": false
+}

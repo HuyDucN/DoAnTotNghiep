@@ -1,0 +1,78 @@
+{
+  "id": "CV-29",
+  "method": "ai-context",
+  "repeat": 2,
+  "input_sha256": "abdd08b968157d4eaee21a93357f9a64e7c9b4165f716c7fe9fc1bf6034e11e7",
+  "completed_at_utc": "2026-12-05T15:09:15.189073+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "GitOps",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "GitOps · Argo CD, Kubernetes, Kustomize",
+        "Phụ trách luồng triển khai cho nền tảng thử nghiệm nội bộ. Tách thay đổi cấu hình theo môi trường để có thể xem lại trước khi đồng bộ."
+      ]
+    },
+    {
+      "name": "Argo CD",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "GitOps · Argo CD, Kubernetes, Kustomize",
+        "Dùng Argo CD đồng bộ manifest lên Kubernetes."
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "GitOps · Argo CD, Kubernetes, Kustomize",
+        "Dùng Argo CD đồng bộ manifest lên Kubernetes."
+      ]
+    },
+    {
+      "name": "Kustomize",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "GitOps · Argo CD, Kubernetes, Kustomize",
+        "Chuẩn hóa cấu hình với Kustomize và lưu thông tin nhạy cảm trong Vault."
+      ]
+    },
+    {
+      "name": "Vault",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Cấu hình và thông tin nhạy cảm · Vault, cấu hình theo môi trường",
+        "Chuẩn hóa cấu hình với Kustomize và lưu thông tin nhạy cảm trong Vault."
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "usage": {
+        "completion_tokens": 268,
+        "prompt_tokens": 976,
+        "total_tokens": 1244,
+        "completion_tokens_details": {
+          "audio_tokens": null,
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 640
+        }
+      },
+      "response_model": "grok-4.20-0309-non-reasoning",
+      "raw_response": "{\"technologies\": [{\"name\": \"GitOps\", \"evidence_status\": \"applied\", \"evidence\": [\"GitOps · Argo CD, Kubernetes, Kustomize\", \"Phụ trách luồng triển khai cho nền tảng thử nghiệm nội bộ. Tách thay đổi cấu hình theo môi trường để có thể xem lại trước khi đồng bộ.\"]}, {\"name\": \"Argo CD\", \"evidence_status\": \"applied\", \"evidence\": [\"GitOps · Argo CD, Kubernetes, Kustomize\", \"Dùng Argo CD đồng bộ manifest lên Kubernetes.\"]}, {\"name\": \"Kubernetes\", \"evidence_status\": \"applied\", \"evidence\": [\"GitOps · Argo CD, Kubernetes, Kustomize\", \"Dùng Argo CD đồng bộ manifest lên Kubernetes.\"]}, {\"name\": \"Kustomize\", \"evidence_status\": \"applied\", \"evidence\": [\"GitOps · Argo CD, Kubernetes, Kustomize\", \"Chuẩn hóa cấu hình với Kustomize và lưu thông tin nhạy cảm trong Vault.\"]}, {\"name\": \"Vault\", \"evidence_status\": \"applied\", \"evidence\": [\"Cấu hình và thông tin nhạy cảm · Vault, cấu hình theo môi trường\", \"Chuẩn hóa cấu hình với Kustomize và lưu thông tin nhạy cảm trong Vault.\"]}]}",
+      "status": "ok",
+      "elapsed_seconds": 3.465989
+    }
+  ],
+  "elapsed_seconds": 3.466004
+}

@@ -1,0 +1,85 @@
+{
+  "id": "CV-16",
+  "method": "ai-context",
+  "repeat": 3,
+  "input_sha256": "b398a47c465467b6e24423f77a2f96a71b9a19655ba48b1f119b3a498b509959",
+  "completed_at_utc": "2026-12-05T15:09:57.761793+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "TypeScript",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "• Used TypeScript and Lit for web components. Stored local drafts in IndexedDB and queued updates with a service worker."
+      ]
+    },
+    {
+      "name": "Lit",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "• Used TypeScript and Lit for web components. Stored local drafts in IndexedDB and queued updates with a service worker."
+      ]
+    },
+    {
+      "name": "Web Components",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Frontend development · TypeScript, Lit, web components",
+        "• Used TypeScript and Lit for web components. Stored local drafts in IndexedDB and queued updates with a service worker."
+      ]
+    },
+    {
+      "name": "IndexedDB",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Offline behavior · IndexedDB, service workers, draft recovery",
+        "• Used TypeScript and Lit for web components. Stored local drafts in IndexedDB and queued updates with a service worker."
+      ]
+    },
+    {
+      "name": "Service Worker",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Offline behavior · IndexedDB, service workers, draft recovery",
+        "• Used TypeScript and Lit for web components. Stored local drafts in IndexedDB and queued updates with a service worker."
+      ]
+    },
+    {
+      "name": "Cypress",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Testing · Cypress, reconnection, save conflicts",
+        "• Covered offline and reconnect flows with Cypress. Coordinated schema changes with the API team."
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "usage": {
+        "completion_tokens": 303,
+        "prompt_tokens": 886,
+        "total_tokens": 1189,
+        "completion_tokens_details": {
+          "audio_tokens": null,
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 768
+        }
+      },
+      "response_model": "grok-4.20-0309-non-reasoning",
+      "raw_response": "{\"technologies\": [{\"name\": \"TypeScript\", \"evidence_status\": \"applied\", \"evidence\": [\"• Used TypeScript and Lit for web components. Stored local drafts in IndexedDB and queued updates with a service worker.\"]}, {\"name\": \"Lit\", \"evidence_status\": \"applied\", \"evidence\": [\"• Used TypeScript and Lit for web components. Stored local drafts in IndexedDB and queued updates with a service worker.\"]}, {\"name\": \"Web Components\", \"evidence_status\": \"applied\", \"evidence\": [\"Frontend development · TypeScript, Lit, web components\", \"• Used TypeScript and Lit for web components. Stored local drafts in IndexedDB and queued updates with a service worker.\"]}, {\"name\": \"IndexedDB\", \"evidence_status\": \"applied\", \"evidence\": [\"Offline behavior · IndexedDB, service workers, draft recovery\", \"• Used TypeScript and Lit for web components. Stored local drafts in IndexedDB and queued updates with a service worker.\"]}, {\"name\": \"Service Worker\", \"evidence_status\": \"applied\", \"evidence\": [\"Offline behavior · IndexedDB, service workers, draft recovery\", \"• Used TypeScript and Lit for web components. Stored local drafts in IndexedDB and queued updates with a service worker.\"]}, {\"name\": \"Cypress\", \"evidence_status\": \"applied\", \"evidence\": [\"Testing · Cypress, reconnection, save conflicts\", \"• Covered offline and reconnect flows with Cypress. Coordinated schema changes with the API team.\"]}]}",
+      "status": "ok",
+      "elapsed_seconds": 4.207545
+    }
+  ],
+  "elapsed_seconds": 4.207563
+}

@@ -1,0 +1,9 @@
+{
+  "id": "CV-23",
+  "text": "Tạ Yến Chi\n[EMAIL]\nKỹ năng\nPhân tích báo cáo · PostgreSQL, bảng tổng hợp, thời gian trong ca trực\nTrực quan hóa và đối chiếu · Metabase, Excel\nĐịnh nghĩa chỉ số · thời gian phản hồi, phiếu mở lại, phân nhóm theo kênh\nKinh nghiệm và dự án\nPhân tích chất lượng dịch vụ • Hỗ trợ khách hàng\n09/2025 - 11/2026\n• Làm báo cáo thời gian phản hồi của bộ phận hỗ trợ. Tách yêu cầu theo kênh và chỉ tính thời\ngian trong ca trực khi đo cam kết xử lý.\n• Dùng PostgreSQL tạo bảng tổng hợp, dựng biểu đồ bằng Metabase. Xuất mẫu dữ liệu sang\nExcel để đối chiếu trường hợp sát giờ giao ca.\n• Thống nhất với quản lý cách tính cho phiếu được mở lại. Dashboard được cập nhật hằng\nngày sau khi chốt dữ liệu ca tối.\nQuy tắc đo phản hồi đầu tiên\n• Phân biệt phản hồi tự động với trả lời của nhân viên trong các bảng nguồn. Đối chiếu thủ\ncông 30 phiếu thuộc ba kênh để chốt logic đo trước khi đưa lên dashboard.\nHọc vấn\nHệ thống thông tin quản lý, tốt nghiệp 2025\nĐồ án báo cáo chất lượng hỗ trợ theo tuần. Làm bảng theo dõi tồn đọng và mô tả rõ cách tính\ntuổi phiếu.\nCV-23  /  CV giả lập dùng để đánh giá",
+  "input_sha256": "a15884d9131e8cf67fdffb022763f1af270e5b95e7c7aa922414c082ed5c06d8",
+  "source_pdf": "Data/CV-23.pdf",
+  "source_pdf_sha256": "8dffde2aea147400b472ef3d3dc3aa41b7bb5b0088abc03d5be0276a4a705b4f",
+  "characters_before_limit": 1081,
+  "truncated": false
+}

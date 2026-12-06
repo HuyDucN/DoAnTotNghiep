@@ -1,0 +1,65 @@
+{
+  "id": "CV-02",
+  "method": "ai-context",
+  "repeat": 1,
+  "input_sha256": "e4a56314b05d78c70c83ce1edfefcf7a77eed508d88ac30a4f21d9f760923441",
+  "completed_at_utc": "2026-12-05T14:49:16.721824+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Python",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Built asynchronous workers with Python and Celery."
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Used Redis for queue coordination and PostgreSQL for invoice state."
+      ]
+    },
+    {
+      "name": "Redis",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Used Redis for queue coordination and PostgreSQL for invoice state."
+      ]
+    },
+    {
+      "name": "Celery",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Built asynchronous workers with Python and Celery."
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "usage": {
+        "completion_tokens": 120,
+        "prompt_tokens": 904,
+        "total_tokens": 1024,
+        "completion_tokens_details": {
+          "audio_tokens": null,
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 128
+        }
+      },
+      "response_model": "grok-4.20-0309-non-reasoning",
+      "raw_response": "{\"technologies\": [{\"name\": \"Python\", \"evidence_status\": \"applied\", \"evidence\": [\"Built asynchronous workers with Python and Celery.\"]}, {\"name\": \"PostgreSQL\", \"evidence_status\": \"applied\", \"evidence\": [\"Used Redis for queue coordination and PostgreSQL for invoice state.\"]}, {\"name\": \"Redis\", \"evidence_status\": \"applied\", \"evidence\": [\"Used Redis for queue coordination and PostgreSQL for invoice state.\"]}, {\"name\": \"Celery\", \"evidence_status\": \"applied\", \"evidence\": [\"Built asynchronous workers with Python and Celery.\"]}]}",
+      "status": "ok",
+      "elapsed_seconds": 3.056676
+    }
+  ],
+  "elapsed_seconds": 3.056684
+}

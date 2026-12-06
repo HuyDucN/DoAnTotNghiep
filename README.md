@@ -1,99 +1,110 @@
-# AI CV Skill Gap
+# Hệ thống AI phân tích CV
 
-Hệ thống phân tích khoảng cách kỹ năng (Skill Gap) trên CV bằng AI — so sánh kỹ năng ứng viên với yêu cầu công việc, tính match score và đưa ra lời khuyên học tập.
+Đồ án tốt nghiệp của **Nguyễn Huy Đức**, lớp **22CT3**, ngành **Công nghệ thông tin**.
+Giảng viên hướng dẫn: **TS. Nguyễn Hà Huy Cường**. Năm báo cáo: **2026**.
 
-## Cấu trúc thư mục
+Ứng dụng AI CV Skill Gap đọc CV, trích xuất kỹ năng, đối chiếu với yêu cầu công việc và đưa ra gợi ý học tập. Điểm so khớp được tính bằng công thức có trọng số, phân biệt kỹ năng đã đáp ứng, cần nâng cao và còn thiếu.
 
-```
-DoAnTotNghiep/
-├── backend/                    # FastAPI (Python)
-│   ├── app/
-│   │   ├── api/                # Route handlers: auth, cv, jobs, skills, users, admin
-│   │   ├── core/               # Config, database, security (JWT)
-│   │   ├── models/             # SQLAlchemy ORM models
-│   │   ├── schemas/            # Pydantic schemas
-│   │   └── services/           # AI analyzer, CV parser, skill matcher
-│   ├── uploads/                # CV files (PDF/DOCX)
-│   ├── .env                    # Biến môi trường (tạo từ .env.example)
-│   └── requirements.txt
-│
-├── frontend/                   # React + Vite + TypeScript
-│   └── src/
-│       ├── components/
-│       │   └── layout/         # AppLayout, Sidebar, Topbar
-│       ├── pages/
-│       │   ├── auth/           # Login, Register, ForgotPassword, ResetPassword
-│       │   ├── dashboard/      # DashboardPage
-│       │   ├── cv/             # CVPage (upload & quản lý CV)
-│       │   ├── jobs/           # JobsPage (tìm việc & match)
-│       │   ├── profile/        # SkillProfilePage
-│       │   ├── reports/        # ReportsPage (lịch sử phân tích)
-│       │   ├── settings/       # SettingsPage
-│       │   └── admin/          # AdminPage (quản trị)
-│       ├── services/           # API client (axios)
-│       ├── store/              # Zustand auth store
-│       ├── types/              # TypeScript interfaces
-│       └── styles/             # Global CSS
-│
-├── docs/
-│   ├── architecture/
-│   └── requirements/
-│
-├── scripts/                    # PowerShell scripts tiện ích
-│   ├── setup.ps1               # Cài đặt toàn bộ dependencies
-│   ├── start_backend.ps1       # Khởi động Backend
-│   └── start_frontend.ps1      # Khởi động Frontend
-│
-└── README.md
-```
+## Tài liệu và báo cáo
 
-## Hướng dẫn cài đặt lần đầu
+- [Báo cáo tốt nghiệp đúng tên đề tài đăng ký](docs/Bao-cao-tot-nghiep-Nguyen-Huy-Duc-dung-ten-dang-ky-2026.docx).
+- [Kết quả thực nghiệm 25 CV giả lập](docs/experiments/cv_skill_holdout_results.md).
+- [Hướng dẫn tái lập thực nghiệm](docs/experiments/cv_skill_experiment_runbook.md).
+- [Hướng dẫn triển khai](docs/deployment.md).
+- [Danh sách bước demo bảo vệ](docs/demo_checklist.md).
+
+Các ảnh minh chứng gốc, bản chụp dữ liệu demo và gói minh chứng ZIP được giữ riêng trên máy vì có thể chứa tên người dùng. Bản báo cáo và dữ liệu CV giả lập phục vụ thực nghiệm được đưa vào kho mã nguồn.
+
+## Chức năng
+
+- Đăng ký, đăng nhập và phân quyền ứng viên, nhà tuyển dụng, quản trị viên.
+- Tải CV PDF/DOCX; hỗ trợ OCR khi môi trường đã cài Tesseract.
+- Phân tích CV qua API tương thích OpenAI; xem và chỉnh sửa hồ sơ kỹ năng.
+- Quản lý công việc, so khớp CV–JD, giải thích điểm và lưu kết quả.
+- Gợi ý kỹ năng cần học; quản lý nhà tuyển dụng và theo dõi ứng viên.
+
+## Công nghệ
+
+| Thành phần | Công nghệ |
+| --- | --- |
+| Backend | Python, FastAPI, SQLAlchemy, Alembic |
+| Dữ liệu | MySQL; Redis tùy cấu hình |
+| AI | API tương thích OpenAI, model cấu hình qua `OPENAI_MODEL` |
+| Frontend | React 19, TypeScript, Vite, TanStack Query, Zustand |
+| Xử lý CV | PyMuPDF, python-docx, Tesseract OCR |
+| Triển khai | Docker Compose, GitHub Actions |
+
+## Cài đặt trên Windows
+
+Cần Python **3.11**, Node.js **24** và MySQL **8**. Tesseract với gói ngôn ngữ `vie` và `eng` cần thiết nếu sử dụng OCR.
 
 ```powershell
-# Clone project và chạy setup
-cd d:\DoAnTotNghiep
+git clone https://github.com/HuyDucN/DoAnTotNghiep.git
+cd DoAnTotNghiep
+git switch feature/fixCICD
 .\scripts\setup.ps1
 ```
 
-Sau đó chỉnh sửa `backend\.env` với thông tin thực tế của bạn (DB, Gemini API key).
+Mở `backend/.env` được tạo từ `backend/.env.example` và điền thông tin của môi trường chạy:
 
-## Chạy dự án (Development)
+- `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`: kết nối MySQL.
+- `SECRET_KEY`: chuỗi bí mật riêng cho chữ ký đăng nhập; có thể tạo bằng `python -c "import secrets; print(secrets.token_hex(32))"`.
+- `OPENAI_BASE_URL`, `OPENAI_API_KEY`, `OPENAI_MODEL`: địa chỉ, khóa và model được nhà cung cấp cấp quyền. Thực nghiệm của báo cáo dùng ID `grok-4.20-0309-non-reasoning` do nhà cung cấp trả về.
+- `TESSERACT_CMD`: đường dẫn chương trình Tesseract nếu máy chưa thêm vào PATH.
 
-Mở **2 terminal** và chạy song song:
+Tạo một cơ sở dữ liệu rỗng với tên trùng `DB_NAME`, sau đó chạy migration:
 
-**Terminal 1 — Backend:**
 ```powershell
+cd backend
+.\venv\Scripts\python.exe -m alembic upgrade head
+cd ..
+```
+
+`backend/.env` được đọc khi khởi động backend. Khi đã lưu `OPENAI_MODEL` tại đây, không cần nhập lại `$env:OPENAI_MODEL` mỗi lần chạy. Tệp `.env` ở thư mục gốc dành cho Docker Compose.
+
+## Chạy ứng dụng
+
+Mở hai cửa sổ PowerShell tại thư mục dự án:
+
+```powershell
+# Cửa sổ 1
 .\scripts\start_backend.ps1
 ```
-→ API chạy tại: http://localhost:8000  
-→ Swagger UI: http://localhost:8000/docs
 
-**Terminal 2 — Frontend:**
 ```powershell
+# Cửa sổ 2
 .\scripts\start_frontend.ps1
 ```
-→ App chạy tại: http://localhost:5173
 
-## Chạy thủ công (nếu cần)
+Giao diện: <http://localhost:5173>. API: <http://localhost:8000>. Tài liệu API: <http://localhost:8000/docs>.
+
+## Kiểm tra
 
 ```powershell
-# Backend
-cd d:\DoAnTotNghiep\backend
-python -m uvicorn app.main:app --reload --port 8000
-
-# Frontend
-cd d:\DoAnTotNghiep\frontend
-npm run dev
+.\backend\venv\Scripts\python.exe -m pytest tests -q
+npm --prefix frontend test
+npm --prefix frontend run lint
+npm --prefix frontend run build
 ```
 
-## Stack công nghệ
+Các bài kiểm thử tự động sử dụng dữ liệu kiểm thử. Chạy thực nghiệm gọi AI thật cần khóa API và có thể phát sinh phí; xem hướng dẫn thực nghiệm trước khi chạy.
 
-| Thành phần | Công nghệ |
-|------------|-----------|
-| Backend    | FastAPI, SQLAlchemy, MySQL, Alembic |
-| AI         | Google Gemini 1.5 Flash |
-| Frontend   | React 18, Vite, TypeScript, Zustand, Axios |
-| Auth       | JWT (python-jose), bcrypt |
-| CV Parsing | PyMuPDF, python-docx, Tesseract OCR |
+## Kết quả thực nghiệm và phạm vi
 
-> *Lưu ý: Bạn có thể đăng nhập bằng tính năng "Tài khoản demo" trên giao diện để trải nghiệm nhanh các tính năng AI giả lập.*
+Trên **25 CV giả lập** thuộc tập đánh giá cuối, phương pháp từ khóa đạt Micro-F1 tên kỹ năng **0,537931**; AI đạt trung bình **0,993416** qua ba lần chạy. F1 cặp tên kỹ năng–trạng thái bằng chứng của AI là **0,924336**. Năm CV khác được dùng cho hiệu chỉnh.
+
+Đây là kết quả trích xuất trên dữ liệu giả lập có nhãn đã duyệt, chưa đại diện cho mọi CV thực tế. Điểm so khớp CV–JD của ứng dụng là điểm đáp ứng yêu cầu theo công thức, không phải tỷ lệ chính xác AI. Các hạn chế và lỗi quan sát trong ca demo được trình bày trong báo cáo.
+
+## Cấu trúc chính
+
+```text
+backend/              API, xử lý CV, AI và migration
+frontend/             Giao diện React
+data/ground_truth/    Quy tắc đánh giá và nhãn CV giả lập
+demo_data/            Công cụ và CV giả lập phục vụ demo
+docs/                 Báo cáo, tài liệu, kết quả thực nghiệm
+scripts/              Lệnh chạy ứng dụng, triển khai, thực nghiệm
+tests/                Kiểm thử backend và thực nghiệm
+```
+
+Tệp cấu hình bí mật, CV người dùng tải lên, bản sao cơ sở dữ liệu, môi trường Python, `node_modules`, bản build và tệp Word tạm được loại khỏi Git. Người clone kho cần tự cấu hình `.env` và tạo cơ sở dữ liệu.

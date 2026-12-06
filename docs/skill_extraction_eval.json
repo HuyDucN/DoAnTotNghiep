@@ -1,14 +1,16 @@
 {
   "samples": 20,
+  "method": "rule-vs-llm comparison; see docs/skill_extraction_eval.md",
+  "warning": "Do NOT cite a lone 1.0 as proof — this set is short phrases inside the catalog.",
   "micro": {
-    "precision": 1.0,
+    "precision": 0.8302,
     "recall": 1.0,
-    "f1": 1.0
+    "f1": 0.9072
   },
   "macro": {
-    "precision": 1.0,
+    "precision": 0.8467,
     "recall": 1.0,
-    "f1": 1.0
+    "f1": 0.8815
   },
   "per_sample": [
     {
@@ -53,11 +55,14 @@
     },
     {
       "id": "sample-06",
-      "precision": 1.0,
+      "precision": 0.6,
       "recall": 1.0,
-      "f1": 1.0,
+      "f1": 0.75,
       "missing": [],
-      "extra": []
+      "extra": [
+        "ci/cd",
+        "linux"
+      ]
     },
     {
       "id": "sample-07",
@@ -93,11 +98,14 @@
     },
     {
       "id": "sample-11",
-      "precision": 1.0,
+      "precision": 0.3333,
       "recall": 1.0,
-      "f1": 1.0,
+      "f1": 0.5,
       "missing": [],
-      "extra": []
+      "extra": [
+        "github_actions",
+        "jenkins"
+      ]
     },
     {
       "id": "sample-12",
@@ -141,35 +149,44 @@
     },
     {
       "id": "sample-17",
-      "precision": 1.0,
+      "precision": 0.75,
       "recall": 1.0,
-      "f1": 1.0,
+      "f1": 0.8571,
       "missing": [],
-      "extra": []
+      "extra": [
+        "deep_learning"
+      ]
     },
     {
       "id": "sample-18",
-      "precision": 1.0,
+      "precision": 0.5,
       "recall": 1.0,
-      "f1": 1.0,
+      "f1": 0.6667,
       "missing": [],
-      "extra": []
+      "extra": [
+        "linux"
+      ]
     },
     {
       "id": "sample-19",
-      "precision": 1.0,
+      "precision": 0.0,
       "recall": 1.0,
-      "f1": 1.0,
+      "f1": 0.0,
       "missing": [],
-      "extra": []
+      "extra": [
+        "figma",
+        "jira"
+      ]
     },
     {
       "id": "sample-20",
-      "precision": 1.0,
+      "precision": 0.75,
       "recall": 1.0,
-      "f1": 1.0,
+      "f1": 0.8571,
       "missing": [],
-      "extra": []
+      "extra": [
+        "spring"
+      ]
     }
   ]
 }

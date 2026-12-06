@@ -1,0 +1,36 @@
+{
+  "id": "CV-01",
+  "method": "rule",
+  "repeat": 1,
+  "input_sha256": "ed84311cbe6024a1a5f0ffdd53862aa934c6f8e1664596622fb038fceaba70c5",
+  "completed_at_utc": "2026-12-05T15:06:12.155112+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Java",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    },
+    {
+      "name": "Spring",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    },
+    {
+      "name": "Spring Boot",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    },
+    {
+      "name": "Postgresql",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    }
+  ],
+  "attempts": [],
+  "elapsed_seconds": 0.007731
+}

@@ -1,0 +1,9 @@
+{
+  "id": "CV-08",
+  "text": "Nadia Verrin\n[EMAIL]\nTechnical skills\nServices and security · TypeScript, NestJS, middleware, access control\nData · MongoDB, policy lookups\nTesting and performance · Jest, k6, query profiling\nExperience and projects\nDocument access platform • Application security\n04/2022 - 11/2026\n• Maintained a permissions service for a document portal. Moved common access checks into\nmiddleware and added an audit record for policy changes.\n• Wrote TypeScript services with NestJS. Used MongoDB for policy documents and Jest for\nintegration tests.\n• Profiled slow lookups and simplified the policy query. Ran a small load test with k6 before\nopening the feature to all teams.\nAccess review export\n• Implemented a paginated export of resource grants for internal access reviews. Added an\naudit event for each export and checked that delegated administrators only received grants\nwithin their scope.\nEducation\nBSc, Information Systems, 2021\nBuilt a prototype approval workflow for shared documents as a graduation project. Wrote a\nshort guide on role assignments.\nCV-08  /  Synthetic CV for evaluation",
+  "input_sha256": "e505b20a4be901cd667562278771aeaa8d1cf3bd29b7596c8d56a781b5aaf957",
+  "source_pdf": "Backend/CV-08.pdf",
+  "source_pdf_sha256": "8c623802b3051c6393dcc3cfa21a03d7183a1ad18577abc17c4eac6d5c66516a",
+  "characters_before_limit": 1087,
+  "truncated": false
+}

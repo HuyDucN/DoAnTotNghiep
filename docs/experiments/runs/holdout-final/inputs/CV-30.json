@@ -1,0 +1,9 @@
+{
+  "id": "CV-30",
+  "text": "Noah Bracken\n[EMAIL]\nTechnical skills\nCI/CD · Jenkins, PowerShell, repeatable builds\nArtifact management · Artifactory, checksums, commit-based versioning\nRelease validation · smoke testing, artifact verification\nExperience and projects\nDesktop release pipeline • Build team\n09/2025 - 11/2026\n• Supported weekly releases for a desktop companion app. Made builds repeatable and\nseparated unsigned test artifacts from release candidates.\n• Used Jenkins pipelines and PowerShell build scripts. Published versioned artifacts to\nArtifactory and tracked promotion by commit hash.\n• Added a check for mismatched build metadata. Worked with QA to define a smoke test\nbefore release tagging.\nBuild verification\n• Generated a manifest containing the package version, commit and artifact checksum.\nVerified it during promotion and exercised a stale-package scenario during the weekly\nrelease rehearsal.\nEducation\nDiploma, Systems Administration, 2025\nBuilt a scheduled backup and restore lab, with checks that compared restored archives to the\nsource.\nCV-30  /  Synthetic CV for evaluation",
+  "input_sha256": "b726583baebc5c959a96ac7d691b72d7f000ab52d58d468edfdabfa5946db45b",
+  "source_pdf": "DevOps/CV-30.pdf",
+  "source_pdf_sha256": "bbfd5e733aa7ea52589307cce4bc461b1722998cdce55ecb35cbec4e6c3aebb2",
+  "characters_before_limit": 1078,
+  "truncated": false
+}

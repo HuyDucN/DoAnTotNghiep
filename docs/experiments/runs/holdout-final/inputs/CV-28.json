@@ -1,0 +1,9 @@
+{
+  "id": "CV-28",
+  "text": "Emery Quill\n[EMAIL]\nTechnical skills\nCloud infrastructure · AWS VPC, ECS, Terraform\nAccess management · IAM roles, environment isolation\nOperations · CloudWatch, task troubleshooting, deployment cost review\nExperience and projects\nDocument processing platform • Cloud operations\n04/2022 - 11/2026\n• Maintained cloud infrastructure for a document processing service. Separated staging and\nproduction permissions and reviewed cost changes after each rollout.\n• Provisioned AWS VPC and ECS resources with Terraform. Used IAM role assumptions and\nCloudWatch dashboards to trace failed tasks.\n• Reworked the module inputs so service teams could update scaling settings without\nmodifying shared network configuration.\nEnvironment isolation\n• Moved production jobs onto separate service roles and changed staging aliases to dedicated\nqueues. Checked that scheduled tasks in staging could not access the production output\nbucket.\nEducation\nBSc, Computing and Networks, 2021\nCapstone designed a service on a private virtual network, with an operations guide and a cost\nestimate for light usage.\nCV-28  /  Synthetic CV for evaluation",
+  "input_sha256": "742011c7b875aa9d2292163fe4fe403271b192c35dd2be06bae0e5ced22419d2",
+  "source_pdf": "DevOps/CV-28.pdf",
+  "source_pdf_sha256": "989c8b232c3c742d0bbac7235a2d77434dd4a9411c30899b84e379b2a67af30a",
+  "characters_before_limit": 1123,
+  "truncated": false
+}

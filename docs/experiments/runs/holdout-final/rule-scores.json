@@ -1,0 +1,583 @@
+{
+  "method": "rule",
+  "purpose": "final_evaluation",
+  "dataset_sha256": "cb8286b3c1b4c6c64b7e84e0e6ca78b377288c3193e209f3b021a56a41b53fee",
+  "policy_sha256": "c9f01e8b41f46839ab61be0bf253625ca6f8547b97c665a24beff9dca71179bd",
+  "scored_at_utc": "2026-12-05T15:06:28.038364+00:00",
+  "repetitions": [
+    {
+      "repeat": 1,
+      "publication_status": "scored_with_declared_limits",
+      "sample_count": 25,
+      "success_count": 25,
+      "failure_count": 0,
+      "name_micro": {
+        "tp": 39,
+        "fp": 4,
+        "fn": 63,
+        "precision": 0.906977,
+        "recall": 0.382353,
+        "f1": 0.537931
+      },
+      "name_macro_per_cv": {
+        "precision": 0.866667,
+        "recall": 0.380667,
+        "f1": 0.510095
+      },
+      "name_recall_by_reference_state": {
+        "applied": {
+          "support": 87,
+          "found": 33,
+          "recall": 0.37931
+        },
+        "applied_in_study": {
+          "support": 11,
+          "found": 4,
+          "recall": 0.363636
+        },
+        "listed_only": {
+          "support": 0,
+          "found": 0,
+          "recall": null
+        },
+        "familiar_only": {
+          "support": 4,
+          "found": 2,
+          "recall": 0.5
+        }
+      },
+      "evidence_status_score": null,
+      "mean_elapsed_seconds_all_samples": 0.003832,
+      "token_usage_all_attempts": {},
+      "version_conflicts": [],
+      "adjudication_required": [],
+      "per_sample": [
+        {
+          "id": "CV-01",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75
+          },
+          "missing": [
+            "junit"
+          ],
+          "extra": [
+            "spring"
+          ],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.007731
+        },
+        {
+          "id": "CV-04",
+          "status": "ok",
+          "name_score": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4
+          },
+          "missing": [
+            "go",
+            "openapi",
+            "sqlite"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.002692
+        },
+        {
+          "id": "CV-05",
+          "status": "ok",
+          "name_score": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.666667,
+            "recall": 0.5,
+            "f1": 0.571429
+          },
+          "missing": [
+            ".net",
+            "sql_server"
+          ],
+          "extra": [
+            "sql"
+          ],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.002891
+        },
+        {
+          "id": "CV-06",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.75,
+            "recall": 0.5,
+            "f1": 0.6
+          },
+          "missing": [
+            "debezium",
+            "grafana",
+            "kotlin"
+          ],
+          "extra": [
+            "spring"
+          ],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.004019
+        },
+        {
+          "id": "CV-07",
+          "status": "ok",
+          "name_score": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1": 0.571429
+          },
+          "missing": [
+            "eloquent",
+            "laravel",
+            "php"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.002613
+        },
+        {
+          "id": "CV-08",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.6,
+            "f1": 0.75
+          },
+          "missing": [
+            "jest",
+            "k6"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.003765
+        },
+        {
+          "id": "CV-09",
+          "status": "ok",
+          "name_score": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.666667
+          },
+          "missing": [
+            "playwright",
+            "react_hook_form"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.003735
+        },
+        {
+          "id": "CV-10",
+          "status": "ok",
+          "name_score": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.333333,
+            "f1": 0.5
+          },
+          "missing": [
+            "axe_core",
+            "pinia",
+            "storybook",
+            "vitest"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.003675
+        },
+        {
+          "id": "CV-11",
+          "status": "ok",
+          "name_score": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1": 0.571429
+          },
+          "missing": [
+            "css",
+            "css_grid",
+            "html"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.003419
+        },
+        {
+          "id": "CV-12",
+          "status": "ok",
+          "name_score": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4
+          },
+          "missing": [
+            "lighthouse",
+            "mdx",
+            "tailwind_css"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.003223
+        },
+        {
+          "id": "CV-13",
+          "status": "ok",
+          "name_score": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.333333,
+            "f1": 0.5
+          },
+          "missing": [
+            "reactive_forms",
+            "rxjs"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.004044
+        },
+        {
+          "id": "CV-15",
+          "status": "ok",
+          "name_score": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "missing": [
+            "chart.js",
+            "graphql",
+            "sveltekit"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.00287
+        },
+        {
+          "id": "CV-16",
+          "status": "ok",
+          "name_score": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 5,
+            "precision": 1.0,
+            "recall": 0.166667,
+            "f1": 0.285714
+          },
+          "missing": [
+            "cypress",
+            "indexeddb",
+            "lit",
+            "service_worker",
+            "web_components"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.003849
+        },
+        {
+          "id": "CV-18",
+          "status": "ok",
+          "name_score": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.666667,
+            "f1": 0.8
+          },
+          "missing": [
+            "bigquery"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.00469
+        },
+        {
+          "id": "CV-19",
+          "status": "ok",
+          "name_score": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4
+          },
+          "missing": [
+            "matplotlib",
+            "pandas",
+            "spark"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.002807
+        },
+        {
+          "id": "CV-20",
+          "status": "ok",
+          "name_score": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.666667,
+            "f1": 0.8
+          },
+          "missing": [
+            "snowflake"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.004978
+        },
+        {
+          "id": "CV-21",
+          "status": "ok",
+          "name_score": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.333333,
+            "f1": 0.5
+          },
+          "missing": [
+            "delta_lake",
+            "spark_structured_streaming"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.003795
+        },
+        {
+          "id": "CV-22",
+          "status": "ok",
+          "name_score": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.666667
+          },
+          "missing": [
+            "lightgbm",
+            "mlflow"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.003083
+        },
+        {
+          "id": "CV-23",
+          "status": "ok",
+          "name_score": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.333333,
+            "f1": 0.5
+          },
+          "missing": [
+            "excel",
+            "metabase"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.003228
+        },
+        {
+          "id": "CV-24",
+          "status": "ok",
+          "name_score": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.666667
+          },
+          "missing": [
+            "helm",
+            "prometheus"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.003257
+        },
+        {
+          "id": "CV-26",
+          "status": "ok",
+          "name_score": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "missing": [
+            "grafana",
+            "opentelemetry",
+            "prometheus"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.005105
+        },
+        {
+          "id": "CV-27",
+          "status": "ok",
+          "name_score": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.666667
+          },
+          "missing": [
+            "docker_compose",
+            "gitlab_ci"
+          ],
+          "extra": [],
+          "excluded_predictions": [
+            {
+              "name": "Ci/Cd",
+              "reason": "out_of_technology_scope"
+            }
+          ],
+          "elapsed_seconds": 0.004275
+        },
+        {
+          "id": "CV-28",
+          "status": "ok",
+          "name_score": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 4,
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1": 0.285714
+          },
+          "missing": [
+            "aws_vpc",
+            "cloudwatch",
+            "ecs",
+            "iam"
+          ],
+          "extra": [
+            "aws"
+          ],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.004408
+        },
+        {
+          "id": "CV-29",
+          "status": "ok",
+          "name_score": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4
+          },
+          "missing": [
+            "argo_cd",
+            "kustomize",
+            "vault"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.002957
+        },
+        {
+          "id": "CV-30",
+          "status": "ok",
+          "name_score": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.333333,
+            "f1": 0.5
+          },
+          "missing": [
+            "artifactory",
+            "powershell"
+          ],
+          "extra": [],
+          "excluded_predictions": [
+            {
+              "name": "Ci/Cd",
+              "reason": "out_of_technology_scope"
+            }
+          ],
+          "elapsed_seconds": 0.004695
+        }
+      ],
+      "notes": [
+        "Điểm gồm cả CV lỗi xử lý với dự đoán rỗng; không chỉ chấm mẫu thành công.",
+        "Nhóm kỹ thuật không có F1; kiểu tên công nghệ không chứng minh năng lực đã xác minh.",
+        "Cặp tên-trạng thái không được tính cho phương pháp chỉ trả tên."
+      ]
+    }
+  ],
+  "aggregate": {
+    "mean_name_micro_f1": 0.537931,
+    "min_name_micro_f1": 0.537931,
+    "max_name_micro_f1": 0.537931
+  },
+  "limits": [
+    "25 CV đều giả lập, một cột, có lớp chữ; chưa đo OCR, CV thật hoặc nhiều cột.",
+    "102 nhãn công nghệ gồm 87 applied, 11 applied_in_study, 4 familiar_only và 0 listed_only. Chưa thể kết luận chất lượng nhận diện listed_only trên tập cuối.",
+    "Trạng thái làm quen chỉ có 4 mẫu nhãn nên sai số rất nhạy với một trường hợp; cần trình bày số đếm và từng lỗi.",
+    "5 CV hiệu chỉnh cùng nguồn giả lập với tập cuối; không tuyên bố độc lập nguồn hoặc đại diện thị trường tuyển dụng.",
+    "Duyệt nội dung của chủ dự án không phải thẩm định độc lập của chuyên gia tuyển dụng.",
+    "Đầu ra AI hiện hành chưa có evidence_status. Phép đo trạng thái chỉ chạy nếu có đầu ra thật tương ứng và công bố rõ cách tạo; không tự quy đổi proficiency_level thành bằng chứng."
+  ],
+  "claim": "Kết quả trên 25 CV giả lập; không suy rộng ra mọi CV hoặc chất lượng tuyển dụng."
+}
