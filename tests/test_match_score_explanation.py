@@ -60,7 +60,7 @@ def match_api(monkeypatch):
 
 
 @pytest.mark.parametrize("python_level,with_docker,expected_score,matched_weight", [
-    ("intermediate", True, 33.3, 0.5),
+    ("intermediate", True, 66.7, 1.0),
     ("advanced", False, 66.7, 1.0),
 ])
 def test_api_chart_uses_same_weighted_percentage_as_total(match_api, python_level, with_docker, expected_score, matched_weight):
@@ -90,14 +90,15 @@ def test_api_chart_uses_same_weighted_percentage_as_total(match_api, python_leve
     assert history.json()[0]["job"] == result["job"]
 
 
-def test_empty_requirements_have_zero_total_and_zero_groups(match_api):
+def test_empty_requirements_have_no_data_to_score(match_api):
     client, session = match_api
     session.query(JobSkill).delete()
     session.commit()
-    result = client.post("/api/jobs/1/match/27").json()
-    assert result["match_score"] == 0
-    assert len(result["skill_group_scores"]) == 3
-    assert all(group["total_weight"] == 0 and group["score"] == 0 for group in result["skill_group_scores"])
+    response = client.post("/api/jobs/1/match/27")
+    # Job chưa có yêu cầu kỹ năng: không đủ dữ liệu để chấm điểm,
+    # trả 422 thay vì 0% gây hiểu lầm.
+    assert response.status_code == 422, response.text
+    assert "không đủ dữ liệu" in response.json()["detail"]
 
 
 def test_legacy_history_without_weight_metadata_does_not_invent_chart_values(match_api):
@@ -119,7 +120,7 @@ def test_legacy_history_without_weight_metadata_does_not_invent_chart_values(mat
     assert response.json()[0]["cv_match_status"] == "unknown"
 
 
-def test_weak_and_missing_skills_add_no_earned_weight():
+def test_weak_skills_earn_half_credit_and_missing_add_nothing():
     from app.services.skill_matcher import summarize_skill_groups
 
     groups = summarize_skill_groups(
@@ -129,7 +130,8 @@ def test_weak_and_missing_skills_add_no_earned_weight():
     )
     high = next(group for group in groups if group["importance"] == "high")
     low = next(group for group in groups if group["importance"] == "low")
-    assert high == {"importance": "high", "matched_weight": 0, "total_weight": 1.0, "score": 0}
+    # Weak = đã biết nhưng chưa đạt level: nửa công (0.5× trọng số).
+    assert high == {"importance": "high", "matched_weight": 0.5, "total_weight": 1.0, "score": 50.0}
     assert low == {"importance": "low", "matched_weight": 0, "total_weight": 0.2, "score": 0}
 
 
@@ -207,6 +209,10 @@ def test_rematch_updates_snapshot_and_match_time_without_changing_creation_time(
 def test_history_orders_results_by_last_match_time(match_api, monkeypatch):
     client, session = match_api
     session.add(Job(id=2, title="Second Position"))
+    session.flush()
+    # Job 2 cần ít nhất một yêu cầu kỹ năng, nếu không API trả 422
+    # "không đủ dữ liệu" thay vì điểm 0%.
+    session.add(JobSkill(job_id=2, skill_id=1, is_required=True, importance="high"))
     session.commit()
     clock = {"value": datetime(2026, 10, 16, 10, 0, tzinfo=timezone.utc)}
 
@@ -334,6 +340,8 @@ def test_same_filename_cvs_keep_separate_results_when_one_is_rematched(match_api
     first, second = first_response.json(), second_response.json()
     assert first["cv_filename"] == second["cv_filename"] == "cv.pdf"
     assert first["id"] != second["id"]
+    # CV 27 chưa có skill nào: Python required-high thiếu (0) + Docker
+    # preferred-high thiếu (0) → 0%. CV 28 có Python advanced đạt → 1.0/1.5 = 66.7%.
     assert (first["cv_id"], first["match_score"]) == (27, 0)
     assert (second["cv_id"], second["match_score"]) == (28, 66.7)
 
@@ -343,6 +351,8 @@ def test_same_filename_cvs_keep_separate_results_when_one_is_rematched(match_api
     assert rematch.status_code == 200, rematch.text
     refreshed = rematch.json()
     assert refreshed["id"] == first["id"]
+    # CV 27 giờ có Docker preferred-high đạt (0.5) nhưng vẫn thiếu Python
+    # required-high → 0.5/1.5 = 33.3%.
     assert refreshed["match_score"] == 33.3
     history = client.get("/api/jobs/history/gaps").json()
     by_cv = {result["cv_id"]: result for result in history}

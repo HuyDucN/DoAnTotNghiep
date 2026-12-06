@@ -1,0 +1,24 @@
+{
+  "id": "CV-20",
+  "method": "rule",
+  "repeat": 1,
+  "input_sha256": "89aa7273156e0fc6be38c33e01de4017bddbf1ecabdac4fa4031710a93c1b309",
+  "completed_at_utc": "2026-12-05T15:06:12.233492+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Dbt",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    },
+    {
+      "name": "Sql",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    }
+  ],
+  "attempts": [],
+  "elapsed_seconds": 0.004978
+}

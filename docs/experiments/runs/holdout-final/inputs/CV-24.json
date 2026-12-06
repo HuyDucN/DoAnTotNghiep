@@ -1,0 +1,9 @@
+{
+  "id": "CV-24",
+  "text": "Rory Venn\n[EMAIL]\nTechnical skills\nDeployment · Kubernetes, Helm, GitHub Actions\nRelease controls · image promotion, smoke tests, rollback\nMonitoring · Prometheus, readiness alerts\nExperience and projects\nInternal application platform • Release engineering\n04/2022 - 11/2026\n• Standardized deployment for three internal services. Replaced hand-edited environment\nfiles with reviewed overlays and added a pre-release smoke check.\n• Ran workloads on Kubernetes. Used Helm charts and GitHub Actions to promote images\nacross environments.\n• Defined a rollback procedure and set Prometheus alerts for failed readiness probes during\nrelease windows.\nRollout controls\n• Added a manual promotion gate and a dependency health check to a shared pipeline.\nExercised rollback in staging with a failed database migration and recorded recovery steps\nfor the release team.\nEducation\nBSc, Information Technology, 2022\nBuilt a lab pipeline for service deployment and used incident drills to practice recovery from a\nbad configuration.\nCV-24  /  Synthetic CV for evaluation",
+  "input_sha256": "4b615a9687cb67711fa415b8dcde0d6b9dcb484cbdfcf98bb80e703bf73e9454",
+  "source_pdf": "DevOps/CV-24.pdf",
+  "source_pdf_sha256": "d11d97833afb646718d316c3b08415758a020ce211784a5e90ee46dfe83995f9",
+  "characters_before_limit": 1055,
+  "truncated": false
+}

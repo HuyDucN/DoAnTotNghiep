@@ -1,0 +1,30 @@
+{
+  "id": "CV-27",
+  "method": "rule",
+  "repeat": 1,
+  "input_sha256": "b76d10333ec9ea68513d7dd046eb12b6d76824038065a2e45816767c92c4b018",
+  "completed_at_utc": "2026-12-05T15:06:12.269237+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Docker",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    },
+    {
+      "name": "Ci/Cd",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    },
+    {
+      "name": "Linux",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    }
+  ],
+  "attempts": [],
+  "elapsed_seconds": 0.004275
+}

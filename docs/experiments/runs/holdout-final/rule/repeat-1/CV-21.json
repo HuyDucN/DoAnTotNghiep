@@ -1,0 +1,18 @@
+{
+  "id": "CV-21",
+  "method": "rule",
+  "repeat": 1,
+  "input_sha256": "003c71b960cfda2374b6ba9601831f3dc05d16cdad6d01d34fa9b0b1525bbf72",
+  "completed_at_utc": "2026-12-05T15:06:12.240505+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Kafka",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    }
+  ],
+  "attempts": [],
+  "elapsed_seconds": 0.003795
+}

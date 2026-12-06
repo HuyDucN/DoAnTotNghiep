@@ -1,0 +1,18 @@
+{
+  "id": "CV-17",
+  "method": "rule",
+  "repeat": 1,
+  "input_sha256": "7c1ee23bd40c9cd4f30a187347fb10ae5fb941f679719ea3b070c2515b0d14a4",
+  "completed_at_utc": "2026-12-05T14:29:28.826754+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Sql",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    }
+  ],
+  "attempts": [],
+  "elapsed_seconds": 0.002704
+}

@@ -1,0 +1,858 @@
+{
+  "schema_version": "0.2-draft",
+  "status": "approved_by_user",
+  "review_date": "2026-12-03",
+  "source_archive": "Bo-30-CV-Gia-Lap-Trong-Tam-Ky-Nang.zip",
+  "source_archive_sha256": "442d66ff87db85ccc7992333598e1320cc195040e654eae104a28bddab073b8b",
+  "provenance": "synthetic_cv_corpus",
+  "annotation_origin": "assistant_draft_verified_against_source_text",
+  "approved_by_human": true,
+  "evaluation_ready": false,
+  "scope": {
+    "technology": "Tên ngôn ngữ, framework, thư viện, công cụ, nền tảng và cơ sở dữ liệu được CV nêu trực tiếp.",
+    "competency": "28 nhãn kỹ thuật đã được người dùng duyệt về nội dung; danh sách minh họa chưa được xác nhận đầy đủ để tính F1 kỹ thuật. Cần chốt quy tắc tên tương đương và tránh đếm chồng khi xây bộ chấm.",
+    "business_objective": "Ghi nhận kỹ năng ứng viên tự khai, bằng chứng áp dụng, bối cảnh học tập/công việc và phần mới làm quen; không coi việc tìm thấy tên là xác minh năng lực hoặc đáp ứng JD.",
+    "proposed_primary_metric": "Mục tiêu là trích xuất đúng tên công nghệ cùng trạng thái bằng chứng. Chỉ tính F1 cặp tên-trạng thái và ma trận nhầm trạng thái khi đã thu thập dự đoán có trạng thái; chưa triển khai bộ chấm.",
+    "proposed_secondary_metric": "F1 tên công nghệ trên đủ 25 nhãn technology, kể cả chỉ liệt kê và mới làm quen, là phép đo nhận diện tên riêng. Báo cáo theo từng nhóm bằng chứng; không diễn giải thành độ chính xác năng lực tuyển dụng.",
+    "proficiency_and_years": "Không tự gán intermediate hoặc số năm khi chưa đủ dữ kiện; không suy ra từ chức danh, tổng thâm niên, cấp độ trong danh mục hay một framework liên quan.",
+    "normalization": "skill_key dùng normalize_skill_name hiện hành. Đề xuất bổ sung ánh xạ tên thực sự tương đương, phải được duyệt và cố định trước lần chấm cuối; hiện chưa áp dụng ánh xạ. Giữ quan hệ cha-con hoặc công nghệ liên quan riêng, không sinh nhãn độc lập để cộng điểm.",
+    "prediction_scope": "Quy định phạm vi trước khi chấm, áp dụng như nhau cho bộ luật và AI; không lọc dự đoán bằng đáp án từng CV. Công nghệ dự thừa vẫn là lỗi; giữ công nghệ nguồn dù ngoài catalog từ khóa hiện hành.",
+    "attribution_and_negation": "Đọc toàn CV, gắn đúng người thực hiện. Dự định học, công nghệ của đồng đội, mô tả yêu cầu công việc và phủ định không tự trở thành kỹ năng đã có. Chưa dùng trong công việc không phủ nhận thực hành học tập; dữ kiện mâu thuẫn cần giữ bằng chứng và người duyệt phân xử.",
+    "current_application_limit": "AISkill hiện chưa có evidence_status hoặc trích đoạn. Matching chưa lọc theo trạng thái bằng chứng. Nhãn dự thảo không tự thay đổi hành vi ứng dụng; cần phân biệt đánh giá đầu ra hiện hành với đầu ra thử nghiệm bổ sung ngữ cảnh."
+  },
+  "annotation_policy_version": "0.2-draft",
+  "annotation_policy_file": "docs/experiments/cv_skill_pilot_labels_draft.md",
+  "annotation_policy_status": "approved_by_user",
+  "evidence_status_definitions": {
+    "applied": "Đã áp dụng",
+    "applied_in_study": "Đã áp dụng trong học tập/đồ án",
+    "listed_only": "Chỉ liệt kê",
+    "familiar_only": "Mới làm quen"
+  },
+  "summary": {
+    "cv_count": 5,
+    "label_count": 53,
+    "by_kind": {
+      "technology": 25,
+      "competency": 28
+    },
+    "by_status": {
+      "applied": 36,
+      "listed_only": 3,
+      "applied_in_study": 12,
+      "familiar_only": 2
+    }
+  },
+  "samples": [
+    {
+      "id": "CV-02",
+      "source_pdf": "Backend/CV-02.pdf",
+      "source_pdf_sha256": "5f5628c5b38ad161e3d5fefca37aed3ad7bf0a683718e30a895c1296e8f683bf",
+      "source_text_sha256": "5eeca150a5a39516f8c51e8795370e39fb95d4677e6b8585c9efe3103e119865",
+      "job_family": "Backend",
+      "language": "EN",
+      "labels": [
+        {
+          "name": "Python",
+          "skill_key": "python",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Experience and projects",
+          "evidence": [
+            "Built asynchronous workers with Python and Celery."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-02-01",
+          "source_page": 1
+        },
+        {
+          "name": "Celery",
+          "skill_key": "celery",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Experience and projects",
+          "evidence": [
+            "Built asynchronous workers with Python and Celery."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-02-02",
+          "source_page": 1
+        },
+        {
+          "name": "Redis",
+          "skill_key": "redis",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Experience and projects",
+          "evidence": [
+            "Used Redis for queue coordination and PostgreSQL for invoice state."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-02-03",
+          "source_page": 1
+        },
+        {
+          "name": "PostgreSQL",
+          "skill_key": "postgresql",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Experience and projects",
+          "evidence": [
+            "Used Redis for queue coordination and PostgreSQL for invoice state."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-02-04",
+          "source_page": 1
+        },
+        {
+          "name": "Idempotency",
+          "skill_key": "idempotency",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Experience and projects",
+          "evidence": [
+            "Added idempotency keys so payment callbacks could be retried safely."
+          ],
+          "note": "Bằng chứng là dùng khóa idempotency cho callback thanh toán; không suy ra mức thành thạo.",
+          "review_status": "approved_by_user",
+          "label_id": "CV-02-05",
+          "source_page": 1
+        },
+        {
+          "name": "Xử lý bất đồng bộ",
+          "skill_key": "xử_lý_bất_đồng_bộ",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Experience and projects",
+          "evidence": [
+            "Built asynchronous workers with Python and Celery."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-02-06",
+          "source_page": 1
+        },
+        {
+          "name": "Đọc nhật ký có cấu trúc",
+          "skill_key": "đọc_nhật_ký_có_cấu_trúc",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Experience and projects",
+          "evidence": [
+            "Investigated duplicate events from structured logs."
+          ],
+          "note": "Chứng minh sử dụng log để điều tra; chưa chứng minh tự thiết kế hệ thống structured logging.",
+          "review_status": "approved_by_user",
+          "label_id": "CV-02-07",
+          "source_page": 1
+        },
+        {
+          "name": "Đối soát hóa đơn",
+          "skill_key": "đối_soát_hóa_đơn",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Experience and projects",
+          "evidence": [
+            "Paired with support to document how to reconcile failed invoices."
+          ],
+          "note": "Mức bằng chứng: phối hợp viết hướng dẫn đối soát; không khẳng định tự thực hiện toàn bộ quy trình.",
+          "review_status": "approved_by_user",
+          "label_id": "CV-02-08",
+          "source_page": 1
+        },
+        {
+          "name": "Phát lại sự kiện",
+          "skill_key": "phát_lại_sự_kiện",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Recovering missed payment events",
+          "evidence": [
+            "Built a replay command scoped by invoice and date."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-02-09",
+          "source_page": 1
+        },
+        {
+          "name": "Webhook thanh toán",
+          "skill_key": "webhook_thanh_toán",
+          "kind": "competency",
+          "evidence_status": "listed_only",
+          "source_section": "Technical skills",
+          "evidence": [
+            "Programming and APIs · Python, payment webhooks, idempotency"
+          ],
+          "note": "Phần dự án nêu payment callbacks nhưng không gọi rõ là webhook; giữ nhãn chỉ liệt kê để tránh suy diễn.",
+          "review_status": "approved_by_user",
+          "label_id": "CV-02-10",
+          "source_page": 1
+        }
+      ],
+      "review_status": "approved_by_user"
+    },
+    {
+      "id": "CV-03",
+      "source_pdf": "Backend/CV-03.pdf",
+      "source_pdf_sha256": "70d462b97ac35f1466bea023d4bcb4dafb343a17b9e87ef4ea35fbc1d1f81eaa",
+      "source_text_sha256": "d885823c695b875a2c759fc0577805ca0e1f14834c4785bfe280121632c2992f",
+      "job_family": "Backend",
+      "language": "VI",
+      "labels": [
+        {
+          "name": "JavaScript",
+          "skill_key": "javascript",
+          "kind": "technology",
+          "evidence_status": "listed_only",
+          "source_section": "Kỹ năng",
+          "evidence": [
+            "Lập trình và API · JavaScript, Node.js, Express, đăng nhập"
+          ],
+          "note": "Ghi nhận là kỹ năng ứng viên tự khai dù chưa có mô tả áp dụng riêng. Node.js/Express không đủ để nâng trạng thái thành đã áp dụng hoặc khẳng định ngôn ngữ mã nguồn.",
+          "review_status": "approved_by_user",
+          "label_id": "CV-03-01",
+          "source_page": 1
+        },
+        {
+          "name": "Node.js",
+          "skill_key": "node.js",
+          "kind": "technology",
+          "evidence_status": "applied_in_study",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Dùng Node.js với Express, lưu dữ liệu trong MySQL."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-03-02",
+          "source_page": 1
+        },
+        {
+          "name": "Express",
+          "skill_key": "express",
+          "kind": "technology",
+          "evidence_status": "applied_in_study",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Dùng Node.js với Express, lưu dữ liệu trong MySQL."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-03-03",
+          "source_page": 1
+        },
+        {
+          "name": "MySQL",
+          "skill_key": "mysql",
+          "kind": "technology",
+          "evidence_status": "applied_in_study",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Dùng Node.js với Express, lưu dữ liệu trong MySQL."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-03-04",
+          "source_page": 1
+        },
+        {
+          "name": "Postman",
+          "skill_key": "postman",
+          "kind": "technology",
+          "evidence_status": "applied_in_study",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Thử từng endpoint bằng Postman và ghi lại ví dụ request cho bạn làm giao diện."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-03-05",
+          "source_page": 1
+        },
+        {
+          "name": "Docker Compose",
+          "skill_key": "docker_compose",
+          "kind": "technology",
+          "evidence_status": "applied_in_study",
+          "source_section": "Kỹ năng",
+          "evidence": [
+            "môi trường đồ án dùng Docker Compose."
+          ],
+          "note": "Xác nhận Docker Compose được dùng trong môi trường đồ án. CV chưa nói rõ trách nhiệm cấu hình cá nhân; không suy ra tự thiết kế toàn bộ môi trường hoặc vận hành Docker trong production.",
+          "review_status": "approved_by_user",
+          "label_id": "CV-03-06",
+          "source_page": 1
+        },
+        {
+          "name": "Git",
+          "skill_key": "git",
+          "kind": "technology",
+          "evidence_status": "applied_in_study",
+          "source_section": "Học vấn",
+          "evidence": [
+            "Bài tập nhóm sử dụng Git để chia nhánh theo chức năng."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-03-07",
+          "source_page": 1
+        },
+        {
+          "name": "Kubernetes",
+          "skill_key": "kubernetes",
+          "kind": "technology",
+          "evidence_status": "familiar_only",
+          "source_section": "Kỹ năng",
+          "evidence": [
+            "Kubernetes — đã đọc tài liệu; môi trường đồ án dùng Docker Compose."
+          ],
+          "note": "Ghi nhận đúng mức đã đọc tài liệu. Có thể lưu vào nhóm làm quen để định hướng học tập; không nâng thành đã triển khai hoặc vận hành Kubernetes.",
+          "review_status": "approved_by_user",
+          "label_id": "CV-03-08",
+          "source_page": 1
+        },
+        {
+          "name": "Chức năng đăng nhập",
+          "skill_key": "chức_năng_đăng_nhập",
+          "kind": "competency",
+          "evidence_status": "applied_in_study",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Phụ trách đăng nhập, tra cứu sách và lịch sử mượn."
+          ],
+          "note": "Không suy ra JWT, OAuth hoặc một cơ chế xác thực cụ thể.",
+          "review_status": "approved_by_user",
+          "label_id": "CV-03-09",
+          "source_page": 1
+        },
+        {
+          "name": "Kiểm thử API",
+          "skill_key": "kiểm_thử_api",
+          "kind": "competency",
+          "evidence_status": "applied_in_study",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Thử từng endpoint bằng Postman và ghi lại ví dụ request cho bạn làm giao diện."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-03-10",
+          "source_page": 1
+        },
+        {
+          "name": "Mô hình hóa dữ liệu",
+          "skill_key": "mô_hình_hóa_dữ_liệu",
+          "kind": "competency",
+          "evidence_status": "applied_in_study",
+          "source_section": "Học vấn",
+          "evidence": [
+            "Học phần cơ sở dữ liệu thiết kế mô hình sách, bản sao và lượt mượn."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-03-11",
+          "source_page": 1
+        },
+        {
+          "name": "Quản lý nhánh mã nguồn",
+          "skill_key": "quản_lý_nhánh_mã_nguồn",
+          "kind": "competency",
+          "evidence_status": "applied_in_study",
+          "source_section": "Học vấn",
+          "evidence": [
+            "Bài tập nhóm sử dụng Git để chia nhánh theo chức năng."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-03-12",
+          "source_page": 1
+        }
+      ],
+      "review_status": "approved_by_user"
+    },
+    {
+      "id": "CV-14",
+      "source_pdf": "Frontend/CV-14.pdf",
+      "source_pdf_sha256": "eb988783d61ddbf472541a88597dd80e19a896b40028f6fce1621d34a3d824ce",
+      "source_text_sha256": "3a2d398feb1db2cf05e38f215302332c795c87827fba0db418da10d8084daebe",
+      "job_family": "Frontend",
+      "language": "EN",
+      "labels": [
+        {
+          "name": "React",
+          "skill_key": "react",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Experience and projects",
+          "evidence": [
+            "Implemented accessible components in React."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-14-01",
+          "source_page": 1
+        },
+        {
+          "name": "Storybook",
+          "skill_key": "storybook",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Experience and projects",
+          "evidence": [
+            "Documented variant behavior in Storybook and added visual snapshots with Chromatic."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-14-02",
+          "source_page": 1
+        },
+        {
+          "name": "Chromatic",
+          "skill_key": "chromatic",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Experience and projects",
+          "evidence": [
+            "Documented variant behavior in Storybook and added visual snapshots with Chromatic."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-14-03",
+          "source_page": 1
+        },
+        {
+          "name": "Playwright",
+          "skill_key": "playwright",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Experience and projects",
+          "evidence": [
+            "maintained keyboard regression scenarios in Playwright."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-14-04",
+          "source_page": 1
+        },
+        {
+          "name": "Bảo trì thư viện thành phần",
+          "skill_key": "bảo_trì_thư_viện_thành_phần",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Experience and projects",
+          "evidence": [
+            "Maintained a shared component library for four internal tools."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-14-05",
+          "source_page": 1
+        },
+        {
+          "name": "Design tokens",
+          "skill_key": "design_tokens",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Experience and projects",
+          "evidence": [
+            "Introduced token-based spacing and a staged migration plan for consumers."
+          ],
+          "note": "Bằng chứng cụ thể là token cho khoảng cách; chưa khẳng định đầy đủ token màu, chữ và mọi biến thể.",
+          "review_status": "approved_by_user",
+          "label_id": "CV-14-06",
+          "source_page": 1
+        },
+        {
+          "name": "Quản lý focus",
+          "skill_key": "quản_lý_focus",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Accessible dialog migration",
+          "evidence": [
+            "Introduced focus restoration and clear escape-key behavior."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-14-07",
+          "source_page": 1
+        },
+        {
+          "name": "Điều hướng bàn phím",
+          "skill_key": "điều_hướng_bàn_phím",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Experience and projects",
+          "evidence": [
+            "maintained keyboard regression scenarios in Playwright."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-14-08",
+          "source_page": 1
+        },
+        {
+          "name": "Kiểm thử hồi quy trực quan",
+          "skill_key": "kiểm_thử_hồi_quy_trực_quan",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Technical skills / Experience and projects",
+          "evidence": [
+            "Regression testing · Chromatic, Playwright",
+            "added visual snapshots with Chromatic."
+          ],
+          "note": "Nhãn diễn giải từ tiêu đề Regression testing và thao tác visual snapshots; cần người duyệt xác nhận cách đặt tên.",
+          "review_status": "approved_by_user",
+          "label_id": "CV-14-09",
+          "source_page": 1
+        },
+        {
+          "name": "Khả năng tiếp cận của hộp thoại",
+          "skill_key": "khả_năng_tiếp_cận_của_hộp_thoại",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Accessible dialog migration",
+          "evidence": [
+            "Introduced focus restoration and clear escape-key behavior."
+          ],
+          "note": "Bằng chứng giới hạn ở khôi phục focus và phím Escape; không khẳng định đáp ứng một tiêu chuẩn accessibility đầy đủ.",
+          "review_status": "approved_by_user",
+          "label_id": "CV-14-10",
+          "source_page": 1
+        }
+      ],
+      "review_status": "approved_by_user"
+    },
+    {
+      "id": "CV-17",
+      "source_pdf": "Data/CV-17.pdf",
+      "source_pdf_sha256": "84db94823814825758139ca4698cf9f409703db4fcb65761b51d58f57e17bd03",
+      "source_text_sha256": "523870ac36f86b28a0eb2d38450133f7804ee6ffd0f25421148a69e02d903529",
+      "job_family": "Data",
+      "language": "VI",
+      "labels": [
+        {
+          "name": "SQL",
+          "skill_key": "sql",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Dùng SQL để ghép dữ liệu đơn với phiếu hoàn."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-17-01",
+          "source_page": 1
+        },
+        {
+          "name": "Power BI",
+          "skill_key": "power_bi",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Dùng Power BI và DAX tạo chỉ số với mẫu số nhất quán giữa các bộ lọc."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-17-02",
+          "source_page": 1
+        },
+        {
+          "name": "DAX",
+          "skill_key": "dax",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Dùng Power BI và DAX tạo chỉ số với mẫu số nhất quán giữa các bộ lọc."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-17-03",
+          "source_page": 1
+        },
+        {
+          "name": "Phân tích tỷ lệ hoàn hàng",
+          "skill_key": "phân_tích_tỷ_lệ_hoàn_hàng",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "So sánh các nhóm sản phẩm theo tỷ lệ hoàn trên số đơn đã giao."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-17-04",
+          "source_page": 1
+        },
+        {
+          "name": "Ghép dữ liệu",
+          "skill_key": "ghép_dữ_liệu",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Dùng SQL để ghép dữ liệu đơn với phiếu hoàn."
+          ],
+          "note": "Không tự bổ sung kiểu JOIN hoặc kỹ thuật tối ưu chưa được CV nêu.",
+          "review_status": "approved_by_user",
+          "label_id": "CV-17-05",
+          "source_page": 1
+        },
+        {
+          "name": "Xây dựng chỉ số theo bộ lọc",
+          "skill_key": "xây_dựng_chỉ_số_theo_bộ_lọc",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Dùng Power BI và DAX tạo chỉ số với mẫu số nhất quán giữa các bộ lọc."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-17-06",
+          "source_page": 1
+        },
+        {
+          "name": "Đối chiếu dữ liệu",
+          "skill_key": "đối_chiếu_dữ_liệu",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Đối chiếu số liệu với nhóm vận hành và ghi rõ cách xử lý đơn đổi sản phẩm trước khi công bố báo cáo."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-17-07",
+          "source_page": 1
+        },
+        {
+          "name": "Chuẩn hóa mã phân loại",
+          "skill_key": "chuẩn_hóa_mã_phân_loại",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Theo dõi nguyên nhân hoàn hàng",
+          "evidence": [
+            "Chuẩn hóa 18 mã lý do hoàn thành 6 nhóm để so sánh theo tuần."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-17-08",
+          "source_page": 1
+        }
+      ],
+      "review_status": "approved_by_user"
+    },
+    {
+      "id": "CV-25",
+      "source_pdf": "DevOps/CV-25.pdf",
+      "source_pdf_sha256": "6e73e1ace59ea47f90632329010c433fd58d2d19b0d5cc0f14f0361b4713ecd4",
+      "source_text_sha256": "33992990b8f5a1ee6bf3a195974168b304404c51d96e46f9122fbe243df41040",
+      "job_family": "DevOps",
+      "language": "VI",
+      "labels": [
+        {
+          "name": "Linux",
+          "skill_key": "linux",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Duy trì môi trường kiểm thử trên các máy Linux."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-25-01",
+          "source_page": 1
+        },
+        {
+          "name": "Nginx",
+          "skill_key": "nginx",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Dùng Ansible để cấu hình Nginx và systemd."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-25-02",
+          "source_page": 1
+        },
+        {
+          "name": "systemd",
+          "skill_key": "systemd",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Dùng Ansible để cấu hình Nginx và systemd."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-25-03",
+          "source_page": 1
+        },
+        {
+          "name": "Ansible",
+          "skill_key": "ansible",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Dùng Ansible để cấu hình Nginx và systemd."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-25-04",
+          "source_page": 1
+        },
+        {
+          "name": "Bash",
+          "skill_key": "bash",
+          "kind": "technology",
+          "evidence_status": "applied",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Dùng Bash thu thập trạng thái dịch vụ và lưu bản sao cấu hình theo phiên bản."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-25-05",
+          "source_page": 1
+        },
+        {
+          "name": "Terraform",
+          "skill_key": "terraform",
+          "kind": "technology",
+          "evidence_status": "familiar_only",
+          "source_section": "Kỹ năng",
+          "evidence": [
+            "Terraform — đã học nhập môn, chưa dùng trong công việc."
+          ],
+          "note": "Có khai báo đã học nhập môn, chưa dùng trong công việc. Ghi nhận phần học đó; không diễn giải thành không biết Terraform hoặc đã có kinh nghiệm triển khai trong công việc.",
+          "review_status": "approved_by_user",
+          "label_id": "CV-25-06",
+          "source_page": 1
+        },
+        {
+          "name": "Theo dõi trạng thái dịch vụ",
+          "skill_key": "theo_dõi_trạng_thái_dịch_vụ",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Dùng Bash thu thập trạng thái dịch vụ và lưu bản sao cấu hình theo phiên bản."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-25-07",
+          "source_page": 1
+        },
+        {
+          "name": "Sao lưu cấu hình",
+          "skill_key": "sao_lưu_cấu_hình",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Kinh nghiệm và dự án",
+          "evidence": [
+            "Dùng Bash thu thập trạng thái dịch vụ và lưu bản sao cấu hình theo phiên bản."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-25-08",
+          "source_page": 1
+        },
+        {
+          "name": "Theo dõi hạn chứng chỉ",
+          "skill_key": "theo_dõi_hạn_chứng_chỉ",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Kiểm tra chứng chỉ và cấu hình",
+          "evidence": [
+            "Thêm kiểm tra thời hạn chứng chỉ vào lịch chạy hằng ngày."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-25-09",
+          "source_page": 1
+        },
+        {
+          "name": "Khôi phục dịch vụ",
+          "skill_key": "khôi_phục_dịch_vụ",
+          "kind": "competency",
+          "evidence_status": "applied",
+          "source_section": "Kiểm tra chứng chỉ và cấu hình",
+          "evidence": [
+            "Khi một máy thử bị cập nhật lỗi, dựng lại từ cấu hình đã lưu và đối chiếu dịch vụ theo danh sách bàn giao."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-25-10",
+          "source_page": 1
+        },
+        {
+          "name": "Reverse proxy",
+          "skill_key": "reverse_proxy",
+          "kind": "competency",
+          "evidence_status": "applied_in_study",
+          "source_section": "Học vấn",
+          "evidence": [
+            "Đồ án cuối khóa dựng reverse proxy cho ba ứng dụng nội bộ và theo dõi nhật ký truy cập theo máy."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-25-11",
+          "source_page": 1
+        },
+        {
+          "name": "Theo dõi nhật ký truy cập",
+          "skill_key": "theo_dõi_nhật_ký_truy_cập",
+          "kind": "competency",
+          "evidence_status": "applied_in_study",
+          "source_section": "Học vấn",
+          "evidence": [
+            "Đồ án cuối khóa dựng reverse proxy cho ba ứng dụng nội bộ và theo dõi nhật ký truy cập theo máy."
+          ],
+          "note": "",
+          "review_status": "approved_by_user",
+          "label_id": "CV-25-12",
+          "source_page": 1
+        },
+        {
+          "name": "Nhật ký dịch vụ",
+          "skill_key": "nhật_ký_dịch_vụ",
+          "kind": "competency",
+          "evidence_status": "listed_only",
+          "source_section": "Kỹ năng",
+          "evidence": [
+            "Vận hành Linux · Nginx, systemd, nhật ký dịch vụ"
+          ],
+          "note": "Nhật ký truy cập trong phần học vấn không tự chứng minh thao tác với nhật ký dịch vụ; giữ hai khái niệm riêng.",
+          "review_status": "approved_by_user",
+          "label_id": "CV-25-13",
+          "source_page": 1
+        }
+      ],
+      "review_status": "approved_by_user"
+    }
+  ],
+  "approval": {
+    "date": "2026-12-03",
+    "reviewer": "project_user",
+    "decision_text": "tôi duyệt",
+    "decision_scope": [
+      "annotation_policy_0.2",
+      "pilot_5_cv_labels_53"
+    ],
+    "note": "Ghi nhận duyệt của người dùng trong hội thoại; không diễn giải thành thẩm định độc lập của chuyên gia tuyển dụng."
+  },
+  "dataset_role": "calibration",
+  "evaluation_readiness_note": "5 CV dùng chốt quy tắc và hiệu chỉnh; không thuộc tập đánh giá cuối. Chưa có bộ chấm cố định ánh xạ và phạm vi kỹ thuật."
+}

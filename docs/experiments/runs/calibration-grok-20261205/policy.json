@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0",
+  "version": "cv-evaluation-2026-12-05.1",
+  "status": "approved_by_user",
+  "approval": {
+    "date": "2026-12-05",
+    "reviewer": "project_user",
+    "decision_text": "tôi đã duyệt",
+    "decision_scope": [
+      "holdout_labels_review_2026_12_05",
+      "scoring_decisions_D1_D6",
+      "prepare_experiment_runner"
+    ],
+    "note": "Ghi nhận quyết định trong hội thoại; không thay thế thẩm định độc lập hoặc xác nhận chất lượng AI."
+  },
+  "source_archive_sha256": "442d66ff87db85ccc7992333598e1320cc195040e654eae104a28bddab073b8b",
+  "datasets": {
+    "calibration": "data/ground_truth/cv_skill_pilot_labels_draft.json",
+    "holdout": "data/ground_truth/cv_skill_holdout_labels_draft.json"
+  },
+  "max_input_characters": 12000,
+  "prompt_sha256": "ec68260be0a482a495763bf25a5eb2805b890686aa8aba7a8739dd08ae5b8230",
+  "alias_groups": [
+    {
+      "canonical_name": "Node.js",
+      "accepted_names": [
+        "Node.js",
+        "NodeJS",
+        "Node JS"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "PostgreSQL",
+      "accepted_names": [
+        "PostgreSQL",
+        "Postgres"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "Go",
+      "accepted_names": [
+        "Go",
+        "Golang"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": ".NET",
+      "accepted_names": [
+        ".NET",
+        "DotNet",
+        "Dot Net"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "React",
+      "accepted_names": [
+        "React",
+        "React.js",
+        "ReactJS"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "Next.js",
+      "accepted_names": [
+        "Next.js",
+        "NextJS"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "NestJS",
+      "accepted_names": [
+        "NestJS",
+        "Nest.js"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "Express",
+      "accepted_names": [
+        "Express",
+        "Express.js"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "Vue",
+      "accepted_names": [
+        "Vue",
+        "Vue.js",
+        "VueJS",
+        "Vue 3",
+        "Vue3",
+        "Vue.js 3"
+      ],
+      "condition": "technology_family_with_version_recorded_separately"
+    },
+    {
+      "canonical_name": "Apache Airflow",
+      "accepted_names": [
+        "Apache Airflow",
+        "Airflow"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "Spark",
+      "accepted_names": [
+        "Spark",
+        "Apache Spark"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "Spark Structured Streaming",
+      "accepted_names": [
+        "Spark Structured Streaming",
+        "Apache Spark Structured Streaming"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "Spring Boot",
+      "accepted_names": [
+        "Spring Boot",
+        "SpringBoot"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "SQL Server",
+      "accepted_names": [
+        "SQL Server",
+        "Microsoft SQL Server",
+        "MSSQL",
+        "MS SQL Server"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "scikit-learn",
+      "accepted_names": [
+        "scikit-learn",
+        "scikit learn",
+        "sklearn"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "Power BI",
+      "accepted_names": [
+        "Power BI",
+        "PowerBI",
+        "Microsoft Power BI"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "Argo CD",
+      "accepted_names": [
+        "Argo CD",
+        "ArgoCD"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "Service Worker",
+      "accepted_names": [
+        "Service Worker",
+        "Service Workers"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "Web Components",
+      "accepted_names": [
+        "Web Components",
+        "Web Component"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "CSS Grid",
+      "accepted_names": [
+        "CSS Grid",
+        "CSS Grid Layout"
+      ],
+      "condition": "always"
+    },
+    {
+      "canonical_name": "Reactive Forms",
+      "accepted_names": [
+        "Reactive Forms",
+        "Angular Reactive Forms"
+      ],
+      "condition": "angular_context"
+    },
+    {
+      "canonical_name": "GitLab CI",
+      "accepted_names": [
+        "GitLab CI",
+        "GitLab CI/CD"
+      ],
+      "condition": "gitlab_product_context"
+    },
+    {
+      "canonical_name": "AWS VPC",
+      "accepted_names": [
+        "AWS VPC",
+        "Amazon VPC",
+        "Amazon Virtual Private Cloud",
+        "VPC"
+      ],
+      "condition": "aws_service_context"
+    },
+    {
+      "canonical_name": "ECS",
+      "accepted_names": [
+        "ECS",
+        "Amazon ECS",
+        "AWS ECS",
+        "Amazon Elastic Container Service"
+      ],
+      "condition": "aws_service_context"
+    },
+    {
+      "canonical_name": "IAM",
+      "accepted_names": [
+        "IAM",
+        "AWS IAM",
+        "Amazon IAM",
+        "AWS Identity and Access Management"
+      ],
+      "condition": "aws_service_context"
+    },
+    {
+      "canonical_name": "CloudWatch",
+      "accepted_names": [
+        "CloudWatch",
+        "Amazon CloudWatch",
+        "AWS CloudWatch"
+      ],
+      "condition": "aws_service_context"
+    }
+  ],
+  "non_technology_names": [
+    "REST",
+    "REST API",
+    "RESTful API",
+    "CI/CD",
+    "GitOps",
+    "Machine Learning",
+    "Deep Learning",
+    "NLP"
+  ],
+  "scope_note": "Tên công nghệ/chuẩn/API có tên riêng theo D1. Danh sách loại trừ là kỹ thuật/phạm vi chung, không phải danh sách đáp án của từng CV. Tên lạ do AI trả trong technologies vẫn được chấm và có thể thành dự thừa.",
+  "metrics": {
+    "name": "micro Precision/Recall/F1 + macro theo CV, tính cả mẫu xử lý lỗi",
+    "status": "micro F1 cặp tên-trạng thái; ma trận gồm tên thiếu/dự thừa; macro F1 trên lớp có nhãn tham chiếu",
+    "zero_reference_support": "Recall và F1 theo lớp bằng null/N/A; dự đoán sai vẫn góp FP, ma trận và điểm micro tổng",
+    "version": "So họ công nghệ Vue; báo riêng phiên bản mâu thuẫn. Không xóa số của tên khác.",
+    "failure": "Mẫu lỗi có danh sách dự đoán rỗng, vẫn nằm trong mẫu số; không chuyển bộ luật thành thành công AI."
+  },
+  "runner_mode": "ai-context là đầu ra nghiên cứu riêng, không phải kết quả CVAnalysis hiện hành.",
+  "frozen_files": {
+    "data/ground_truth/cv_skill_holdout_labels_draft.json": "cb8286b3c1b4c6c64b7e84e0e6ca78b377288c3193e209f3b021a56a41b53fee",
+    "data/ground_truth/cv_skill_pilot_labels_draft.json": "11330ebc3e5bafe47590f7a1ac1fcf572237cd68b24525185bdd4b383c484cf9",
+    "scripts/cv_experiment_core.py": "f279c81c1398eefe240c9f0fc7db72c2403df8047a56c022ef55f515a2537c0f",
+    "scripts/run_cv_experiment.py": "24001ea1e6c35ba6c705fcd3c3e543ea050a2b112843f84648219d41d5db3b9f",
+    "backend/app/services/cv_parser.py": "ab096298563521fcce69176b2c07de0a86f187224ae6aecbf15afa41102f5c74",
+    "backend/app/services/cv_contacts.py": "9efe48b96d2c695f5f10fec4970039178a054fe2ccc585af9f976b6a4bef1759",
+    "backend/app/services/job_description_parser.py": "0cde229fb9f38783f2f1304014a1ca9cb1ed641aad1fbdd1e14a8d6c92ae979c",
+    "backend/app/services/skill_names.py": "6e6b76f8383c4628cb2a009a7ee8f35ec30c6809d875b48686d6d1089287c6b4"
+  },
+  "limits": [
+    "25 CV đều giả lập, một cột, có lớp chữ; chưa đo OCR, CV thật hoặc nhiều cột.",
+    "102 nhãn công nghệ gồm 87 applied, 11 applied_in_study, 4 familiar_only và 0 listed_only. Chưa thể kết luận chất lượng nhận diện listed_only trên tập cuối.",
+    "Trạng thái làm quen chỉ có 4 mẫu nhãn nên sai số rất nhạy với một trường hợp; cần trình bày số đếm và từng lỗi.",
+    "5 CV hiệu chỉnh cùng nguồn giả lập với tập cuối; không tuyên bố độc lập nguồn hoặc đại diện thị trường tuyển dụng.",
+    "Duyệt nội dung của chủ dự án không phải thẩm định độc lập của chuyên gia tuyển dụng.",
+    "Đầu ra AI hiện hành chưa có evidence_status. Phép đo trạng thái chỉ chạy nếu có đầu ra thật tương ứng và công bố rõ cách tạo; không tự quy đổi proficiency_level thành bằng chứng."
+  ]
+}

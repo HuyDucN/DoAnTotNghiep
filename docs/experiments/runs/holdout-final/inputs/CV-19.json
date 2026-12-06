@@ -1,0 +1,9 @@
+{
+  "id": "CV-19",
+  "text": "Trịnh Minh Tâm\n[EMAIL]\nKỹ năng\nXử lý dữ liệu · Python, pandas, làm sạch ngày tháng\nKhám phá dữ liệu · Matplotlib, phân tích theo nhóm\nKiểm chứng · nhật ký loại bản ghi, đánh dấu nhóm ít quan sát\nMức làm quen · Spark — đã đọc tài liệu môn học, chưa thực hành trong dự án.\nKinh nghiệm và dự án\nPhân tích lịch hẹn • Bài tập nhóm\n06/2026 - 09/2026\n• Phân tích tỷ lệ vắng mặt trong bộ dữ liệu đặt hẹn dùng cho môn học. Tách các nhóm theo\nkhung giờ và khoảng cách giữa ngày đặt với ngày hẹn.\n• Dùng Python và pandas làm sạch ngày tháng, sau đó vẽ biểu đồ bằng Matplotlib. Giữ lại nhật\nký các dòng bị loại để đối chiếu.\nKiểm tra chênh lệch giữa các nhóm\n• Tạo bảng tổng hợp theo ngày trong tuần và đánh dấu nhóm ít hơn 20 lượt hẹn. So sánh phân\nbố giờ hẹn trước và sau bước lọc dữ liệu thiếu.\nHọc vấn\nKhoa học dữ liệu, năm 4\nBài tập xác suất thiết kế mẫu so sánh cho hai nhóm. Từng dùng notebook để lưu toàn bộ bước\nlàm sạch và sinh biểu đồ.\nCV-19  /  CV giả lập dùng để đánh giá",
+  "input_sha256": "1637232ea44c2666696132deecc443edf6dc9af84c25457296484cdaf566c7c7",
+  "source_pdf": "Data/CV-19.pdf",
+  "source_pdf_sha256": "69dbe394638df3ff2a6016166e58441d5f69492150892b25ca840f4de103e62c",
+  "characters_before_limit": 972,
+  "truncated": false
+}

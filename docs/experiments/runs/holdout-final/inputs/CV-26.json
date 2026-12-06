@@ -1,0 +1,9 @@
+{
+  "id": "CV-26",
+  "text": "Mira Thorn\n[EMAIL]\nTechnical skills\nObservability · Prometheus, Grafana, OpenTelemetry\nReliability · error budgets, alert design, incident reviews\nFailure testing · load exercises, retry behavior, dependency outages\nExperience and projects\nBooking infrastructure • Reliability team\n02/2019 - 11/2026\n• Designed an error budget policy for a booking service. Replaced frequent low-value alerts\nwith alerts tied to latency and customer-visible errors.\n• Built Prometheus recording rules and Grafana dashboards. Used OpenTelemetry traces to\ninvestigate timeout spikes between services.\n• Facilitated incident reviews and coordinated a load exercise to verify that the team could\nhandle partial network failures.\nService dependency investigation\n• Traced intermittent checkout latency to client retry timing. Tuned alert windows and ran a\ndependency failure drill to verify how the booking service behaved during partial outages.\nEducation\nBSc, Computer Engineering, 2018\nLed internal incident response workshops for engineers joining the on-call rotation. Maintained\nexamples of effective incident timelines.\nCV-26  /  Synthetic CV for evaluation",
+  "input_sha256": "0e49115dd7b64d2e5b4a72da34a578e9ebb21676cf0255d93938e3f32394e848",
+  "source_pdf": "DevOps/CV-26.pdf",
+  "source_pdf_sha256": "1714028a8b778c207a622ef9c653d0f9f28e7b86ed8809d38388637c294eef45",
+  "characters_before_limit": 1142,
+  "truncated": false
+}

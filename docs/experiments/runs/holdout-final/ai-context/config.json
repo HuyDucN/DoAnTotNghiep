@@ -1,0 +1,15 @@
+{
+  "method": "ai-context",
+  "repeats": 3,
+  "model": "grok-4.20-0309-non-reasoning",
+  "supports_evidence_status": true,
+  "prompt_sha256": "ec68260be0a482a495763bf25a5eb2805b890686aa8aba7a8739dd08ae5b8230",
+  "integration": "experimental_context_extractor",
+  "sdk_retries": 0,
+  "application_max_attempts": 3,
+  "temperature": 0.1,
+  "max_tokens": 4096,
+  "provider_hostname": "api1.shupremium.com",
+  "provider_url_sha256": "9e1b5f05dc193fb006623283d99459267b3be3a85a47fb1dc14fc9f35a014464",
+  "openai_sdk_version": "1.51.0"
+}

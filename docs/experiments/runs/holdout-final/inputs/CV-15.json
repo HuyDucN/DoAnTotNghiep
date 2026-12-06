@@ -1,0 +1,9 @@
+{
+  "id": "CV-15",
+  "text": "Hồ Thảo My\n[EMAIL]\nKỹ năng\nGiao diện · SvelteKit, bố cục thích ứng\nTrực quan hóa · Chart.js, biểu đồ và bảng từ cùng nguồn dữ liệu\nTrải nghiệm · trạng thái tải, lỗi, dữ liệu rỗng, điều hướng bàn phím\nMức làm quen · GraphQL — đã tìm hiểu ở mức nhập môn; dự án dùng REST.\nKinh nghiệm và dự án\nCổng theo dõi điện năng • Nhóm sản phẩm\n09/2025 - 11/2026\n• Dựng giao diện theo dõi tiền điện theo tháng. Người dùng có thể chuyển giữa biểu đồ và\nbảng để đọc số liệu trên màn hình nhỏ.\n• Dùng SvelteKit và Chart.js. Thêm trạng thái tải, lỗi và dữ liệu rỗng để người dùng biết cần\nlàm gì tiếp theo.\n• Thử điều hướng bằng bàn phím.\nSo sánh mức dùng theo tháng\n• Bổ sung bộ chọn khoảng thời gian và công tắc xem đơn vị kWh. Dùng cùng một nguồn dữ\nliệu cho bảng và biểu đồ, tránh lệch số liệu khi có ngày thiếu chỉ số.\nHọc vấn\nPhát triển phần mềm, tốt nghiệp 2025\nĐồ án cá nhân dựng bảng theo dõi chi tiêu theo tháng. Tự thử các trường hợp danh sách rỗng,\nnhãn dài và tràn bảng trên điện thoại.\nCV-15  /  CV giả lập dùng để đánh giá",
+  "input_sha256": "02c8e841d92c71841e40917971ccd198499e6427ded84984d8d3183ba5c7e8b0",
+  "source_pdf": "Frontend/CV-15.pdf",
+  "source_pdf_sha256": "8095a35f68a2e60088ef390d04c506d056b69148597531eb96fd2c4a32400e4d",
+  "characters_before_limit": 1019,
+  "truncated": false
+}

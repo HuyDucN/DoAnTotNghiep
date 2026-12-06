@@ -211,5 +211,7 @@ def test_matching_keeps_manual_level_when_legacy_alias_has_ai_level(skill_api, m
     ])
     session.commit()
     result = calculate_match_score(session.get(CV, 27), session.get(Job, 1), session)
-    assert result["match_score"] == 0
+    # Manual beginner được giữ thay vì AI advanced, nhưng junior cần intermediate
+    # nên skill này là weak → nửa công (0.5×) thay vì 0 như trước.
+    assert result["match_score"] == 50.0
     assert result["weak_skills"][0]["current_level"] == "beginner"

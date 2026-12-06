@@ -1,0 +1,9 @@
+{
+  "id": "CV-09",
+  "text": "Vũ Khánh Vy\n[EMAIL]\nKỹ năng\nGiao diện · React, TypeScript, biểu mẫu với React Hook Form\nTrải nghiệm · bố cục cho điện thoại, nhãn biểu mẫu, thứ tự focus\nKiểm thử · Playwright, điều hướng bàn phím\nKinh nghiệm và dự án\nỨng dụng đặt lịch • Nhóm trải nghiệm khách hàng\n09/2025 - 11/2026\n• Làm trang đặt lịch trên điện thoại. Thiết kế lại bước chọn khung giờ để khách có thể đổi ngày\nmà vẫn giữ chi nhánh đã chọn.\n• Hiện thực bằng React và TypeScript. Dùng React Hook Form cho biểu mẫu, kiểm tra nhãn và\nthứ tự focus khi dùng bàn phím.\n• Viết kiểm thử Playwright cho luồng đổi hoặc hủy lịch. Phối hợp với Backend để hiển thị lỗi đặt\ntrùng.\nLuồng đặt lịch trên màn hình nhỏ\n• Tách danh sách khung giờ thành nhóm buổi sáng và chiều, thêm trạng thái hết chỗ bên cạnh\ntừng ngày. Nhóm kiểm thử kiểm tra luồng với màn hình 360 px và thao tác chỉ bằng bàn\nphím.\nHọc vấn\nThiết kế và phát triển Web, tốt nghiệp 2025\nĐồ án cuối khóa xây trang tìm lớp học. Phụ trách bộ lọc lịch và trình bày bản demo có dữ liệu\nmẫu.\nCV-09  /  CV giả lập dùng để đánh giá",
+  "input_sha256": "8b67ca3c2f9a79125050df4caf0669c7c7b533a7c6c319314fa5c2c4c0293462",
+  "source_pdf": "Frontend/CV-09.pdf",
+  "source_pdf_sha256": "9ac39067ab4bdd3e5e0b338a11674912bf536bfbb2d2d4b14565ff4180386a2e",
+  "characters_before_limit": 1038,
+  "truncated": false
+}

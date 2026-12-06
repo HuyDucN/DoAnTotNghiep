@@ -3,12 +3,21 @@ import re
 
 
 SKILL_CATALOG = {
-    "python": "high", "java": "high", "javascript": "high", "typescript": "medium",
+    # core — giữ nguyên trọng số cũ để tương thích lịch sử điểm
+    "python": "high", "java": "high", "c": "medium", "c++": "medium",
+    "c#": "medium", "javascript": "high", "typescript": "medium",
     "react": "high", "vue": "medium", "angular": "medium", "node.js": "medium",
     "fastapi": "medium", "django": "medium", "sql": "high", "mysql": "medium",
     "postgresql": "medium", "mongodb": "medium", "redis": "low", "docker": "medium",
     "kubernetes": "low", "aws": "medium", "azure": "low", "git": "medium",
     "machine learning": "high", "tensorflow": "medium", "pytorch": "medium",
+    # mở rộng 2026 — stack hiện đại, giữ mức conservative medium/low
+    "next.js": "medium", "nestjs": "medium", "spring": "medium", "spring boot": "medium",
+    "kafka": "medium", "rabbitmq": "low", "airflow": "medium", "dbt": "low",
+    "terraform": "medium", "jenkins": "medium", "github actions": "medium",
+    "figma": "low", "postman": "low", "jira": "low",
+    "scikit-learn": "medium", "nlp": "medium", "deep learning": "medium",
+    "gcp": "low", "azure devops": "low", "linux": "medium", "ci/cd": "medium",
 }
 
 # Nhận diện cụm dài trước để "không bắt buộc" không bị đọc thành "bắt buộc".
@@ -24,7 +33,9 @@ SECTION_MARKERS = re.compile(
 
 
 def _contains_term(text: str, term: str) -> bool:
-    return re.search(r"(?<!\w)" + re.escape(term) + r"(?!\w)", text, re.IGNORECASE) is not None
+    # Ky hieu +/#/. la mot phan cua ten skill (C++/C#/Node.js) nen bien tu
+    # \w thong thuong se nhan dien nham "c" ben trong "C++".
+    return re.search(r"(?<![\w+#.])" + re.escape(term) + r"(?![\w+#.])", text, re.IGNORECASE) is not None
 
 
 def _extract_skills(text: str) -> tuple[list[dict], list[dict]]:

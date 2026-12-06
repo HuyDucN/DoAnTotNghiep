@@ -1,0 +1,176 @@
+{
+  "method": "rule",
+  "purpose": "calibration",
+  "dataset_sha256": "11330ebc3e5bafe47590f7a1ac1fcf572237cd68b24525185bdd4b383c484cf9",
+  "policy_sha256": "c9f01e8b41f46839ab61be0bf253625ca6f8547b97c665a24beff9dca71179bd",
+  "scored_at_utc": "2026-12-05T14:29:28.993918+00:00",
+  "repetitions": [
+    {
+      "repeat": 1,
+      "publication_status": "scored_with_declared_limits",
+      "sample_count": 5,
+      "success_count": 5,
+      "failure_count": 0,
+      "name_micro": {
+        "tp": 13,
+        "fp": 1,
+        "fn": 12,
+        "precision": 0.928571,
+        "recall": 0.52,
+        "f1": 0.666667
+      },
+      "name_macro_per_cv": {
+        "precision": 0.971429,
+        "recall": 0.483333,
+        "f1": 0.611429
+      },
+      "name_recall_by_reference_state": {
+        "applied": {
+          "support": 16,
+          "found": 6,
+          "recall": 0.375
+        },
+        "applied_in_study": {
+          "support": 6,
+          "found": 4,
+          "recall": 0.666667
+        },
+        "listed_only": {
+          "support": 1,
+          "found": 1,
+          "recall": 1.0
+        },
+        "familiar_only": {
+          "support": 2,
+          "found": 2,
+          "recall": 1.0
+        }
+      },
+      "evidence_status_score": null,
+      "mean_elapsed_seconds_all_samples": 0.003479,
+      "token_usage_all_attempts": {},
+      "version_conflicts": [],
+      "adjudication_required": [],
+      "per_sample": [
+        {
+          "id": "CV-02",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.857143
+          },
+          "missing": [
+            "celery"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.006424
+        },
+        {
+          "id": "CV-03",
+          "status": "ok",
+          "name_score": {
+            "tp": 6,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.857143,
+            "recall": 0.75,
+            "f1": 0.8
+          },
+          "missing": [
+            "docker_compose",
+            "express"
+          ],
+          "extra": [
+            "docker"
+          ],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.002667
+        },
+        {
+          "id": "CV-14",
+          "status": "ok",
+          "name_score": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4
+          },
+          "missing": [
+            "chromatic",
+            "playwright",
+            "storybook"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.0028
+        },
+        {
+          "id": "CV-17",
+          "status": "ok",
+          "name_score": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.333333,
+            "f1": 0.5
+          },
+          "missing": [
+            "dax",
+            "power_bi"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.002704
+        },
+        {
+          "id": "CV-25",
+          "status": "ok",
+          "name_score": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.333333,
+            "f1": 0.5
+          },
+          "missing": [
+            "ansible",
+            "bash",
+            "nginx",
+            "systemd"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 0.002801
+        }
+      ],
+      "notes": [
+        "Điểm gồm cả CV lỗi xử lý với dự đoán rỗng; không chỉ chấm mẫu thành công.",
+        "Nhóm kỹ thuật không có F1; kiểu tên công nghệ không chứng minh năng lực đã xác minh.",
+        "Cặp tên-trạng thái không được tính cho phương pháp chỉ trả tên."
+      ]
+    }
+  ],
+  "aggregate": {
+    "mean_name_micro_f1": 0.666667,
+    "min_name_micro_f1": 0.666667,
+    "max_name_micro_f1": 0.666667
+  },
+  "limits": [
+    "25 CV đều giả lập, một cột, có lớp chữ; chưa đo OCR, CV thật hoặc nhiều cột.",
+    "102 nhãn công nghệ gồm 87 applied, 11 applied_in_study, 4 familiar_only và 0 listed_only. Chưa thể kết luận chất lượng nhận diện listed_only trên tập cuối.",
+    "Trạng thái làm quen chỉ có 4 mẫu nhãn nên sai số rất nhạy với một trường hợp; cần trình bày số đếm và từng lỗi.",
+    "5 CV hiệu chỉnh cùng nguồn giả lập với tập cuối; không tuyên bố độc lập nguồn hoặc đại diện thị trường tuyển dụng.",
+    "Duyệt nội dung của chủ dự án không phải thẩm định độc lập của chuyên gia tuyển dụng.",
+    "Đầu ra AI hiện hành chưa có evidence_status. Phép đo trạng thái chỉ chạy nếu có đầu ra thật tương ứng và công bố rõ cách tạo; không tự quy đổi proficiency_level thành bằng chứng."
+  ],
+  "claim": "Kiểm tra hiệu chỉnh; không phải kết quả đánh giá cuối."
+}

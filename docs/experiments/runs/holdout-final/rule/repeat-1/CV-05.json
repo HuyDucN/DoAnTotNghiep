@@ -1,0 +1,30 @@
+{
+  "id": "CV-05",
+  "method": "rule",
+  "repeat": 1,
+  "input_sha256": "762c345bb3799a244ed703c076d432429ba6dbe2de165a9f7d6e5b66d610c60f",
+  "completed_at_utc": "2026-12-05T15:06:12.162894+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "C#",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    },
+    {
+      "name": "Sql",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    },
+    {
+      "name": "Rabbitmq",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    }
+  ],
+  "attempts": [],
+  "elapsed_seconds": 0.002891
+}

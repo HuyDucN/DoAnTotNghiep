@@ -1,0 +1,18 @@
+{
+  "id": "CV-19",
+  "method": "rule",
+  "repeat": 1,
+  "input_sha256": "1637232ea44c2666696132deecc443edf6dc9af84c25457296484cdaf566c7c7",
+  "completed_at_utc": "2026-12-05T15:06:12.225395+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Python",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    }
+  ],
+  "attempts": [],
+  "elapsed_seconds": 0.002807
+}

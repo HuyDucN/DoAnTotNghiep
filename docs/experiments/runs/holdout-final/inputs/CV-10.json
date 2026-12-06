@@ -1,0 +1,9 @@
+{
+  "id": "CV-10",
+  "text": "Ellis Wren\n[EMAIL]\nTechnical skills\nUI development · Vue 3, TypeScript, Pinia\nComponents and accessibility · Storybook, axe-core, keyboard testing\nTesting and performance · Vitest, lazy loading, URL filter state\nExperience and projects\nOperations monitoring dashboard • UI team\n04/2022 - 11/2026\n• Built an operations dashboard with saved filters and an event history panel. Split business\nrules from presentation so two screens could reuse the same filters.\n• Used Vue 3, Pinia and TypeScript. Wrote component stories in Storybook and checked\nkeyboard interactions with axe-core.\n• Reduced initial work by lazy-loading the charting module. Added Vitest tests for filter\nserialization.\nSaved views and sharing\n• Encoded filter state into shareable URLs and defined rules for unavailable filters. Verified\nthat saved links stayed readable after field names changed in the backend schema.\nEducation\nBSc, Human-Computer Interaction, 2021\nUniversity project prototyped an operational dashboard for a bike rental office and compared\ntable layouts with scripted usability tasks.\nCV-10  /  Synthetic CV for evaluation",
+  "input_sha256": "92a2f2594d41c25f6d50f08e3edab391e4c122101dea409af76bddc956addb8c",
+  "source_pdf": "Frontend/CV-10.pdf",
+  "source_pdf_sha256": "11ce9f36d87a794585dfe1d8fd2437b214709f7734d03cda36dd76fd3e0029ae",
+  "characters_before_limit": 1110,
+  "truncated": false
+}

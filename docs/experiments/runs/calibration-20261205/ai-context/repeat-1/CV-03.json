@@ -1,0 +1,36 @@
+{
+  "id": "CV-03",
+  "method": "ai-context",
+  "repeat": 1,
+  "input_sha256": "aacaf7db8bb72f4ade6da10bc2457787158a419a6b3188ec8dca0daf90825a1a",
+  "completed_at_utc": "2026-12-05T14:42:47.950985+00:00",
+  "status": "error",
+  "skills": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "usage": {},
+      "status": "error",
+      "error_type": "InternalServerError",
+      "http_status": 503,
+      "elapsed_seconds": 0.339296
+    },
+    {
+      "attempt": 2,
+      "usage": {},
+      "status": "error",
+      "error_type": "InternalServerError",
+      "http_status": 503,
+      "elapsed_seconds": 0.333985
+    },
+    {
+      "attempt": 3,
+      "usage": {},
+      "status": "error",
+      "error_type": "InternalServerError",
+      "http_status": 503,
+      "elapsed_seconds": 0.297554
+    }
+  ],
+  "elapsed_seconds": 3.971687
+}

@@ -1,0 +1,67 @@
+{
+  "id": "CV-14",
+  "method": "ai-context",
+  "repeat": 1,
+  "input_sha256": "37c87a7bb8054290d9b14c86c3f5e92dce36b51863debfc819065c249ca5e11e",
+  "completed_at_utc": "2026-12-05T14:49:26.410961+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "React",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Implemented accessible components in React. Documented variant behavior in Storybook"
+      ]
+    },
+    {
+      "name": "Storybook",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Documented variant behavior in Storybook and added visual snapshots with Chromatic.",
+        "Implemented accessible components in React. Documented variant behavior in Storybook"
+      ]
+    },
+    {
+      "name": "Chromatic",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Documented variant behavior in Storybook and added visual snapshots with Chromatic.",
+        "Worked with designers to audit focus styles and maintained keyboard regression scenarios in Playwright."
+      ]
+    },
+    {
+      "name": "Playwright",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Worked with designers to audit focus styles and maintained keyboard regression scenarios in Playwright."
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "usage": {
+        "completion_tokens": 171,
+        "prompt_tokens": 878,
+        "total_tokens": 1049,
+        "completion_tokens_details": {
+          "audio_tokens": null,
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 128
+        }
+      },
+      "response_model": "grok-4.20-0309-non-reasoning",
+      "raw_response": "{\"technologies\": [{\"name\": \"React\", \"evidence_status\": \"applied\", \"evidence\": [\"Implemented accessible components in React. Documented variant behavior in Storybook\"]}, {\"name\": \"Storybook\", \"evidence_status\": \"applied\", \"evidence\": [\"Documented variant behavior in Storybook and added visual snapshots with Chromatic.\", \"Implemented accessible components in React. Documented variant behavior in Storybook\"]}, {\"name\": \"Chromatic\", \"evidence_status\": \"applied\", \"evidence\": [\"Documented variant behavior in Storybook and added visual snapshots with Chromatic.\", \"Worked with designers to audit focus styles and maintained keyboard regression scenarios in Playwright.\"]}, {\"name\": \"Playwright\", \"evidence_status\": \"applied\", \"evidence\": [\"Worked with designers to audit focus styles and maintained keyboard regression scenarios in Playwright.\"]}]}",
+      "status": "ok",
+      "elapsed_seconds": 4.700918
+    }
+  ],
+  "elapsed_seconds": 4.700928
+}

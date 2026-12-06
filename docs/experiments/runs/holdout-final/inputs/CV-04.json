@@ -1,0 +1,9 @@
+{
+  "id": "CV-04",
+  "text": "Owen Vale\n[EMAIL]\nTechnical skills\nProgramming and APIs · Go, REST API, OpenAPI, pagination\nData · SQLite, PostgreSQL\nTesting · integration testing, authorization checks\nExperience and projects\nRepair ticketing platform • Partner integrations\n09/2025 - 11/2026\n• Developed endpoints for a repair ticketing service. Returned field-level validation errors and\npublished an OpenAPI specification for partner teams.\n• Implemented handlers in Go. Used SQLite for local development and PostgreSQL in the\nshared environment.\n• Added integration tests for pagination and authorization. Reviewed failed requests with the\nmobile team before release.\nTicket history endpoint\n• Added a compact audit timeline for status changes and technician notes. Tested pagination\nagainst 1,200 generated events and fixed repeated entries when new updates arrived\nbetween page requests.\nEducation\nDiploma, Software Development, 2025\nCapstone served device repair quotes from a small Go API. Presented the API contract and a\ntest collection for handover.\nCV-04  /  Synthetic CV for evaluation",
+  "input_sha256": "7b06c85f7667b1ddcceaf0051f6d3b6d9a87baa2f72c3f9a7eddd939b6c7ae0f",
+  "source_pdf": "Backend/CV-04.pdf",
+  "source_pdf_sha256": "5bf8bfcacf0557ffc45af2c06af55a2a19925c0fc99af721524f3023cab7e47d",
+  "characters_before_limit": 1066,
+  "truncated": false
+}

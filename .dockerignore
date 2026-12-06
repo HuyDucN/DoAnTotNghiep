@@ -1,0 +1,26 @@
+# Git metadata and local credentials must never enter an image.
+.git
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.deploy.example
+**/*.pem
+**/*.key
+
+# Local runtime data and installed dependencies.
+**/venv
+**/.venv*
+**/__pycache__
+**/.pytest_cache
+**/node_modules
+backend/uploads
+frontend/dist
+**/*.log
+**/*.tsbuildinfo
+
+# Reports, local database backups and evidence archives.
+*.sql
+*.doc
+*.docx
+*.zip
+docs/experiments/evidence

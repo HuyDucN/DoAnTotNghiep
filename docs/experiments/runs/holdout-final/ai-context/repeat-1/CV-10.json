@@ -1,0 +1,81 @@
+{
+  "id": "CV-10",
+  "method": "ai-context",
+  "repeat": 1,
+  "input_sha256": "92a2f2594d41c25f6d50f08e3edab391e4c122101dea409af76bddc956addb8c",
+  "completed_at_utc": "2026-12-05T15:07:05.818015+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Vue 3",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "• Used Vue 3, Pinia and TypeScript. Wrote component stories in Storybook and checked keyboard interactions with axe-core."
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "• Used Vue 3, Pinia and TypeScript. Wrote component stories in Storybook and checked keyboard interactions with axe-core."
+      ]
+    },
+    {
+      "name": "Pinia",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "• Used Vue 3, Pinia and TypeScript. Wrote component stories in Storybook and checked keyboard interactions with axe-core."
+      ]
+    },
+    {
+      "name": "Storybook",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "• Used Vue 3, Pinia and TypeScript. Wrote component stories in Storybook and checked keyboard interactions with axe-core."
+      ]
+    },
+    {
+      "name": "axe-core",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "• Used Vue 3, Pinia and TypeScript. Wrote component stories in Storybook and checked keyboard interactions with axe-core."
+      ]
+    },
+    {
+      "name": "Vitest",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "• Reduced initial work by lazy-loading the charting module. Added Vitest tests for filter serialization."
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "usage": {
+        "completion_tokens": 268,
+        "prompt_tokens": 903,
+        "total_tokens": 1171,
+        "completion_tokens_details": {
+          "audio_tokens": null,
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 640
+        }
+      },
+      "response_model": "grok-4.20-0309-non-reasoning",
+      "raw_response": "{\"technologies\": [{\"name\": \"Vue 3\", \"evidence_status\": \"applied\", \"evidence\": [\"• Used Vue 3, Pinia and TypeScript. Wrote component stories in Storybook and checked keyboard interactions with axe-core.\"]}, {\"name\": \"TypeScript\", \"evidence_status\": \"applied\", \"evidence\": [\"• Used Vue 3, Pinia and TypeScript. Wrote component stories in Storybook and checked keyboard interactions with axe-core.\"]}, {\"name\": \"Pinia\", \"evidence_status\": \"applied\", \"evidence\": [\"• Used Vue 3, Pinia and TypeScript. Wrote component stories in Storybook and checked keyboard interactions with axe-core.\"]}, {\"name\": \"Storybook\", \"evidence_status\": \"applied\", \"evidence\": [\"• Used Vue 3, Pinia and TypeScript. Wrote component stories in Storybook and checked keyboard interactions with axe-core.\"]}, {\"name\": \"axe-core\", \"evidence_status\": \"applied\", \"evidence\": [\"• Used Vue 3, Pinia and TypeScript. Wrote component stories in Storybook and checked keyboard interactions with axe-core.\"]}, {\"name\": \"Vitest\", \"evidence_status\": \"applied\", \"evidence\": [\"• Reduced initial work by lazy-loading the charting module. Added Vitest tests for filter serialization.\"]}]}",
+      "status": "ok",
+      "elapsed_seconds": 3.4847
+    }
+  ],
+  "elapsed_seconds": 3.484716
+}

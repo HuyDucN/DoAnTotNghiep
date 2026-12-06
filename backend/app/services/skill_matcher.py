@@ -38,14 +38,14 @@ def summarize_skill_groups(matched_skills: list, missing_skills: list, weak_skil
         importance: {"importance": importance, "matched_weight": 0.0, "total_weight": 0.0}
         for importance in ("high", "medium", "low")
     }
-    for is_matched, skills in ((True, matched_skills), (False, missing_skills), (False, weak_skills)):
+    for skills, credit in ((matched_skills, 1.0), (weak_skills, 0.5), (missing_skills, 0.0)):
         for skill in skills:
             importance = skill["importance"] if skill["importance"] in ("high", "medium", "low") else "medium"
             weight = _get_skill_weight(skill["is_required"], importance)
             group = groups[importance]
             group["total_weight"] += weight
-            if is_matched:
-                group["matched_weight"] += weight
+            # Matched = full credit; weak = nửa công (đã biết, cần nâng cấp).
+            group["matched_weight"] += credit * weight
     return [
         {
             "importance": group["importance"],
@@ -174,16 +174,31 @@ def calculate_match_score(cv: CV, job: Job, db: Session, *, cv_skills: List[CVSk
 
     # --- Calculate Match Score ---
     # Formula: cộng trọng số riêng của từng JobSkill theo required + importance.
+    # Weak skill (có nhưng chưa đạt level) được 0.5 trọng số thay vì 0 —
+    # phản ánh đúng thực tế: đã biết nhưng cần nâng cấp.
+    # years_experience chỉ hiển thị tham khảo, chưa tham gia công thức
+    # (ghi rõ giới hạn trong báo cáo tốt nghiệp).
     total_weight = sum(
         _get_skill_weight(js.is_required, js.importance)
         for js in job.job_skills
     )
     if total_weight == 0:
-        match_score = 0.0
+        # Job chưa có yêu cầu kỹ năng: không đủ dữ liệu để chấm điểm.
+        # Trả None để API chuyển thành 422 thay vì 0% gây hiểu lầm.
+        return {
+            "match_score": None,
+            "matched_skills": matched_skills,
+            "missing_skills": missing_skills,
+            "weak_skills": weak_skills,
+        }
     else:
         earned_weight = sum(
             _get_skill_weight(skill["is_required"], skill["importance"])
             for skill in matched_skills
+        )
+        earned_weight += sum(
+            0.5 * _get_skill_weight(skill["is_required"], skill["importance"])
+            for skill in weak_skills
         )
         match_score = _weighted_percentage(earned_weight, total_weight)
 

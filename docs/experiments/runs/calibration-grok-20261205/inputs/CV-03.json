@@ -1,0 +1,9 @@
+{
+  "id": "CV-03",
+  "text": "Nguyễn An Nhiên\n[EMAIL]\nKỹ năng\nLập trình và API · JavaScript, Node.js, Express, đăng nhập\nDữ liệu · MySQL, mô hình sách và lượt mượn\nKiểm thử và môi trường · Postman, Docker Compose\nMức làm quen · Kubernetes — đã đọc tài liệu; môi trường đồ án dùng Docker Compose.\nKinh nghiệm và dự án\nĐồ án thư viện • Nhóm 4 sinh viên\n06/2026 - 09/2026\n• Làm đồ án quản lý mượn sách theo nhóm bốn người. Phụ trách đăng nhập, tra cứu sách và\nlịch sử mượn.\n• Dùng Node.js với Express, lưu dữ liệu trong MySQL. Thử từng endpoint bằng Postman và ghi\nlại ví dụ request cho bạn làm giao diện.\nTheo dõi lượt mượn quá hạn\n• Bổ sung quy tắc gia hạn và giới hạn số sách mượn. Chuẩn bị bộ dữ liệu 120 đầu sách cùng tài\nkhoản mẫu để giảng viên kiểm tra quyền của thủ thư và bạn đọc.\nHọc vấn\nCông nghệ thông tin, năm 4\nHọc phần cơ sở dữ liệu thiết kế mô hình sách, bản sao và lượt mượn. Bài tập nhóm sử dụng Git\nđể chia nhánh theo chức năng.\nCV-03  /  CV giả lập dùng để đánh giá",
+  "input_sha256": "aacaf7db8bb72f4ade6da10bc2457787158a419a6b3188ec8dca0daf90825a1a",
+  "source_pdf": "Backend/CV-03.pdf",
+  "source_pdf_sha256": "70d462b97ac35f1466bea023d4bcb4dafb343a17b9e87ef4ea35fbc1d1f81eaa",
+  "characters_before_limit": 952,
+  "truncated": false
+}

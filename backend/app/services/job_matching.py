@@ -78,6 +78,12 @@ def match_with_current_data(
 ) -> SkillGapResponse:
     db.rollback()
     initial = _load_match_snapshot(db, user_id, cv_id, job_id)
+    if initial.result.get("match_score") is None:
+        db.rollback()
+        raise HTTPException(
+            status_code=422,
+            detail="Job chưa có yêu cầu kỹ năng nên không đủ dữ liệu để chấm điểm. Vui lòng bổ sung required/preferred skills rồi so khớp lại.",
+        )
     db.rollback()
     recommendation = recommend(
         cv_analysis=deepcopy(initial.cv_analysis),

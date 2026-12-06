@@ -1,0 +1,9 @@
+{
+  "id": "CV-05",
+  "text": "Lê Phương Linh\n[EMAIL]\nKỹ năng\nLập trình dịch vụ · C#, .NET, xử lý nền\nHàng đợi và dữ liệu · RabbitMQ, hàng đợi lỗi, SQL Server\nVận hành · xử lý lại thông báo, kiểm tra trạng thái đơn\nKinh nghiệm và dự án\nDịch vụ thông báo đơn hàng • Nhóm tích hợp\n04/2022 - 11/2026\n• Chuyển luồng gửi thông báo sang xử lý nền để thao tác cập nhật đơn phản hồi nhanh hơn.\nThêm cơ chế giới hạn số lần xử lý lại.\n• Xây consumer bằng C# và .NET. Cấu hình RabbitMQ chuyển thư lỗi sang hàng đợi riêng. Lưu\nlịch sử gửi trong SQL Server.\n• Viết truy vấn kiểm tra đơn thiếu thông báo và bàn giao hướng dẫn kiểm tra hàng đợi cho bộ\nphận trực.\nXử lý hàng đợi thư lỗi\n• Bổ sung công cụ gửi lại theo mã đơn, với nhật ký người thao tác và lý do gửi. Trong buổi diễn\ntập, nhóm khôi phục 80 thông báo lỗi mà bộ phận hỗ trợ không cần truy cập cơ sở dữ liệu.\nHọc vấn\nHệ thống thông tin, tốt nghiệp 2022\nDự án học phần mô phỏng luồng phân công giao hàng. Phụ trách xử lý thay đổi trạng thái và\nlập bảng đối soát.\nCV-05  /  CV giả lập dùng để đánh giá",
+  "input_sha256": "762c345bb3799a244ed703c076d432429ba6dbe2de165a9f7d6e5b66d610c60f",
+  "source_pdf": "Backend/CV-05.pdf",
+  "source_pdf_sha256": "7d3b2aa5be309e140cd58fc552b417e7ee5a6f948178f5c39fb916a1eeeb3b3c",
+  "characters_before_limit": 1015,
+  "truncated": false
+}

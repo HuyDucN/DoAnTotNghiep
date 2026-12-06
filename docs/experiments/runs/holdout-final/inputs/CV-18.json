@@ -1,0 +1,9 @@
+{
+  "id": "CV-18",
+  "text": "Jules Corven\n[EMAIL]\nTechnical skills\nPipelines · Apache Airflow, backfills, partition recovery\nWarehouse modeling · BigQuery, dbt\nData quality · schema tests, freshness alerts, key uniqueness\nExperience and projects\nReporting platform • Data engineering\n04/2022 - 11/2026\n• Maintained a daily warehouse ingestion workflow. Added a backfill command when delayed\nfiles caused regional totals to differ from finance exports.\n• Scheduled tasks with Apache Airflow. Loaded data into BigQuery and used dbt for\ntransformations and schema tests.\n• Added alerts for missing files and duplicate customer keys. Documented how to rerun an\nindividual partition.\nLate file recovery\n• Added partition-level reconciliation against delivery manifests. Simulated two missed\ndeliveries and reran only the affected dates, keeping downstream reports consistent.\nEducation\nBSc, Computer Science, 2021\nUniversity project imported large public transit timetables and compared incremental loads\nagainst full rebuilds.\nCV-18  /  Synthetic CV for evaluation",
+  "input_sha256": "88366139da3eb6137527045f68fef6d0b5bc5a40d046e7ac27ba968ccbbb806f",
+  "source_pdf": "Data/CV-18.pdf",
+  "source_pdf_sha256": "97a636c523ce31b09b657673d1a4e1b31db7801b172f6680fa476a5e1bcce87c",
+  "characters_before_limit": 1031,
+  "truncated": false
+}

@@ -1,0 +1,9 @@
+{
+  "id": "CV-17",
+  "text": "Đặng Hoài An\n[EMAIL]\nKỹ năng\nPhân tích · SQL, ghép dữ liệu, tỷ lệ hoàn hàng\nBáo cáo · Power BI, DAX, chỉ số theo bộ lọc\nKiểm tra dữ liệu · đối chiếu đơn và phiếu hoàn, chuẩn hóa mã lý do\nKinh nghiệm và dự án\nBộ phận phân tích vận hành • Bán lẻ\n09/2025 - 11/2026\n• Tổng hợp báo cáo đơn hoàn hàng theo tuần. So sánh các nhóm sản phẩm theo tỷ lệ hoàn\ntrên số đơn đã giao.\n• Dùng SQL để ghép dữ liệu đơn với phiếu hoàn. Dùng Power BI và DAX tạo chỉ số với mẫu số\nnhất quán giữa các bộ lọc.\n• Đối chiếu số liệu với nhóm vận hành và ghi rõ cách xử lý đơn đổi sản phẩm trước khi công bố\nbáo cáo.\nTheo dõi nguyên nhân hoàn hàng\n• Chuẩn hóa 18 mã lý do hoàn thành 6 nhóm để so sánh theo tuần. Dùng một tháng dữ liệu\nmẫu để đối chiếu khác biệt giữa ngày nhận phiếu và ngày nhập lại hàng.\nHọc vấn\nPhân tích kinh doanh, tốt nghiệp 2025\nĐồ án cuối khóa xây báo cáo doanh số và tỷ lệ đổi trả. Trình bày cách chọn mẫu số khi so sánh\nnhóm sản phẩm.\nCV-17  /  CV giả lập dùng để đánh giá",
+  "input_sha256": "7c1ee23bd40c9cd4f30a187347fb10ae5fb941f679719ea3b070c2515b0d14a4",
+  "source_pdf": "Data/CV-17.pdf",
+  "source_pdf_sha256": "84db94823814825758139ca4698cf9f409703db4fcb65761b51d58f57e17bd03",
+  "characters_before_limit": 970,
+  "truncated": false
+}

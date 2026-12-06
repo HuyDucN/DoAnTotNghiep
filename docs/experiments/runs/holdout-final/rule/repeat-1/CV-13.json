@@ -1,0 +1,18 @@
+{
+  "id": "CV-13",
+  "method": "rule",
+  "repeat": 1,
+  "input_sha256": "7726290030615ae095213b1835818d8c4e8ef12c73fd4be8237b1ace30e861a3",
+  "completed_at_utc": "2026-12-05T15:06:12.202621+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Angular",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    }
+  ],
+  "attempts": [],
+  "elapsed_seconds": 0.004044
+}
