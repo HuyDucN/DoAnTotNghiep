@@ -1,0 +1,66 @@
+{
+  "id": "CV-24",
+  "method": "ai-context",
+  "repeat": 2,
+  "input_sha256": "4b615a9687cb67711fa415b8dcde0d6b9dcb484cbdfcf98bb80e703bf73e9454",
+  "completed_at_utc": "2026-12-05T15:09:03.203626+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Kubernetes",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Ran workloads on Kubernetes. Used Helm charts and GitHub Actions to promote images across environments."
+      ]
+    },
+    {
+      "name": "Helm",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Used Helm charts and GitHub Actions to promote images across environments.",
+        "Standardized deployment for three internal services. Replaced hand-edited environment files with reviewed overlays and added a pre-release smoke check."
+      ]
+    },
+    {
+      "name": "GitHub Actions",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Used Helm charts and GitHub Actions to promote images across environments."
+      ]
+    },
+    {
+      "name": "Prometheus",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Defined a rollback procedure and set Prometheus alerts for failed readiness probes during release windows."
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "usage": {
+        "completion_tokens": 165,
+        "prompt_tokens": 880,
+        "total_tokens": 1045,
+        "completion_tokens_details": {
+          "audio_tokens": null,
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 768
+        }
+      },
+      "response_model": "grok-4.20-0309-non-reasoning",
+      "raw_response": "{\"technologies\": [{\"name\": \"Kubernetes\", \"evidence_status\": \"applied\", \"evidence\": [\"Ran workloads on Kubernetes. Used Helm charts and GitHub Actions to promote images across environments.\"]}, {\"name\": \"Helm\", \"evidence_status\": \"applied\", \"evidence\": [\"Used Helm charts and GitHub Actions to promote images across environments.\", \"Standardized deployment for three internal services. Replaced hand-edited environment files with reviewed overlays and added a pre-release smoke check.\"]}, {\"name\": \"GitHub Actions\", \"evidence_status\": \"applied\", \"evidence\": [\"Used Helm charts and GitHub Actions to promote images across environments.\"]}, {\"name\": \"Prometheus\", \"evidence_status\": \"applied\", \"evidence\": [\"Defined a rollback procedure and set Prometheus alerts for failed readiness probes during release windows.\"]}]}",
+      "status": "ok",
+      "elapsed_seconds": 3.137037
+    }
+  ],
+  "elapsed_seconds": 3.137048
+}

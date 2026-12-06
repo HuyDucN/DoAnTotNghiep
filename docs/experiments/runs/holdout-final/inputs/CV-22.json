@@ -1,0 +1,9 @@
+{
+  "id": "CV-22",
+  "text": "Theo Sable\n[EMAIL]\nTechnical skills\nForecasting · Python, LightGBM, scikit-learn\nEvaluation · rolling validation, seasonal baseline, error and bias analysis\nExperiment tracking · MLflow, reporting by product group\nExperience and projects\nInventory planning • Applied data science\n02/2019 - 11/2026\n• Built a demand forecasting baseline for a small inventory planning team. Used rolling\nvalidation so the results reflected how forecasts would be made in practice.\n• Trained LightGBM models using Python and scikit-learn. Logged runs in MLflow and\ncompared results against a seasonal baseline.\n• Reported errors by product category and showed where sparse sales made a simple baseline\nmore reliable.\nForecast error review\n• Compared forecast error over eight rolling windows and tracked bias separately for fast and\nslow movers. Proposed fallback rules for items with insufficient sales history.\nEducation\nMSc, Applied Statistics, 2018\nGraduate project compared intermittent demand models using discrete time buckets and\nevaluated the stability of reorder estimates.\nCV-22  /  Synthetic CV for evaluation",
+  "input_sha256": "fd0c3dfaf4e67c6713fd5b1d9650436a48a82d6e47a50abc90a3c3ab96d8f4f6",
+  "source_pdf": "Data/CV-22.pdf",
+  "source_pdf_sha256": "5842ad8940890ca50e76998e01b4d7a9c0df467b9c6c2547ba6c99118c7b3b21",
+  "characters_before_limit": 1102,
+  "truncated": false
+}

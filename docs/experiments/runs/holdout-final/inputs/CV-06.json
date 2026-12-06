@@ -1,0 +1,9 @@
+{
+  "id": "CV-06",
+  "text": "Amira Penn\n[EMAIL]\nTechnical skills\nBackend development · Kotlin, Spring Boot, API compatibility\nData and events · PostgreSQL, Debezium, Kafka\nReliability · contract testing, Grafana, staged migration\nExperience and projects\nMembership platform • Identity services\n02/2019 - 11/2026\n• Led a staged split of a membership service. Kept the old and new API contracts compatible\nduring migration and defined rollback criteria with QA.\n• Used Kotlin and Spring Boot for the new service. Captured PostgreSQL changes with\nDebezium and published them to Kafka.\n• Mentored two engineers on contract testing. Used Grafana panels to track replication lag\nduring rollout.\nMigration validation\n• Reconciled record counts and compared authorization outcomes for five common member\nroles. Ran shadow traffic during the migration window and used the differences to resolve\ntwo mapping errors before cutover.\nEducation\nBSc, Software Engineering, 2018\nInternal mentoring focus on API evolution and database migrations. Led review sessions based\non previous rollout incidents.\nCV-06  /  Synthetic CV for evaluation",
+  "input_sha256": "7943588c758f4007fe73ba2040db584704492a4b6c1b367e36d220ced18b138d",
+  "source_pdf": "Backend/CV-06.pdf",
+  "source_pdf_sha256": "10d7acae86706cb5eccc34bf33d735a432670843accff6262103c0c7a13cdfb8",
+  "characters_before_limit": 1095,
+  "truncated": false
+}

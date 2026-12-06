@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-12-05T14:49:02.578041+00:00",
+  "split": "calibration",
+  "dataset_path": "D:\\DoAnTotNghiep\\data\\ground_truth\\cv_skill_pilot_labels_draft.json",
+  "dataset_sha256": "11330ebc3e5bafe47590f7a1ac1fcf572237cd68b24525185bdd4b383c484cf9",
+  "policy_sha256": "c9f01e8b41f46839ab61be0bf253625ca6f8547b97c665a24beff9dca71179bd",
+  "python_version": "3.12.16",
+  "samples": [
+    {
+      "id": "CV-02",
+      "input_sha256": "e4a56314b05d78c70c83ce1edfefcf7a77eed508d88ac30a4f21d9f760923441",
+      "source_pdf_sha256": "5f5628c5b38ad161e3d5fefca37aed3ad7bf0a683718e30a895c1296e8f683bf",
+      "truncated": false
+    },
+    {
+      "id": "CV-03",
+      "input_sha256": "aacaf7db8bb72f4ade6da10bc2457787158a419a6b3188ec8dca0daf90825a1a",
+      "source_pdf_sha256": "70d462b97ac35f1466bea023d4bcb4dafb343a17b9e87ef4ea35fbc1d1f81eaa",
+      "truncated": false
+    },
+    {
+      "id": "CV-14",
+      "input_sha256": "37c87a7bb8054290d9b14c86c3f5e92dce36b51863debfc819065c249ca5e11e",
+      "source_pdf_sha256": "eb988783d61ddbf472541a88597dd80e19a896b40028f6fce1621d34a3d824ce",
+      "truncated": false
+    },
+    {
+      "id": "CV-17",
+      "input_sha256": "7c1ee23bd40c9cd4f30a187347fb10ae5fb941f679719ea3b070c2515b0d14a4",
+      "source_pdf_sha256": "84db94823814825758139ca4698cf9f409703db4fcb65761b51d58f57e17bd03",
+      "truncated": false
+    },
+    {
+      "id": "CV-25",
+      "input_sha256": "c2797cd9ad53b29f5f76f0cf38694d3ff78792ef420bbec9fb6f11df91b5f8d4",
+      "source_pdf_sha256": "6e73e1ace59ea47f90632329010c433fd58d2d19b0d5cc0f14f0361b4713ecd4",
+      "truncated": false
+    }
+  ],
+  "preprocessing": "app.cv_parser / PyMuPDF; app.redact_cv_contacts; giới hạn cùng văn bản cho cả hai phương pháp",
+  "source_text_hash_note": "Hash nhãn cũ dùng pypdf; input_sha256 dùng parser PyMuPDF thực tế. Không coi hai chuỗi parser là giống từng byte.",
+  "purpose": "calibration"
+}

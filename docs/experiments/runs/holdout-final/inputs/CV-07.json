@@ -1,0 +1,9 @@
+{
+  "id": "CV-07",
+  "text": "Phạm Quang Huy\n[EMAIL]\nKỹ năng\nLập trình web · PHP, Laravel, webhook thanh toán\nDữ liệu · Eloquent, Redis, mã có thời hạn\nKiểm thử · giao dịch nhận đơn, luồng đổi lịch, kiểm tra mã quét\nMức làm quen · AWS — chưa từng triển khai dự án lên nền tảng này.\nKinh nghiệm và dự án\nỨng dụng đặt món nội bộ • Nhóm sản phẩm\n09/2025 - 11/2026\n• Phụ trách luồng đặt trước món cho ứng dụng nội bộ quán ăn. Làm mã xác nhận đơn và quy\ntắc hủy trước giờ nhận.\n• Viết API bằng PHP và Laravel. Dùng Eloquent cho truy vấn và Redis để giữ mã xác nhận có\nthời hạn.\n• Tích hợp webhook từ cổng thanh toán ở môi trường thử nghiệm.\nMã nhận món dùng một lần\n• Làm chức năng quét mã tại quầy, kiểm tra thời hạn và đánh dấu đã nhận trong giao dịch. Bộ\nkiểm thử có ca khách đổi giờ, nhân viên quét lại mã và mã thuộc sai cửa hàng.\nHọc vấn\nCông nghệ phần mềm, tốt nghiệp 2025\nDự án cá nhân quản lý thực đơn trong ngày. Viết màn hình cập nhật giá và thêm dữ liệu mẫu\ncho hai cửa hàng.\nCV-07  /  CV giả lập dùng để đánh giá",
+  "input_sha256": "bc007152a733fb485281ec533dd0cd916603de481ceeab1b6900fee2fbda3edd",
+  "source_pdf": "Backend/CV-07.pdf",
+  "source_pdf_sha256": "fef0ec0baa7c1874e0163c6f1e3d1319c50f78e73b05021575632d1cf2239076",
+  "characters_before_limit": 990,
+  "truncated": false
+}

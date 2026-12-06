@@ -1,0 +1,9 @@
+{
+  "id": "CV-16",
+  "text": "Samir Lark\n[EMAIL]\nTechnical skills\nFrontend development · TypeScript, Lit, web components\nOffline behavior · IndexedDB, service workers, draft recovery\nTesting · Cypress, reconnection, save conflicts\nExperience and projects\nField survey editor • Web platform\n04/2022 - 11/2026\n• Implemented an offline-friendly survey editor for field teams. Preserved drafts across\nrefreshes and surfaced conflicts when a saved version had changed.\n• Used TypeScript and Lit for web components. Stored local drafts in IndexedDB and queued\nupdates with a service worker.\n• Covered offline and reconnect flows with Cypress. Coordinated schema changes with the API\nteam.\nDraft recovery\n• Added a draft recovery screen that displays local and server timestamps. Ran a staged test\nwith fifteen survey submissions while switching between offline and online states.\nEducation\nBSc, Computing, 2022\nCapstone built a web app for collecting community survey answers on low-bandwidth\nconnections. Wrote instructions for volunteers.\nCV-16  /  Synthetic CV for evaluation",
+  "input_sha256": "b398a47c465467b6e24423f77a2f96a71b9a19655ba48b1f119b3a498b509959",
+  "source_pdf": "Frontend/CV-16.pdf",
+  "source_pdf_sha256": "182ce358ca098944c40879a048be0fae050268b097c4439bcc95f08f1abbab27",
+  "characters_before_limit": 1042,
+  "truncated": false
+}

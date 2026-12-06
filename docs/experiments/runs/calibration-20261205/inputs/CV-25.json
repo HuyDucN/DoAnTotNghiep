@@ -1,0 +1,9 @@
+{
+  "id": "CV-25",
+  "text": "Cao Đức Duy\n[EMAIL]\nKỹ năng\nVận hành Linux · Nginx, systemd, nhật ký dịch vụ\nTự động hóa · Ansible, Bash, sao lưu cấu hình\nKiểm tra vận hành · theo dõi hạn chứng chỉ, khôi phục dịch vụ\nMức làm quen · Terraform — đã học nhập môn, chưa dùng trong công việc.\nKinh nghiệm và dự án\nVận hành môi trường kiểm thử • Nhóm hạ tầng\n09/2025 - 11/2026\n• Duy trì môi trường kiểm thử trên các máy Linux. Viết kịch bản chuẩn hóa cấu hình khi nhóm\ncần dựng lại máy sau một lần cập nhật lỗi.\n• Dùng Ansible để cấu hình Nginx và systemd. Dùng Bash thu thập trạng thái dịch vụ và lưu\nbản sao cấu hình theo phiên bản.\nKiểm tra chứng chỉ và cấu hình\n• Thêm kiểm tra thời hạn chứng chỉ vào lịch chạy hằng ngày. Khi một máy thử bị cập nhật lỗi,\ndựng lại từ cấu hình đã lưu và đối chiếu dịch vụ theo danh sách bàn giao.\nHọc vấn\nMạng máy tính, tốt nghiệp 2025\nĐồ án cuối khóa dựng reverse proxy cho ba ứng dụng nội bộ và theo dõi nhật ký truy cập theo\nmáy.\nCV-25  /  CV giả lập dùng để đánh giá",
+  "input_sha256": "c2797cd9ad53b29f5f76f0cf38694d3ff78792ef420bbec9fb6f11df91b5f8d4",
+  "source_pdf": "DevOps/CV-25.pdf",
+  "source_pdf_sha256": "6e73e1ace59ea47f90632329010c433fd58d2d19b0d5cc0f14f0361b4713ecd4",
+  "characters_before_limit": 968,
+  "truncated": false
+}

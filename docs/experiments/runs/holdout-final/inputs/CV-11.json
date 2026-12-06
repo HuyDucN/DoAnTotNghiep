@@ -1,0 +1,9 @@
+{
+  "id": "CV-11",
+  "text": "Đỗ Ngọc Hà\n[EMAIL]\nKỹ năng\nNền tảng web · HTML, CSS, JavaScript\nBố cục và khả năng tiếp cận · CSS Grid, responsive, mô tả ảnh, độ tương phản\nTính năng · bộ lọc lịch, trạng thái hết chỗ\nMức làm quen · React — đã học qua khóa cơ bản; dự án dùng JavaScript thuần.\nKinh nghiệm và dự án\nTrang thông tin câu lạc bộ • Đồ án cá nhân\n06/2026 - 09/2026\n• Dựng trang giới thiệu câu lạc bộ, có lịch sự kiện và mục đăng ký. Chia lại nội dung để đọc tốt\ntrên màn hình nhỏ.\n• Dùng HTML, CSS và JavaScript thuần. Tạo bố cục với CSS Grid, bổ sung mô tả ảnh và kiểm\ntra độ tương phản.\nTrang lịch hoạt động\n• Thêm bộ lọc theo tháng, trạng thái hết chỗ và lối tắt đến mục đăng ký. Bàn giao mẫu nội\ndung để hai thành viên cập nhật lịch bằng cách chỉnh một tệp dữ liệu.\nHọc vấn\nCông nghệ đa phương tiện, năm 3\nBài tập giao diện áp dụng thiết kế ưu tiên điện thoại. Thử các cỡ chữ và khoảng cách dòng với\nđoạn văn tiếng Việt dài.\nCV-11  /  CV giả lập dùng để đánh giá",
+  "input_sha256": "2ff0977efd623a3dcf3ff6fa47a7bdde61fb29016c922c8e8b43ddaa0348d026",
+  "source_pdf": "Frontend/CV-11.pdf",
+  "source_pdf_sha256": "99021f9c0ce05a9e0a4e40d818de9448f8123e02c3eed1dd776d4d35e819aa49",
+  "characters_before_limit": 944,
+  "truncated": false
+}

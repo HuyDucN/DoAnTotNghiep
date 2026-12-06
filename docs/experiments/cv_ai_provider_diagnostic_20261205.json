@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-05",
+  "stage": "provider_model_routing",
+  "resolved": true,
+  "provider_hostname": "api1.shupremium.com",
+  "configured_default_model": "gpt-4o-mini",
+  "observed_error": {
+    "error_type": "InternalServerError",
+    "http_status": 503,
+    "provider_error": {
+      "message": "No available channel for model gpt-4o-mini under group Grok-Heavy (distributor) (request id: 202612051445189346236288268d9d6cfsTuU4c)",
+      "type": "new_api_error",
+      "code": "model_not_found"
+    }
+  },
+  "original_attempt_counts": [
+    {
+      "error_type": "InternalServerError",
+      "http_status": 503,
+      "count": 15
+    }
+  ],
+  "model_listing": {
+    "status": "ok",
+    "count": 14,
+    "configured_model_listed": false,
+    "gpt4o_related_ids": []
+  },
+  "successful_probe": {
+    "status": "ok",
+    "response_model": "grok-4.20-0309-non-reasoning",
+    "content": "{\"ok\":true}",
+    "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 193,
+      "total_tokens": 198,
+      "completion_tokens_details": {
+        "audio_tokens": null,
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 128
+      }
+    }
+  },
+  "resolution": "Explicit --model grok-4.20-0309-non-reasoning on a new calibration run. No environment-file or application change.",
+  "new_run": "docs/experiments/runs/calibration-grok-20261205",
+  "original_run_preserved": true,
+  "same_policy_and_inputs": true,
+  "new_success_count": 5,
+  "new_attempt_count": 5,
+  "name_micro": {
+    "tp": 24,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.96,
+    "f1": 0.979592
+  },
+  "name_status_pair_micro": {
+    "tp": 19,
+    "fp": 5,
+    "fn": 6,
+    "precision": 0.791667,
+    "recall": 0.76,
+    "f1": 0.77551
+  },
+  "scope_note": "Chỉ 5 CV hiệu chỉnh và một lần lặp. Chưa chạy/chấm tập cuối 25 CV. Danh tính model là ID do nhà cung cấp công bố/trả về."
+}

@@ -1,0 +1,73 @@
+{
+  "id": "CV-01",
+  "method": "ai-context",
+  "repeat": 2,
+  "input_sha256": "ed84311cbe6024a1a5f0ffdd53862aa934c6f8e1664596622fb038fceaba70c5",
+  "completed_at_utc": "2026-12-05T15:08:05.425828+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Java",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Dùng Java và Spring Boot viết REST API."
+      ]
+    },
+    {
+      "name": "Spring Boot",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Dùng Java và Spring Boot viết REST API."
+      ]
+    },
+    {
+      "name": "REST API",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Dùng Java và Spring Boot viết REST API."
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Lưu lịch hẹn trong PostgreSQL, đánh chỉ mục theo mã chi nhánh và ngày."
+      ]
+    },
+    {
+      "name": "JUnit",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Viết test JUnit cho trường hợp đặt trùng."
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "usage": {
+        "completion_tokens": 158,
+        "prompt_tokens": 980,
+        "total_tokens": 1138,
+        "completion_tokens_details": {
+          "audio_tokens": null,
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 128
+        }
+      },
+      "response_model": "grok-4.20-0309-non-reasoning",
+      "raw_response": "{\"technologies\": [{\"name\": \"Java\", \"evidence_status\": \"applied\", \"evidence\": [\"Dùng Java và Spring Boot viết REST API.\"]}, {\"name\": \"Spring Boot\", \"evidence_status\": \"applied\", \"evidence\": [\"Dùng Java và Spring Boot viết REST API.\"]}, {\"name\": \"REST API\", \"evidence_status\": \"applied\", \"evidence\": [\"Dùng Java và Spring Boot viết REST API.\"]}, {\"name\": \"PostgreSQL\", \"evidence_status\": \"applied\", \"evidence\": [\"Lưu lịch hẹn trong PostgreSQL, đánh chỉ mục theo mã chi nhánh và ngày.\"]}, {\"name\": \"JUnit\", \"evidence_status\": \"applied\", \"evidence\": [\"Viết test JUnit cho trường hợp đặt trùng.\"]}]}",
+      "status": "ok",
+      "elapsed_seconds": 3.041101
+    }
+  ],
+  "elapsed_seconds": 3.04111
+}

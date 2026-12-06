@@ -1,0 +1,244 @@
+{
+  "method": "ai-context",
+  "purpose": "calibration",
+  "dataset_sha256": "11330ebc3e5bafe47590f7a1ac1fcf572237cd68b24525185bdd4b383c484cf9",
+  "policy_sha256": "c9f01e8b41f46839ab61be0bf253625ca6f8547b97c665a24beff9dca71179bd",
+  "scored_at_utc": "2026-12-05T14:50:46.307098+00:00",
+  "repetitions": [
+    {
+      "repeat": 1,
+      "publication_status": "scored_with_declared_limits",
+      "sample_count": 5,
+      "success_count": 5,
+      "failure_count": 0,
+      "name_micro": {
+        "tp": 24,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.96,
+        "f1": 0.979592
+      },
+      "name_macro_per_cv": {
+        "precision": 1.0,
+        "recall": 0.975,
+        "f1": 0.986667
+      },
+      "name_recall_by_reference_state": {
+        "applied": {
+          "support": 16,
+          "found": 16,
+          "recall": 1.0
+        },
+        "applied_in_study": {
+          "support": 6,
+          "found": 5,
+          "recall": 0.833333
+        },
+        "listed_only": {
+          "support": 1,
+          "found": 1,
+          "recall": 1.0
+        },
+        "familiar_only": {
+          "support": 2,
+          "found": 2,
+          "recall": 1.0
+        }
+      },
+      "evidence_status_score": {
+        "pair_micro": {
+          "tp": 19,
+          "fp": 5,
+          "fn": 6,
+          "precision": 0.791667,
+          "recall": 0.76,
+          "f1": 0.77551
+        },
+        "per_class": {
+          "applied": {
+            "tp": 16,
+            "fp": 5,
+            "fn": 0,
+            "precision": 0.761905,
+            "recall": 1.0,
+            "f1": 0.864865,
+            "reference_support": 16
+          },
+          "applied_in_study": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 5,
+            "precision": 1.0,
+            "recall": 0.166667,
+            "f1": 0.285714,
+            "reference_support": 6
+          },
+          "listed_only": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "reference_support": 1
+          },
+          "familiar_only": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "reference_support": 2
+          }
+        },
+        "macro_f1_supported_classes": 0.537645,
+        "confusion": [
+          {
+            "reference": "applied",
+            "prediction": "applied",
+            "count": 16
+          },
+          {
+            "reference": "applied_in_study",
+            "prediction": "__missing__",
+            "count": 1
+          },
+          {
+            "reference": "applied_in_study",
+            "prediction": "applied",
+            "count": 4
+          },
+          {
+            "reference": "applied_in_study",
+            "prediction": "applied_in_study",
+            "count": 1
+          },
+          {
+            "reference": "familiar_only",
+            "prediction": "familiar_only",
+            "count": 2
+          },
+          {
+            "reference": "listed_only",
+            "prediction": "applied",
+            "count": 1
+          }
+        ],
+        "confusion_note": "Có hàng tên dự thừa và cột tên thiếu; dự đoán trùng tên nhưng khác trạng thái được giữ, gắn cờ phân xử."
+      },
+      "mean_elapsed_seconds_all_samples": 3.991456,
+      "token_usage_all_attempts": {
+        "completion_tokens": 1016,
+        "prompt_tokens": 4685,
+        "total_tokens": 5701
+      },
+      "version_conflicts": [],
+      "adjudication_required": [],
+      "per_sample": [
+        {
+          "id": "CV-02",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 3.056684
+        },
+        {
+          "id": "CV-03",
+          "status": "ok",
+          "name_score": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1": 0.933333
+          },
+          "missing": [
+            "git"
+          ],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 4.978835
+        },
+        {
+          "id": "CV-14",
+          "status": "ok",
+          "name_score": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 4.700928
+        },
+        {
+          "id": "CV-17",
+          "status": "ok",
+          "name_score": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 2.719257
+        },
+        {
+          "id": "CV-25",
+          "status": "ok",
+          "name_score": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "missing": [],
+          "extra": [],
+          "excluded_predictions": [],
+          "elapsed_seconds": 4.501575
+        }
+      ],
+      "notes": [
+        "Điểm gồm cả CV lỗi xử lý với dự đoán rỗng; không chỉ chấm mẫu thành công.",
+        "Nhóm kỹ thuật không có F1; kiểu tên công nghệ không chứng minh năng lực đã xác minh.",
+        "Cặp tên-trạng thái không được tính cho phương pháp chỉ trả tên."
+      ]
+    }
+  ],
+  "aggregate": {
+    "mean_name_micro_f1": 0.979592,
+    "min_name_micro_f1": 0.979592,
+    "max_name_micro_f1": 0.979592
+  },
+  "limits": [
+    "25 CV đều giả lập, một cột, có lớp chữ; chưa đo OCR, CV thật hoặc nhiều cột.",
+    "102 nhãn công nghệ gồm 87 applied, 11 applied_in_study, 4 familiar_only và 0 listed_only. Chưa thể kết luận chất lượng nhận diện listed_only trên tập cuối.",
+    "Trạng thái làm quen chỉ có 4 mẫu nhãn nên sai số rất nhạy với một trường hợp; cần trình bày số đếm và từng lỗi.",
+    "5 CV hiệu chỉnh cùng nguồn giả lập với tập cuối; không tuyên bố độc lập nguồn hoặc đại diện thị trường tuyển dụng.",
+    "Duyệt nội dung của chủ dự án không phải thẩm định độc lập của chuyên gia tuyển dụng.",
+    "Đầu ra AI hiện hành chưa có evidence_status. Phép đo trạng thái chỉ chạy nếu có đầu ra thật tương ứng và công bố rõ cách tạo; không tự quy đổi proficiency_level thành bằng chứng."
+  ],
+  "claim": "Kiểm tra hiệu chỉnh; không phải kết quả đánh giá cuối."
+}

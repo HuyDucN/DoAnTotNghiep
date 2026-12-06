@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="CV Skill Gap">
+  <rect width="48" height="48" rx="13" fill="#172239"/>
+  <rect x="5" y="5" width="38" height="38" rx="10" fill="#7261e5"/>
+  <path d="M24 11.5 26.7 20l8.3 4-8.3 4L24 36.5 21.3 28 13 24l8.3-4L24 11.5Z" fill="#fff"/>
+  <circle cx="34.5" cy="13.5" r="2" fill="#c9c0ff"/>
+</svg>

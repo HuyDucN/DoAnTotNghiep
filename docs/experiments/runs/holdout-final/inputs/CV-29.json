@@ -1,0 +1,9 @@
+{
+  "id": "CV-29",
+  "text": "Võ Hải Yến\n[EMAIL]\nKỹ năng\nGitOps · Argo CD, Kubernetes, Kustomize\nCấu hình và thông tin nhạy cảm · Vault, cấu hình theo môi trường\nTriển khai · xem trước thay đổi, kiểm tra pod và hoàn tác commit\nKinh nghiệm và dự án\nNền tảng thử nghiệm ứng dụng • Nhóm nền tảng\n04/2022 - 11/2026\n• Phụ trách luồng triển khai cho nền tảng thử nghiệm nội bộ. Tách thay đổi cấu hình theo môi\ntrường để có thể xem lại trước khi đồng bộ.\n• Dùng Argo CD đồng bộ manifest lên Kubernetes. Chuẩn hóa cấu hình với Kustomize và lưu\nthông tin nhạy cảm trong Vault.\n• Viết hướng dẫn đưa một dịch vụ mới lên cụm. Thử khôi phục phiên bản trước bằng cách hoàn\ntác commit cấu hình.\nĐồng bộ cấu hình theo môi trường\n• Thêm bước xem trước bản khác biệt với cấu hình đang chạy. Chạy diễn tập thu hồi cấu hình\nsai ở môi trường thử và ghi lại cách xác nhận các pod đã sẵn sàng.\nHọc vấn\nKỹ thuật phần mềm, tốt nghiệp 2022\nĐồ án quản lý môi trường thử cho nhóm phát triển. Phụ trách tự động áp dụng cấu hình và thu\nthập log sự cố.\nCV-29  /  CV giả lập dùng để đánh giá",
+  "input_sha256": "abdd08b968157d4eaee21a93357f9a64e7c9b4165f716c7fe9fc1bf6034e11e7",
+  "source_pdf": "DevOps/CV-29.pdf",
+  "source_pdf_sha256": "bfb84e7fc6a2700ef5535698fa48f211c827d4d5a7e91e7eb414c489a6176303",
+  "characters_before_limit": 1029,
+  "truncated": false
+}

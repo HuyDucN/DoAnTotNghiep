@@ -1,0 +1,24 @@
+{
+  "id": "CV-28",
+  "method": "rule",
+  "repeat": 1,
+  "input_sha256": "742011c7b875aa9d2292163fe4fe403271b192c35dd2be06bae0e5ced22419d2",
+  "completed_at_utc": "2026-12-05T15:06:12.270468+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Aws",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    },
+    {
+      "name": "Terraform",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    }
+  ],
+  "attempts": [],
+  "elapsed_seconds": 0.004408
+}

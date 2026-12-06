@@ -1,0 +1,64 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3197 >>
+stream
+BT /F2 23 Tf 0.10 0.25 0.40 rg 1 0 0 1 48 792 Tm (Pham Duy Demo) Tj ET
+BT /F2 13 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 764 Tm (Machine Learning Engineer) Tj ET
+BT /F1 9 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 746 Tm (ml.candidate@example.com | Ho Chi Minh City, Viet Nam) Tj ET
+BT /F1 8 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 732 Tm (SYNTHETIC DEMO CV - All names, employers and education details are fictional.) Tj ET
+BT /F2 11 Tf 0.10 0.25 0.40 rg 1 0 0 1 48 710 Tm (PROFESSIONAL SUMMARY) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 694 Tm (Machine learning engineer with 3 years of experience building classification pipelines and) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 679 Tm (evaluating models. Advanced Python skills with intermediate machine learning and TensorFlow) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 664 Tm (experience.) Tj ET
+BT /F2 11 Tf 0.10 0.25 0.40 rg 1 0 0 1 48 638 Tm (TECHNICAL SKILLS) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 622 Tm (Python | advanced | 3 years: data processing, reusable training scripts, and model services.) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 603 Tm (Machine Learning | intermediate | 3 years: supervised learning, cross-validation, and error) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 588 Tm (analysis.) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 569 Tm (TensorFlow | intermediate | 2 years: training and evaluating small neural networks.) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 550 Tm (SQL | intermediate | 2 years: preparing datasets and querying evaluation records.) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 531 Tm (Docker | beginner | 0.5 years: packaging a local model inference service.) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 512 Tm (Git | intermediate | 3 years: experiment code review and release branches.) Tj ET
+BT /F2 11 Tf 0.10 0.25 0.40 rg 1 0 0 1 48 486 Tm (WORK EXPERIENCE) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 470 Tm (Machine Learning Engineer | Fictional Insight Research | July 2023 - June 2026) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 451 Tm (Prepared labeled datasets and trained classification baselines. Compared models using precision,) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 436 Tm (recall, and F1 on held-out data. Investigated failure cases and documented dataset limitations.) Tj ET
+BT /F2 11 Tf 0.10 0.25 0.40 rg 1 0 0 1 48 410 Tm (PROJECTS) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 394 Tm (Support Ticket Classifier | Python, Machine Learning, TensorFlow, SQL | 2025: Built reproducible) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 379 Tm (training and evaluation pipelines for synthetic support tickets.) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 360 Tm (Local Model Service | Python, Docker | 2026: Packaged a small inference endpoint and added) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 345 Tm (validation for input payloads.) Tj ET
+BT /F2 11 Tf 0.10 0.25 0.40 rg 1 0 0 1 48 319 Tm (EDUCATION) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 303 Tm (Bachelor of Computer Science | Fictional Southern Science University | 2019 - 2023 | GPA:) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 288 Tm (3.5/4.0) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3651
+%%EOF

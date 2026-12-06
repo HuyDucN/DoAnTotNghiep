@@ -1,0 +1,9 @@
+{
+  "id": "CV-02",
+  "text": "Maya Rowan\n[EMAIL]\nTechnical skills\nProgramming and APIs · Python, payment webhooks, idempotency\nData and queues · PostgreSQL, Redis, Celery\nReliability · structured logging, event replay, invoice reconciliation\nExperience and projects\nSubscription billing platform • Payments team\n04/2022 - 11/2026\n• Owned invoice processing for a subscription product. Added idempotency keys so payment\ncallbacks could be retried safely.\n• Built asynchronous workers with Python and Celery. Used Redis for queue coordination and\nPostgreSQL for invoice state.\n• Investigated duplicate events from structured logs. Paired with support to document how to\nreconcile failed invoices.\nRecovering missed payment events\n• Built a replay command scoped by invoice and date. Replayed 600 staged events with the\nsupport team and checked that every invoice ended in the expected state without adding\nduplicate ledger entries.\nEducation\nBSc, Computer Science, 2021\nFinal-year project modeled refunds and partial payments for a campus shop. Wrote a\nreconciliation script to compare store receipts to bank statements.\nCV-02  /  Synthetic CV for evaluation",
+  "input_sha256": "e4a56314b05d78c70c83ce1edfefcf7a77eed508d88ac30a4f21d9f760923441",
+  "source_pdf": "Backend/CV-02.pdf",
+  "source_pdf_sha256": "5f5628c5b38ad161e3d5fefca37aed3ad7bf0a683718e30a895c1296e8f683bf",
+  "characters_before_limit": 1126,
+  "truncated": false
+}

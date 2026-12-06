@@ -1,0 +1,30 @@
+{
+  "id": "CV-08",
+  "method": "rule",
+  "repeat": 1,
+  "input_sha256": "e505b20a4be901cd667562278771aeaa8d1cf3bd29b7596c8d56a781b5aaf957",
+  "completed_at_utc": "2026-12-05T15:06:12.174330+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Typescript",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    },
+    {
+      "name": "Nestjs",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    },
+    {
+      "name": "Mongodb",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    }
+  ],
+  "attempts": [],
+  "elapsed_seconds": 0.003765
+}

@@ -1,0 +1,9 @@
+{
+  "id": "CV-14",
+  "text": "Tessa Alder\n[EMAIL]\nTechnical skills\nComponents · React, Storybook, design tokens\nAccessibility · focus management, keyboard navigation, dialog behavior\nRegression testing · Chromatic, Playwright\nExperience and projects\nInternal design system • Platform design team\n02/2019 - 11/2026\n• Maintained a shared component library for four internal tools. Introduced token-based\nspacing and a staged migration plan for consumers.\n• Implemented accessible components in React. Documented variant behavior in Storybook\nand added visual snapshots with Chromatic.\n• Worked with designers to audit focus styles and maintained keyboard regression scenarios\nin Playwright.\nAccessible dialog migration\n• Introduced focus restoration and clear escape-key behavior. Migrated twelve consuming\nscreens in stages and recorded exceptions where closing a dialog could discard unsaved\nwork.\nEducation\nBA, Interaction Design, 2018\nMentored designers and engineers on accessible component specifications. Maintained a\nrelease checklist and migration examples.\nCV-14  /  Synthetic CV for evaluation",
+  "input_sha256": "37c87a7bb8054290d9b14c86c3f5e92dce36b51863debfc819065c249ca5e11e",
+  "source_pdf": "Frontend/CV-14.pdf",
+  "source_pdf_sha256": "eb988783d61ddbf472541a88597dd80e19a896b40028f6fce1621d34a3d824ce",
+  "characters_before_limit": 1072,
+  "truncated": false
+}

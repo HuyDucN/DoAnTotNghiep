@@ -1,0 +1,9 @@
+{
+  "id": "CV-13",
+  "text": "Bùi Gia Bảo\n[EMAIL]\nKỹ năng\nGiao diện ứng dụng · Angular, RxJS, Reactive Forms\nTích hợp · nhập liệu từ máy quét, xử lý mã trùng\nKiểm thử · mất kết nối, nhập nhanh, lỗi lưu biểu mẫu\nKinh nghiệm và dự án\nỨng dụng nhập hàng • Nhóm kho vận\n04/2022 - 11/2026\n• Bảo trì màn hình nhập phiếu kho. Thêm chế độ nhập nhanh bằng máy quét và thông báo khi\nngười dùng quét trùng một mã.\n• Dùng Angular, RxJS và Reactive Forms. Tách trạng thái đọc mã khỏi biểu mẫu để tránh mất\ndữ liệu khi thiết bị ngắt.\n• Viết test cho luồng ngắt kết nối giữa chừng và ghi lại các bước tái hiện cho QA.\nRà soát phiếu trước khi lưu\n• Thêm phần xem lại các mã vừa quét và tùy chọn sửa số lượng tại dòng lỗi. QA dùng hai mẫu\nmáy quét để kiểm tra 15 ca gồm ngắt kết nối và nhập nhanh liên tiếp.\nHọc vấn\nCông nghệ thông tin, tốt nghiệp 2021\nĐồ án theo dõi hàng nhập xuất bằng ứng dụng web. Phụ trách biểu mẫu nhập hàng và quản lý\ntrạng thái khi lưu thất bại.\nCV-13  /  CV giả lập dùng để đánh giá",
+  "input_sha256": "7726290030615ae095213b1835818d8c4e8ef12c73fd4be8237b1ace30e861a3",
+  "source_pdf": "Frontend/CV-13.pdf",
+  "source_pdf_sha256": "ca42de99aa4da748aa8f0e920d737e464d6dae3edd9d522a0e894e028a80accf",
+  "characters_before_limit": 961,
+  "truncated": false
+}

@@ -1,45 +1,110 @@
-# AI CV Skill Gap
+# Hệ thống AI phân tích CV
 
-Dự án nghiên cứu và xây dựng hệ thống phân tích khoảng cách kỹ năng trên CV bằng AI.
+Đồ án tốt nghiệp của **Nguyễn Huy Đức**, lớp **22CT3**, ngành **Công nghệ thông tin**.
+Giảng viên hướng dẫn: **TS. Nguyễn Hà Huy Cường**. Năm báo cáo: **2026**.
 
-## Cấu trúc thư mục
+Ứng dụng AI CV Skill Gap đọc CV, trích xuất kỹ năng, đối chiếu với yêu cầu công việc và đưa ra gợi ý học tập. Điểm so khớp được tính bằng công thức có trọng số, phân biệt kỹ năng đã đáp ứng, cần nâng cao và còn thiếu.
 
-- `docs/requirements/` — tài liệu yêu cầu, mục tiêu, phạm vi dự án
-- `docs/architecture/` — sơ đồ kiến trúc, thiết kế hệ thống
-- `src/backend/` — API backend bằng FastAPI (Python)
-- `src/frontend/` — Giao diện web bằng React + Vite (TypeScript)
+## Tài liệu và báo cáo
 
-## Hướng dẫn chạy dự án (Local Development)
+- [Báo cáo tốt nghiệp đúng tên đề tài đăng ký](docs/Bao-cao-tot-nghiep-Nguyen-Huy-Duc-dung-ten-dang-ky-2026.docx).
+- [Kết quả thực nghiệm 25 CV giả lập](docs/experiments/cv_skill_holdout_results.md).
+- [Hướng dẫn tái lập thực nghiệm](docs/experiments/cv_skill_experiment_runbook.md).
+- [Hướng dẫn triển khai](docs/deployment.md).
+- [Danh sách bước demo bảo vệ](docs/demo_checklist.md).
 
-Dự án gồm 2 phần độc lập cần được chạy song song: **Backend** và **Frontend**. Bạn cần mở 2 terminal (cửa sổ dòng lệnh) khác nhau.
+Các ảnh minh chứng gốc, bản chụp dữ liệu demo và gói minh chứng ZIP được giữ riêng trên máy vì có thể chứa tên người dùng. Bản báo cáo và dữ liệu CV giả lập phục vụ thực nghiệm được đưa vào kho mã nguồn.
 
-### 1. Chạy Backend (FastAPI)
+## Chức năng
 
-Mở terminal 1, di chuyển vào thư mục backend và chạy server:
+- Đăng ký, đăng nhập và phân quyền ứng viên, nhà tuyển dụng, quản trị viên.
+- Tải CV PDF/DOCX; hỗ trợ OCR khi môi trường đã cài Tesseract.
+- Phân tích CV qua API tương thích OpenAI; xem và chỉnh sửa hồ sơ kỹ năng.
+- Quản lý công việc, so khớp CV–JD, giải thích điểm và lưu kết quả.
+- Gợi ý kỹ năng cần học; quản lý nhà tuyển dụng và theo dõi ứng viên.
+
+## Công nghệ
+
+| Thành phần | Công nghệ |
+| --- | --- |
+| Backend | Python, FastAPI, SQLAlchemy, Alembic |
+| Dữ liệu | MySQL; Redis tùy cấu hình |
+| AI | API tương thích OpenAI, model cấu hình qua `OPENAI_MODEL` |
+| Frontend | React 19, TypeScript, Vite, TanStack Query, Zustand |
+| Xử lý CV | PyMuPDF, python-docx, Tesseract OCR |
+| Triển khai | Docker Compose, GitHub Actions |
+
+## Cài đặt trên Windows
+
+Cần Python **3.11**, Node.js **24** và MySQL **8**. Tesseract với gói ngôn ngữ `vie` và `eng` cần thiết nếu sử dụng OCR.
 
 ```powershell
-cd d:\DoAnTotNghiep\src\backend
-# (Tùy chọn) Cài đặt thư viện nếu chưa cài: pip install -r requirements.txt
-
-# Chạy server FastAPI
-python -m uvicorn app.main:app --reload --port 8000
+git clone https://github.com/HuyDucN/DoAnTotNghiep.git
+cd DoAnTotNghiep
+git switch feature/fixCICD
+.\scripts\setup.ps1
 ```
-Sau khi chạy thành công, Backend sẽ hoạt động tại:
-- API Docs (Swagger UI): [http://localhost:8000/docs](http://localhost:8000/docs)
 
-### 2. Chạy Frontend (React + Vite)
+Mở `backend/.env` được tạo từ `backend/.env.example` và điền thông tin của môi trường chạy:
 
-Mở terminal 2, di chuyển vào thư mục frontend và khởi động Vite:
+- `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`: kết nối MySQL.
+- `SECRET_KEY`: chuỗi bí mật riêng cho chữ ký đăng nhập; có thể tạo bằng `python -c "import secrets; print(secrets.token_hex(32))"`.
+- `OPENAI_BASE_URL`, `OPENAI_API_KEY`, `OPENAI_MODEL`: địa chỉ, khóa và model được nhà cung cấp cấp quyền. Thực nghiệm của báo cáo dùng ID `grok-4.20-0309-non-reasoning` do nhà cung cấp trả về.
+- `TESSERACT_CMD`: đường dẫn chương trình Tesseract nếu máy chưa thêm vào PATH.
+
+Tạo một cơ sở dữ liệu rỗng với tên trùng `DB_NAME`, sau đó chạy migration:
 
 ```powershell
-cd d:\DoAnTotNghiep\src\frontend
-# (Tùy chọn) Cài đặt dependencies nếu chưa cài: npm install
-
-# Chạy development server
-npm run dev
+cd backend
+.\venv\Scripts\python.exe -m alembic upgrade head
+cd ..
 ```
-Sau khi chạy thành công, Frontend sẽ hoạt động tại:
-- Giao diện Web: [http://localhost:5173](http://localhost:5173)
 
----
-*Lưu ý: Bạn có thể đăng nhập bằng tính năng "Tài khoản demo" trên giao diện để trải nghiệm nhanh các tính năng AI giả lập.*
+`backend/.env` được đọc khi khởi động backend. Khi đã lưu `OPENAI_MODEL` tại đây, không cần nhập lại `$env:OPENAI_MODEL` mỗi lần chạy. Tệp `.env` ở thư mục gốc dành cho Docker Compose.
+
+## Chạy ứng dụng
+
+Mở hai cửa sổ PowerShell tại thư mục dự án:
+
+```powershell
+# Cửa sổ 1
+.\scripts\start_backend.ps1
+```
+
+```powershell
+# Cửa sổ 2
+.\scripts\start_frontend.ps1
+```
+
+Giao diện: <http://localhost:5173>. API: <http://localhost:8000>. Tài liệu API: <http://localhost:8000/docs>.
+
+## Kiểm tra
+
+```powershell
+.\backend\venv\Scripts\python.exe -m pytest tests -q
+npm --prefix frontend test
+npm --prefix frontend run lint
+npm --prefix frontend run build
+```
+
+Các bài kiểm thử tự động sử dụng dữ liệu kiểm thử. Chạy thực nghiệm gọi AI thật cần khóa API và có thể phát sinh phí; xem hướng dẫn thực nghiệm trước khi chạy.
+
+## Kết quả thực nghiệm và phạm vi
+
+Trên **25 CV giả lập** thuộc tập đánh giá cuối, phương pháp từ khóa đạt Micro-F1 tên kỹ năng **0,537931**; AI đạt trung bình **0,993416** qua ba lần chạy. F1 cặp tên kỹ năng–trạng thái bằng chứng của AI là **0,924336**. Năm CV khác được dùng cho hiệu chỉnh.
+
+Đây là kết quả trích xuất trên dữ liệu giả lập có nhãn đã duyệt, chưa đại diện cho mọi CV thực tế. Điểm so khớp CV–JD của ứng dụng là điểm đáp ứng yêu cầu theo công thức, không phải tỷ lệ chính xác AI. Các hạn chế và lỗi quan sát trong ca demo được trình bày trong báo cáo.
+
+## Cấu trúc chính
+
+```text
+backend/              API, xử lý CV, AI và migration
+frontend/             Giao diện React
+data/ground_truth/    Quy tắc đánh giá và nhãn CV giả lập
+demo_data/            Công cụ và CV giả lập phục vụ demo
+docs/                 Báo cáo, tài liệu, kết quả thực nghiệm
+scripts/              Lệnh chạy ứng dụng, triển khai, thực nghiệm
+tests/                Kiểm thử backend và thực nghiệm
+```
+
+Tệp cấu hình bí mật, CV người dùng tải lên, bản sao cơ sở dữ liệu, môi trường Python, `node_modules`, bản build và tệp Word tạm được loại khỏi Git. Người clone kho cần tự cấu hình `.env` và tạo cơ sở dữ liệu.

@@ -1,0 +1,62 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2967 >>
+stream
+BT /F2 23 Tf 0.10 0.25 0.40 rg 1 0 0 1 48 792 Tm (Tran Binh Demo) Tj ET
+BT /F2 13 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 764 Tm (Frontend React Developer) Tj ET
+BT /F1 9 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 746 Tm (frontend.candidate@example.com | Da Nang, Viet Nam | Open to remote work) Tj ET
+BT /F1 8 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 732 Tm (SYNTHETIC DEMO CV - All names, employers and education details are fictional.) Tj ET
+BT /F2 11 Tf 0.10 0.25 0.40 rg 1 0 0 1 48 710 Tm (PROFESSIONAL SUMMARY) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 694 Tm (Frontend developer with 2 years of experience creating responsive web interfaces. Strong) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 679 Tm (practical JavaScript and React skills; currently developing basic TypeScript proficiency.) Tj ET
+BT /F2 11 Tf 0.10 0.25 0.40 rg 1 0 0 1 48 653 Tm (TECHNICAL SKILLS) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 637 Tm (JavaScript | advanced | 2 years: asynchronous requests, reusable modules, and browser events.) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 618 Tm (React | intermediate | 2 years: hooks, component composition, forms, and API integration.) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 599 Tm (HTML | advanced | 2 years: semantic structure and accessible forms.) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 580 Tm (CSS | intermediate | 2 years: responsive layouts, flexbox, and grid.) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 561 Tm (TypeScript | beginner | 0.2 years: simple interfaces and basic component prop types.) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 542 Tm (Git | intermediate | 2 years: collaborative development and feature branches.) Tj ET
+BT /F2 11 Tf 0.10 0.25 0.40 rg 1 0 0 1 48 516 Tm (WORK EXPERIENCE) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 500 Tm (Frontend Developer | Fictional Pixel Studio | July 2024 - June 2026) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 481 Tm (Developed customer portal screens and reusable React components. Integrated REST endpoints,) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 466 Tm (implemented loading and error states, and improved keyboard navigation.) Tj ET
+BT /F2 11 Tf 0.10 0.25 0.40 rg 1 0 0 1 48 440 Tm (PROJECTS) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 424 Tm (Customer Portal | React, JavaScript, HTML, CSS | 2025: Built account screens, searchable order) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 409 Tm (lists, and responsive forms.) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 390 Tm (Typed Form Practice | React, TypeScript | 2026: Added basic type definitions to a small contact) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 375 Tm (form.) Tj ET
+BT /F2 11 Tf 0.10 0.25 0.40 rg 1 0 0 1 48 349 Tm (EDUCATION) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 333 Tm (Bachelor of Information Technology | Fictional Central Digital University | 2020 - 2024 | GPA:) Tj ET
+BT /F1 10 Tf 0.16 0.20 0.26 rg 1 0 0 1 48 318 Tm (3.3/4.0) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3421
+%%EOF

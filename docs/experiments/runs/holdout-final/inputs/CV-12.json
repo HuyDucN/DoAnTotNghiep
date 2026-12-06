@@ -1,0 +1,9 @@
+{
+  "id": "CV-12",
+  "text": "Rina Calder\n[EMAIL]\nTechnical skills\nFrontend development · Next.js, MDX, Tailwind CSS\nNavigation · redirects, search highlighting, anchors\nQuality · Lighthouse, mobile and link testing\nExperience and projects\nDocumentation portal • Developer experience team\n09/2025 - 11/2026\n• Worked on a documentation site. Added search result highlighting and preserved section\nanchors when pages were reorganized.\n• Built pages with Next.js and MDX. Used Tailwind CSS for layout and Lighthouse to check\nperformance on a slow mobile profile.\n• Removed unused styles from shared templates. Tested broken anchors and mobile menus\nbefore publishing.\nNavigation cleanup\n• Consolidated duplicate headings and added redirects for moved pages. Checked links\nagainst a list of 70 common documentation URLs and fixed seven anchors before launch.\nEducation\nDiploma, Web Development, 2025\nBuilt a static portfolio with reusable page templates and a mobile navigation component as a\nfinal project.\nCV-12  /  Synthetic CV for evaluation",
+  "input_sha256": "8cf67224bfd93794c877b4b62f04b62ed7ffc47eb52dd3e0366491e405185dae",
+  "source_pdf": "Frontend/CV-12.pdf",
+  "source_pdf_sha256": "7cc90f33473bc807882bf37b50450018bcec9a7c4f614f8547c8bf8760b32d83",
+  "characters_before_limit": 1011,
+  "truncated": false
+}

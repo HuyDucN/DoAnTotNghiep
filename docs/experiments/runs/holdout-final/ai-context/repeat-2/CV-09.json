@@ -1,0 +1,67 @@
+{
+  "id": "CV-09",
+  "method": "ai-context",
+  "repeat": 2,
+  "input_sha256": "8b67ca3c2f9a79125050df4caf0669c7c7b533a7c6c319314fa5c2c4c0293462",
+  "completed_at_utc": "2026-12-05T15:08:23.775682+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "React",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Hiện thực bằng React và TypeScript. Dùng React Hook Form cho biểu mẫu, kiểm tra nhãn và thứ tự focus khi dùng bàn phím."
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Hiện thực bằng React và TypeScript. Dùng React Hook Form cho biểu mẫu, kiểm tra nhãn và thứ tự focus khi dùng bàn phím."
+      ]
+    },
+    {
+      "name": "React Hook Form",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Giao diện · React, TypeScript, biểu mẫu với React Hook Form",
+        "Hiện thực bằng React và TypeScript. Dùng React Hook Form cho biểu mẫu, kiểm tra nhãn và thứ tự focus khi dùng bàn phím."
+      ]
+    },
+    {
+      "name": "Playwright",
+      "kind": "technology",
+      "evidence_status": "applied",
+      "evidence": [
+        "Kiểm thử · Playwright, điều hướng bàn phím",
+        "Viết kiểm thử Playwright cho luồng đổi hoặc hủy lịch."
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "usage": {
+        "completion_tokens": 219,
+        "prompt_tokens": 982,
+        "total_tokens": 1201,
+        "completion_tokens_details": {
+          "audio_tokens": null,
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 640
+        }
+      },
+      "response_model": "grok-4.20-0309-non-reasoning",
+      "raw_response": "{\"technologies\": [{\"name\": \"React\", \"evidence_status\": \"applied\", \"evidence\": [\"Hiện thực bằng React và TypeScript. Dùng React Hook Form cho biểu mẫu, kiểm tra nhãn và thứ tự focus khi dùng bàn phím.\"]}, {\"name\": \"TypeScript\", \"evidence_status\": \"applied\", \"evidence\": [\"Hiện thực bằng React và TypeScript. Dùng React Hook Form cho biểu mẫu, kiểm tra nhãn và thứ tự focus khi dùng bàn phím.\"]}, {\"name\": \"React Hook Form\", \"evidence_status\": \"applied\", \"evidence\": [\"Giao diện · React, TypeScript, biểu mẫu với React Hook Form\", \"Hiện thực bằng React và TypeScript. Dùng React Hook Form cho biểu mẫu, kiểm tra nhãn và thứ tự focus khi dùng bàn phím.\"]}, {\"name\": \"Playwright\", \"evidence_status\": \"applied\", \"evidence\": [\"Kiểm thử · Playwright, điều hướng bàn phím\", \"Viết kiểm thử Playwright cho luồng đổi hoặc hủy lịch.\"]}]}",
+      "status": "ok",
+      "elapsed_seconds": 3.099879
+    }
+  ],
+  "elapsed_seconds": 3.099887
+}

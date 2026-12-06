@@ -1,0 +1,15 @@
+{
+  "method": "rule",
+  "repeats": 1,
+  "model": null,
+  "supports_evidence_status": false,
+  "prompt_sha256": null,
+  "integration": "unchanged_JD_keyword_parser_on_CV_text",
+  "sdk_retries": 0,
+  "application_max_attempts": 1,
+  "temperature": null,
+  "max_tokens": null,
+  "provider_hostname": null,
+  "provider_url_sha256": null,
+  "openai_sdk_version": null
+}

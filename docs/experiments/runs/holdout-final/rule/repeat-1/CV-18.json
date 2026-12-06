@@ -1,0 +1,24 @@
+{
+  "id": "CV-18",
+  "method": "rule",
+  "repeat": 1,
+  "input_sha256": "88366139da3eb6137527045f68fef6d0b5bc5a40d046e7ac27ba968ccbbb806f",
+  "completed_at_utc": "2026-12-05T15:06:12.221341+00:00",
+  "status": "ok",
+  "skills": [
+    {
+      "name": "Airflow",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    },
+    {
+      "name": "Dbt",
+      "kind": "unclassified",
+      "evidence_status": null,
+      "evidence": []
+    }
+  ],
+  "attempts": [],
+  "elapsed_seconds": 0.00469
+}
